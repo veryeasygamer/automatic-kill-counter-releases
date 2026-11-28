@@ -1,6 +1,20 @@
 {
  "pt": [
   [
+   "v33",
+   [
+    "Estatísticas: novo Registro de abates, com uma linha do tempo e uma lista de cada abate (data e hora, hora do jogo, animal, medalha, pelagem e se foi Great One, Super raro, Pelagem rara ou Troll), e a estimativa por hora jogada (abates, diamantes, Great One, pelagem rara, super raro e troll por hora, a cada quantos abates deve sair o próximo e o nível de confiança de cada número).",
+    "Estatísticas: o painel agora lê a hora de dentro do jogo. A janela mostra o relógio do jogo ao vivo, o Mapa de horários abre em Hora do jogo (com botão para alternar para Hora real e uma linha marcando a hora atual), e há o novo quadro Melhores horas do jogo (para abates, Great One e raros). A hora do jogo só é gravada com o jogo aberto e a partir desta versão.",
+    "Resumo da sessão: ao fechar o painel, uma janela mostra o que você fez na sessão (abates, raros e tempo jogado).",
+    "Avisos opcionais (Configurações > Avisos): aviso de ultrapassagem no Ranking, dizendo exatamente quem passou você e para qual posição, e aviso quando a meta do mês estiver perto de ser batida.",
+    "Licença: novo aviso 7 dias antes de vencer, com o botão Renovar agora. Ao renovar, o tempo é somado à mesma licença e à mesma chave (pagamento automático). Se a licença já expirou, a tela de acesso também traz o botão Renovar licença atual.",
+    "Teste gratuito: um aviso mostra o que o Ranking e as Estatísticas oferecem, com atalho para ver os planos de licença.",
+    "Ranking: nova aba 🏁 Desafios. São desafios criados pelo desenvolvedor, com datas, métrica e, às vezes, uma espécie; você entra nos que quiser e aparece numa tabela só com a pontuação do desafio. Também há uma caixa convidando amigos, com botão para a página de licenças do site.",
+    "Feedback: agora você pode incluir um relatório técnico de erros (sem dados pessoais) e ver exatamente o que será enviado antes de enviar.",
+    "Informações e idiomas: o botão Informações foi revisado e atualizado, e todo o painel foi conferido em Português, Inglês e Espanhol."
+   ]
+  ],
+  [
    "v32",
    [
     "Licença: corrigida a informação de plano. Os planos disponíveis são 3 meses, 6 meses e permanente; o plano mensal (30 dias) não existe mais e a tela de informações agora cita os planos corretos.",
@@ -119,6 +133,20 @@
  ],
  "en": [
   [
+   "v33",
+   [
+    "Statistics: new Harvest log, with a timeline and a list of every harvest (date and time, game time, animal, medal, fur and whether it was a Great One, Super rare, Rare fur or Troll), and the estimate per hour played (harvests, diamonds, Great One, rare fur, super rare and troll per hour, every how many harvests the next one should come and the confidence level of each number).",
+    "Statistics: the panel now reads the in-game time. The window shows the live game clock, the Time map opens in Game time (with a button to switch to Real time and a line marking the current hour), and there is a new Best game hours card (for harvests, Great Ones and rares). Game time is only saved while the game is open and from this version on.",
+    "Session summary: when you close the panel, a window shows what you did in the session (harvests, rares and time played).",
+    "Optional notices (Settings > Notices): a Ranking overtake notice, saying exactly who passed you and to which position, and a notice when your monthly goal is close to being reached.",
+    "License: new notice 7 days before it expires, with the Renew now button. When you renew, the time is added to the same license and the same key (automatic payment). If the license has already expired, the access screen also has the Renew current license button.",
+    "Free trial: a notice shows what Ranking and Statistics offer, with a shortcut to see the license plans.",
+    "Ranking: new 🏁 Challenges tab. They are challenges created by the developer, with dates, a metric and sometimes a species; you join the ones you like and appear in a table with the challenge score only. There is also a box inviting friends, with a button to the website's licenses page.",
+    "Feedback: you can now include a technical error report (no personal data) and see exactly what will be sent before sending it.",
+    "Information and languages: the Information button was reviewed and updated, and the whole panel was checked in Portuguese, English and Spanish."
+   ]
+  ],
+  [
    "v32",
    [
     "License: plan information fixed. The available plans are 3 months, 6 months and lifetime; the monthly (30-day) plan no longer exists and the information screen now lists the correct plans.",
@@ -236,6 +264,20 @@
   ]
  ],
  "es": [
+  [
+   "v33",
+   [
+    "Estadísticas: nuevo Registro de capturas, con una línea de tiempo y una lista de cada captura (fecha y hora, hora del juego, animal, medalla, pelaje y si fue Great One, Súper raro, Pelaje raro o Troll), y la estimación por hora jugada (capturas, diamantes, Great One, pelaje raro, súper raro y troll por hora, cada cuántas capturas debería salir el próximo y el nivel de confianza de cada número).",
+    "Estadísticas: el panel ahora lee la hora de dentro del juego. La ventana muestra el reloj del juego en vivo, el Mapa de horarios se abre en Hora del juego (con un botón para cambiar a Hora real y una línea que marca la hora actual), y hay un nuevo cuadro Mejores horas del juego (para capturas, Great One y raros). La hora del juego solo se guarda con el juego abierto y desde esta versión.",
+    "Resumen de la sesión: al cerrar el panel, una ventana muestra lo que hiciste en la sesión (capturas, raros y tiempo jugado).",
+    "Avisos opcionales (Configuración > Avisos): aviso de adelantamiento en el Ranking, diciendo exactamente quién te superó y a qué posición, y aviso cuando la meta del mes esté cerca de cumplirse.",
+    "Licencia: nuevo aviso 7 días antes de vencer, con el botón Renovar ahora. Al renovar, el tiempo se suma a la misma licencia y a la misma clave (pago automático). Si la licencia ya venció, la pantalla de acceso también trae el botón Renovar licencia actual.",
+    "Prueba gratuita: un aviso muestra lo que ofrecen el Ranking y las Estadísticas, con un acceso directo para ver los planes de licencia.",
+    "Ranking: nueva pestaña 🏁 Desafíos. Son desafíos creados por el desarrollador, con fechas, una métrica y a veces una especie; te unes a los que quieras y apareces en una tabla solo con la puntuación del desafío. También hay una caja que invita a tus amigos, con un botón a la página de licencias del sitio.",
+    "Feedback: ahora puedes incluir un informe técnico de errores (sin datos personales) y ver exactamente qué se enviará antes de enviarlo.",
+    "Información e idiomas: el botón Información fue revisado y actualizado, y todo el panel fue verificado en Portugués, Inglés y Español."
+   ]
+  ],
   [
    "v32",
    [
