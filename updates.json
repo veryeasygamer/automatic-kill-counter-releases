@@ -1,6 +1,21 @@
 {
   "pt": [
     [
+      "v35",
+      [
+        "Estatísticas — cinco quadros novos no fim da janela: tudo o que já existia continua no mesmo lugar, e os quadros novos aparecem abaixo de tudo. Eles usam só o que o jogo realmente grava de cada abate. Abates antigos, de antes de o painel guardar arma, distância ou pontuação, não entram nesses quadros.",
+        "Estatísticas > Armas e munições: duas tabelas, uma por arma e outra por munição, com os abates, os Diamantes, os Great One e quantas vezes o abate passou na Verificação de abate.",
+        "Estatísticas > Distância dos tiros: distância média, o tiro mais longo (com animal, data e arma) e quantos abates foram de perto (até 50 m), de média distância (50 a 150 m) e de longe (mais de 150 m), em barras.",
+        "Estatísticas > Verificação de abate: quantos abates passaram e quantos NÃO passaram na Verificação de abate do jogo, com a porcentagem, por animal e por arma.",
+        "Estatísticas > Melhores troféus do animal: o maior peso e a maior pontuação já registrados de cada animal, com a data, a medalha e a arma usada. A pontuação só é guardada nos abates novos; o peso vem dos abates que têm detalhes gravados.",
+        "Estatísticas > Comparar dias: escolha dois dias e veja lado a lado o tempo jogado, os abates, os abates por hora, os Diamantes, os Great One, as pelagens raras, os super raros e os Troll. Cada dia soma tudo o que foi jogado nele (todas as sessões), e o valor maior de cada linha fica destacado, menos o tempo jogado.",
+        "Contador Troll mais exato em todos os animais: o painel agora reconhece o nível máximo de cada animal pela Dificuldade que o jogo grava no troféu (a mesma que define os níveis de 1 a 9 mostrados no jogo), com o limite certo para animais de 3, 5 e 9 níveis. Um abate vira Troll quando o animal está no nível máximo, o abate é limpo (passou na Verificação de abate) e mesmo assim recebe Ouro. Isso corrige animais que ficavam de fora, como o Urso-negro, que tinha o peso um pouco abaixo da faixa usada antes. Abates já registrados não são recontados; vale para os novos.",
+        "Estatísticas mais estáveis ao rolar: a janela não oscila nem se desfigura mais ao arrastar a barra de rolagem ou descer muito rápido com a roda do mouse, e o relógio do jogo não redesenha a tela enquanto você arrasta a barra.",
+        "Informações atualizada: a regra do Troll e os cinco quadros novos das Estatísticas estão explicados em Português, Inglês e Espanhol. As menções a \"nomes oficiais\" foram retiradas, porque o painel só mostra o que vem do próprio jogo.",
+        "Site: a simulação interativa de Estatísticas ganhou os cinco quadros novos, com dados de exemplo, nos três idiomas."
+      ]
+    ],
+    [
       "v34",
       [
         "Ranking — Troll com pontos sorteados: cada Troll automático novo sorteia, ao acaso, +20 ou −20 pontos no Ranking. O sorteio é refeito a cada Troll, sem padrão nenhum. Só valem os Trolls novos (os que você já tinha não mudam) e a sua pontuação total pode ficar negativa. A legenda \"Como os pontos são calculados\" e as Regras do Ranking (agora na versão 2) mostram o Troll, com o +20 em verde e o −20 em vermelho.",
@@ -147,6 +162,21 @@
   ],
   "en": [
     [
+      "v35",
+      [
+        "Statistics — five new cards at the bottom of the window: everything that was already there stays in the same place, and the new cards appear below it all. They only use what the game actually records for each harvest. Old harvests, from before the panel stored weapon, distance or score, are not included in these cards.",
+        "Statistics > Weapons and ammo: two tables, one by weapon and one by ammo, with the harvests, Diamonds, Great Ones and how many times the harvest passed the kill verification.",
+        "Statistics > Shot distance: average distance, the longest shot (with animal, date and weapon) and how many harvests were near (up to 50 m), medium (50 to 150 m) and long (over 150 m), shown as bars.",
+        "Statistics > Kill verification: how many harvests passed and how many did NOT pass the game's kill verification, with the percentage, by animal and by weapon.",
+        "Statistics > Best trophies per animal: the highest weight and highest score ever recorded for each animal, with the date, medal and weapon used. The score is only stored for new harvests; the weight comes from harvests that have saved details.",
+        "Statistics > Compare days: pick two days and see play time, harvests, harvests per hour, Diamonds, Great Ones, rare furs, super rares and Troll side by side. Each day adds up everything played in it (all sessions), and the higher value in each row is highlighted, except play time.",
+        "More accurate Troll counter for every animal: the panel now recognises each animal's maximum level from the Difficulty the game saves in the trophy (the same one that defines the levels 1 to 9 shown in the game), with the right limit for animals of 3, 5 and 9 levels. A harvest becomes a Troll when the animal is at its maximum level, the harvest is clean (it passed the kill verification) and it still receives Gold. This fixes animals that were being left out, such as the Black Bear, whose weight was slightly below the range used before. Harvests already recorded are not recounted; it applies to new ones.",
+        "More stable scrolling in Statistics: the window no longer wobbles or breaks up when you drag the scroll bar or scroll very fast with the mouse wheel, and the game clock does not redraw the screen while you drag the bar.",
+        "Information updated: the Troll rule and the five new Statistics cards are explained in Portuguese, English and Spanish. The mentions of \"official names\" were removed, because the panel only shows what comes from the game itself.",
+        "Website: the interactive Statistics simulation now includes the five new cards, with sample data, in all three languages."
+      ]
+    ],
+    [
       "v34",
       [
         "Ranking — Troll with drawn points: each new automatic Troll randomly draws +20 or −20 points in the Ranking. The draw is made again for every Troll, with no pattern. Only new Trolls count (the ones you already had do not change) and your total score can go negative. The \"How points are calculated\" legend and the Ranking Rules (now version 2) show the Troll, with +20 in green and −20 in red.",
@@ -292,6 +322,21 @@
     ]
   ],
   "es": [
+    [
+      "v35",
+      [
+        "Estadísticas — cinco cuadros nuevos al final de la ventana: todo lo que ya existía sigue en el mismo lugar, y los cuadros nuevos aparecen debajo de todo. Solo usan lo que el juego realmente registra de cada captura. Las capturas antiguas, de antes de que el panel guardara arma, distancia o puntuación, no entran en estos cuadros.",
+        "Estadísticas > Armas y municiones: dos tablas, una por arma y otra por munición, con las capturas, los Diamantes, los Great One y cuántas veces la captura pasó la Verificación de abate.",
+        "Estadísticas > Distancia de los disparos: distancia media, el disparo más largo (con animal, fecha y arma) y cuántas capturas fueron de cerca (hasta 50 m), de distancia media (50 a 150 m) y de lejos (más de 150 m), en barras.",
+        "Estadísticas > Verificación de abate: cuántas capturas pasaron y cuántas NO pasaron la Verificación de abate del juego, con el porcentaje, por animal y por arma.",
+        "Estadísticas > Mejores trofeos del animal: el mayor peso y la mayor puntuación registrados de cada animal, con la fecha, la medalla y el arma usada. La puntuación solo se guarda en las capturas nuevas; el peso viene de las capturas que tienen detalles guardados.",
+        "Estadísticas > Comparar días: elige dos días y compara lado a lado el tiempo jugado, las capturas, las capturas por hora, los Diamantes, los Great One, los pelajes raros, los súper raros y los Troll. Cada día suma todo lo jugado en él (todas las sesiones), y el valor mayor de cada fila queda resaltado, menos el tiempo jugado.",
+        "Contador Troll más exacto en todos los animales: el panel ahora reconoce el nivel máximo de cada animal por la Dificultad que el juego guarda en el trofeo (la misma que define los niveles del 1 al 9 que se muestran en el juego), con el límite correcto para animales de 3, 5 y 9 niveles. Una captura se convierte en Troll cuando el animal está en el nivel máximo, la captura es limpia (pasó la Verificación de abate) y aun así recibe Oro. Esto corrige animales que quedaban fuera, como el Oso negro, cuyo peso estaba un poco por debajo del rango usado antes. Las capturas ya registradas no se recuentan; vale para las nuevas.",
+        "Estadísticas más estables al desplazarse: la ventana ya no oscila ni se deforma al arrastrar la barra de desplazamiento o bajar muy rápido con la rueda del ratón, y el reloj del juego no redibuja la pantalla mientras arrastras la barra.",
+        "Información actualizada: la regla del Troll y los cinco cuadros nuevos de las Estadísticas están explicados en portugués, inglés y español. Se quitaron las menciones a \"nombres oficiales\", porque el panel solo muestra lo que viene del propio juego.",
+        "Sitio web: la simulación interactiva de Estadísticas incluye ahora los cinco cuadros nuevos, con datos de ejemplo, en los tres idiomas."
+      ]
+    ],
     [
       "v34",
       [
