@@ -12,6 +12,7 @@
         "Contador Troll mais exato em todos os animais: o painel agora reconhece o nível máximo de cada animal pela Dificuldade que o jogo grava no troféu (a mesma que define os níveis de 1 a 9 mostrados no jogo), com o limite certo para animais de 3, 5 e 9 níveis. Um abate vira Troll quando o animal está no nível máximo, o abate é limpo (passou na Verificação de abate) e mesmo assim recebe Ouro. Isso corrige animais que ficavam de fora, como o Urso-negro, que tinha o peso um pouco abaixo da faixa usada antes. Abates já registrados não são recontados; vale para os novos.",
         "Estatísticas mais estáveis ao rolar: a janela não oscila nem se desfigura mais ao arrastar a barra de rolagem ou descer muito rápido com a roda do mouse, e o relógio do jogo não redesenha a tela enquanto você arrasta a barra.",
         "Informações atualizada: a regra do Troll e os cinco quadros novos das Estatísticas estão explicados em Português, Inglês e Espanhol. As menções a \"nomes oficiais\" foram retiradas, porque o painel só mostra o que vem do próprio jogo.",
+        "Ranking — nova coluna Troll na tabela, entre Super raro e Pontos: mostra quantos Trolls cada caçador já fez, como as outras colunas de contagem. Os +20 ou −20 pontos de cada Troll continuam dentro dos Pontos. A legenda do Ranking explica a coluna.",
         "Site: a simulação interativa de Estatísticas ganhou os cinco quadros novos, com dados de exemplo, nos três idiomas."
       ]
     ],
@@ -173,6 +174,7 @@
         "More accurate Troll counter for every animal: the panel now recognises each animal's maximum level from the Difficulty the game saves in the trophy (the same one that defines the levels 1 to 9 shown in the game), with the right limit for animals of 3, 5 and 9 levels. A harvest becomes a Troll when the animal is at its maximum level, the harvest is clean (it passed the kill verification) and it still receives Gold. This fixes animals that were being left out, such as the Black Bear, whose weight was slightly below the range used before. Harvests already recorded are not recounted; it applies to new ones.",
         "More stable scrolling in Statistics: the window no longer wobbles or breaks up when you drag the scroll bar or scroll very fast with the mouse wheel, and the game clock does not redraw the screen while you drag the bar.",
         "Information updated: the Troll rule and the five new Statistics cards are explained in Portuguese, English and Spanish. The mentions of \"official names\" were removed, because the panel only shows what comes from the game itself.",
+        "Ranking — new Troll column in the table, between Super rare and Points: it shows how many Trolls each hunter has made, like the other count columns. The +20 or −20 points of each Troll stay inside the Points. The Ranking legend explains the column.",
         "Website: the interactive Statistics simulation now includes the five new cards, with sample data, in all three languages."
       ]
     ],
@@ -334,6 +336,7 @@
         "Contador Troll más exacto en todos los animales: el panel ahora reconoce el nivel máximo de cada animal por la Dificultad que el juego guarda en el trofeo (la misma que define los niveles del 1 al 9 que se muestran en el juego), con el límite correcto para animales de 3, 5 y 9 niveles. Una captura se convierte en Troll cuando el animal está en el nivel máximo, la captura es limpia (pasó la Verificación de abate) y aun así recibe Oro. Esto corrige animales que quedaban fuera, como el Oso negro, cuyo peso estaba un poco por debajo del rango usado antes. Las capturas ya registradas no se recuentan; vale para las nuevas.",
         "Estadísticas más estables al desplazarse: la ventana ya no oscila ni se deforma al arrastrar la barra de desplazamiento o bajar muy rápido con la rueda del ratón, y el reloj del juego no redibuja la pantalla mientras arrastras la barra.",
         "Información actualizada: la regla del Troll y los cinco cuadros nuevos de las Estadísticas están explicados en portugués, inglés y español. Se quitaron las menciones a \"nombres oficiales\", porque el panel solo muestra lo que viene del propio juego.",
+        "Ranking — nueva columna Troll en la tabla, entre Súper raro y Puntos: muestra cuántos Troll ha hecho cada cazador, como las otras columnas de conteo. Los +20 o −20 puntos de cada Troll siguen dentro de los Puntos. La leyenda del Ranking explica la columna.",
         "Sitio web: la simulación interactiva de Estadísticas incluye ahora los cinco cuadros nuevos, con datos de ejemplo, en los tres idiomas."
       ]
     ],
