@@ -1,14 +1,23 @@
 {
   "pt": [
     [
-      "v36",
+      "v37",
       [
         "Contadores separados: em Personalizar HUD, ative \"Mover cada contador separadamente (Overlay)\" para arrastar cada contador pela tela e \"OBS: uma imagem para cada contador\" para gerar uma imagem por contador. Vem desligado.",
         "Posição do contador: em Personalizar HUD, escolha se o número fica abaixo, à esquerda ou à direita do ícone.",
         "Os ícones de Diamante, Great One, Pelagem rara, Super raro e Troll trocados em Personalizar HUD também aparecem no painel, em tamanho fixo.",
         "Licença: cada computador usa uma licença só; quando ela termina, o painel oferece a renovação da licença atual.",
         "Informações revisadas, sem repetições, e site atualizado com os recursos novos, em Português, Inglês e Espanhol.",
-        "Melhorias na verificação de atualizações."
+        "Melhorias na verificação de atualizações.",
+        "Atualização obrigatória: ao abrir o painel, ele confere a versão nova e atualiza sozinho.",
+        "Menu lateral recolhível: passe o mouse na borda do menu e clique na barra para recolher ou abrir.",
+        "Ao abater outro animal, uma janela deixa você escolher entre incluir no contador, criar um contador novo ou ignorar.",
+        "Personalizar HUD: tamanho e cor próprios para cada número, e ícones de Animal, Abates e Total Geral maiores.",
+        "Backup Local agora salva na pasta de destino que você escolher. Botões renomeados para Backup Local e Backup Drive.",
+        "Novo menu Extra, abaixo de Feedback, com Limpar Histórico e Resetar Mapa/Reserva.",
+        "Modo Compacto mais enxuto: fica só o botão Modo completo.",
+        "Ranking: licença expirada vai para o fim da tabela e volta à posição certa ao renovar.",
+        "Textos e traduções revisados em Português, Inglês e Espanhol."
       ]
     ],
     [
@@ -174,14 +183,23 @@
   ],
   "en": [
     [
-      "v36",
+      "v37",
       [
         "Separate counters: in Customize HUD, turn on \"Move each counter separately (Overlay)\" to drag each counter around the screen and \"OBS: one image for each counter\" to generate one image per counter. Off by default.",
         "Counter position: in Customize HUD, choose whether the number goes below, left or right of the icon.",
         "The Diamond, Great One, Rare fur, Super rare and Troll icons changed in Customize HUD also appear in the panel, at a fixed size.",
         "License: each computer uses only one license; when it ends, the panel offers the renewal of the current license.",
         "Information reviewed, without repetitions, and the website updated with the new features, in Portuguese, English and Spanish.",
-        "Improvements to the update check."
+        "Improvements to the update check.",
+        "Mandatory update: when you open the panel, it checks for the new version and updates by itself.",
+        "Collapsible side menu: hover the menu edge and click the bar to collapse or open it.",
+        "When you harvest another animal, a window lets you choose between adding to the counter, creating a new counter or ignoring it.",
+        "Customize HUD: own size and color for each number, and larger Animal, Kills and Overall total icons.",
+        "Local Backup now saves to the destination folder you choose. Buttons renamed to Local Backup and Drive Backup.",
+        "New Extra menu, below Feedback, with Clear History and Reset Map/Reserve.",
+        "Leaner Compact Mode: only the Full mode button remains.",
+        "Ranking: an expired license goes to the end of the table and returns to the right position when renewed.",
+        "Texts and translations reviewed in Portuguese, English and Spanish."
       ]
     ],
     [
@@ -347,14 +365,23 @@
   ],
   "es": [
     [
-      "v36",
+      "v37",
       [
         "Contadores separados: en Personalizar HUD, activa \"Mover cada contador por separado (Overlay)\" para arrastrar cada contador por la pantalla y \"OBS: una imagen para cada contador\" para generar una imagen por contador. Viene desactivado.",
         "Posición del contador: en Personalizar HUD, elige si el número va debajo, a la izquierda o a la derecha del icono.",
         "Los iconos de Diamante, Great One, Pelaje raro, Super raro y Troll cambiados en Personalizar HUD también aparecen en el panel, con tamaño fijo.",
         "Licencia: cada equipo usa una sola licencia; cuando termina, el panel ofrece la renovación de la licencia actual.",
         "Información revisada, sin repeticiones, y sitio web actualizado con las nuevas funciones, en portugués, inglés y español.",
-        "Mejoras en la verificación de actualizaciones."
+        "Mejoras en la verificación de actualizaciones.",
+        "Actualización obligatoria: al abrir el panel, comprueba la versión nueva y se actualiza solo.",
+        "Menú lateral plegable: pasa el ratón por el borde del menú y haz clic en la barra para plegarlo o abrirlo.",
+        "Al cazar otro animal, una ventana te deja elegir entre añadir al contador, crear un contador nuevo o ignorar.",
+        "Personalizar HUD: tamaño y color propios para cada número, e iconos de Animal, Abates y Total general más grandes.",
+        "Backup Local ahora guarda en la carpeta de destino que elijas. Botones renombrados a Backup Local y Backup Drive.",
+        "Nuevo menú Extra, debajo de Feedback, con Limpiar historial y Restablecer mapa/reserva.",
+        "Modo Compacto más ligero: solo queda el botón Modo completo.",
+        "Ranking: una licencia vencida va al final de la tabla y vuelve a su posición correcta al renovar.",
+        "Textos y traducciones revisados en Portugués, Inglés y Español."
       ]
     ],
     [
