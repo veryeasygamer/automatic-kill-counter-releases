@@ -1,6 +1,17 @@
 {
   "pt": [
     [
+      "v36",
+      [
+        "Contadores separados: em Personalizar HUD, ative \"Mover cada contador separadamente (Overlay)\" para arrastar cada contador pela tela e \"OBS: uma imagem para cada contador\" para gerar uma imagem por contador. Vem desligado.",
+        "Posição do contador: em Personalizar HUD, escolha se o número fica abaixo, à esquerda ou à direita do ícone.",
+        "Os ícones de Diamante, Great One, Pelagem rara, Super raro e Troll trocados em Personalizar HUD também aparecem no painel, em tamanho fixo.",
+        "Licença: cada computador usa uma licença só; quando ela termina, o painel oferece a renovação da licença atual.",
+        "Informações revisadas, sem repetições, e site atualizado com os recursos novos, em Português, Inglês e Espanhol.",
+        "Melhorias na verificação de atualizações."
+      ]
+    ],
+    [
       "v35",
       [
         "Estatísticas — cinco quadros novos no fim da janela: tudo o que já existia continua no mesmo lugar, e os quadros novos aparecem abaixo de tudo. Eles usam só o que o jogo realmente grava de cada abate. Abates antigos, de antes de o painel guardar arma, distância ou pontuação, não entram nesses quadros.",
@@ -163,6 +174,17 @@
   ],
   "en": [
     [
+      "v36",
+      [
+        "Separate counters: in Customize HUD, turn on \"Move each counter separately (Overlay)\" to drag each counter around the screen and \"OBS: one image for each counter\" to generate one image per counter. Off by default.",
+        "Counter position: in Customize HUD, choose whether the number goes below, left or right of the icon.",
+        "The Diamond, Great One, Rare fur, Super rare and Troll icons changed in Customize HUD also appear in the panel, at a fixed size.",
+        "License: each computer uses only one license; when it ends, the panel offers the renewal of the current license.",
+        "Information reviewed, without repetitions, and the website updated with the new features, in Portuguese, English and Spanish.",
+        "Improvements to the update check."
+      ]
+    ],
+    [
       "v35",
       [
         "Statistics — five new cards at the bottom of the window: everything that was already there stays in the same place, and the new cards appear below it all. They only use what the game actually records for each harvest. Old harvests, from before the panel stored weapon, distance or score, are not included in these cards.",
@@ -324,6 +346,17 @@
     ]
   ],
   "es": [
+    [
+      "v36",
+      [
+        "Contadores separados: en Personalizar HUD, activa \"Mover cada contador por separado (Overlay)\" para arrastrar cada contador por la pantalla y \"OBS: una imagen para cada contador\" para generar una imagen por contador. Viene desactivado.",
+        "Posición del contador: en Personalizar HUD, elige si el número va debajo, a la izquierda o a la derecha del icono.",
+        "Los iconos de Diamante, Great One, Pelaje raro, Super raro y Troll cambiados en Personalizar HUD también aparecen en el panel, con tamaño fijo.",
+        "Licencia: cada equipo usa una sola licencia; cuando termina, el panel ofrece la renovación de la licencia actual.",
+        "Información revisada, sin repeticiones, y sitio web actualizado con las nuevas funciones, en portugués, inglés y español.",
+        "Mejoras en la verificación de actualizaciones."
+      ]
+    ],
     [
       "v35",
       [
