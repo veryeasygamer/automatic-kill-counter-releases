@@ -1,6 +1,30 @@
 {
   "pt": [
     [
+      "v38",
+      [
+        "Desafios com meta: nova janela no Ranking (🏆 Desafios com meta) com metas de abates de um animal, pelagens raras (qualquer uma ou uma específica) e Super raros (de qualquer animal ou de um específico), com pontos, datas, prazo e barra de progresso.",
+        "Desafios com meta: só contam os abates automáticos que passaram na Verificação de abate, feitos depois de você entrar. Os pontos dos desafios concluídos entram no Ranking quando a temporada é encerrada.",
+        "Roleta diária: nova aba dentro de Desafios. Gire uma vez por dia e ganhe 100, 80, 60, 40, 20, 10, 5 ou 1 ponto, que aparecem na coluna Roleta do Ranking e somam no total. Tem som de giro e de vitória.",
+        "Roleta diária: quem está no teste grátis também gira; os pontos ficam guardados e entram no Ranking se a licença for adquirida na mesma temporada.",
+        "Ranking: Temporada, Desafios e Total aparecem na lista, no perfil, no pódio e no Hall da Fama.",
+        "Ranking: o status Online/Offline agora funciona no painel e também aparece no ranking do site.",
+        "Ranking: Regras oficiais atualizadas (versão 3), com Desafios, Desafios com meta e Roleta diária.",
+        "Avisos no jogo: quando outro jogador abate e recolhe um Great One ou Super raro, aparece por 5 segundos no canto da tela do jogo (só com licença). Ligue ou desligue em Configurações > Avisos.",
+        "Aviso de verificação dos dados: a cada 30 minutos, com o jogo aberto, uma faixa passa pela tela informando que os dados do Ranking são verificados. Vale para todos e dá para desligar em Configurações > Avisos.",
+        "Teste grátis: a cada 30 minutos, com o jogo aberto, uma faixa convida a adquirir a licença. Ela desaparece assim que você ativa uma licença.",
+        "Overlay automático: clique com o botão direito em Overlay e marque \"Ligar o Overlay ao abrir o jogo\". Ele abre sozinho com o jogo.",
+        "Overlay: o Overlay automático mostra o contador que estiver aberto no painel (se for o do Gamo, aparece o do Gamo).",
+        "Personalizar HUD: opção \"Mostrar só o número (sem ícone)\" para cada contador, no HUD, no Overlay e no OBS.",
+        "Os ícones que você carrega em Personalizar HUD agora aparecem exatamente como o arquivo, sem contorno.",
+        "Feedback: corrigido o envio de mensagens sem imagem anexada para a Caixa de entrada.",
+        "Informações revisadas, sem repetições e com as novidades (Roleta, Desafios com meta, Overlay automático e avisos), em Português, Inglês e Espanhol.",
+        "Site atualizado com os Desafios com meta, a Roleta e os novos recursos, nos três idiomas.",
+        "Melhorias na conexão ao atualizar o painel.",
+        "Textos e traduções revisados em Português, Inglês e Espanhol."
+      ]
+    ],
+    [
       "v37",
       [
         "Contadores separados: em Personalizar HUD, ative \"Mover cada contador separadamente (Overlay)\" para arrastar cada contador pela tela e \"OBS: uma imagem para cada contador\" para gerar uma imagem por contador. Vem desligado.",
@@ -183,6 +207,30 @@
   ],
   "en": [
     [
+      "v38",
+      [
+        "Goal challenges: new window in the Ranking (🏆 Goal challenges) with goals for harvests of an animal, rare furs (any or a specific one) and Super rares (of any animal or a specific one), with points, dates, deadline and a progress bar.",
+        "Goal challenges: only the automatic kills that passed the Kill verification count, made after you join. The points of completed challenges go into the Ranking when the season is closed.",
+        "Daily roulette: new tab inside Challenges. Spin once a day and win 100, 80, 60, 40, 20, 10, 5 or 1 point, shown in the Ranking's Roulette column and added to the total. It has spin and victory sounds.",
+        "Daily roulette: free trial users can spin too; the points are kept and enter the Ranking if a license is purchased in the same season.",
+        "Ranking: Season, Challenges and Total appear in the list, the profile, the podium and the Hall of Fame.",
+        "Ranking: the Online/Offline status now works in the panel and also appears in the website ranking.",
+        "Ranking: official rules updated (version 3), covering Challenges, Goal challenges and the Daily roulette.",
+        "In-game notices: when another player harvests and collects a Great One or Super rare, it appears for 5 seconds in the corner of the game screen (license only). Turn it on or off in Settings > Notices.",
+        "Data verification notice: every 30 minutes, with the game open, a banner scrolls across the screen saying the Ranking data is verified. It applies to everyone and can be turned off in Settings > Notices.",
+        "Free trial: every 30 minutes, with the game open, a banner invites you to get a license. It disappears as soon as you activate a license.",
+        "Automatic Overlay: right-click Overlay and check \"Turn the Overlay on when the game opens\". It opens by itself with the game.",
+        "Overlay: the automatic Overlay shows the counter that is open in the panel (if it is the Fallow Deer one, the Fallow Deer one appears).",
+        "Customize HUD: \"Show only the number (no icon)\" option for each counter, in the HUD, the Overlay and OBS.",
+        "Icons you load in Customize HUD now appear exactly like the file, without an outline.",
+        "Feedback: fixed sending messages without an attached image to the Inbox.",
+        "Information reviewed, without repetitions and with the new features (Roulette, Goal challenges, automatic Overlay and notices), in Portuguese, English and Spanish.",
+        "Website updated with the Goal challenges, the Roulette and the new features, in the three languages.",
+        "Improvements to the connection when updating the panel.",
+        "Texts and translations reviewed in Portuguese, English and Spanish."
+      ]
+    ],
+    [
       "v37",
       [
         "Separate counters: in Customize HUD, turn on \"Move each counter separately (Overlay)\" to drag each counter around the screen and \"OBS: one image for each counter\" to generate one image per counter. Off by default.",
@@ -364,6 +412,30 @@
     ]
   ],
   "es": [
+    [
+      "v38",
+      [
+        "Desafíos con meta: nueva ventana en el Ranking (🏆 Desafíos con meta) con metas de capturas de un animal, pelajes raros (cualquiera o uno específico) y Súper raros (de cualquier animal o de uno específico), con puntos, fechas, plazo y barra de progreso.",
+        "Desafíos con meta: solo cuentan las cacerías automáticas que pasaron la Verificación de abate, hechas después de entrar. Los puntos de los desafíos completados entran en el Ranking cuando se cierra la temporada.",
+        "Ruleta diaria: nueva pestaña dentro de Desafíos. Gira una vez al día y gana 100, 80, 60, 40, 20, 10, 5 o 1 punto, que aparecen en la columna Ruleta del Ranking y suman al total. Tiene sonido de giro y de victoria.",
+        "Ruleta diaria: quien está en la prueba gratis también gira; los puntos se guardan y entran en el Ranking si se adquiere la licencia en la misma temporada.",
+        "Ranking: Temporada, Desafíos y Total aparecen en la lista, el perfil, el podio y el Salón de la Fama.",
+        "Ranking: el estado Online/Offline ahora funciona en el panel y también aparece en el ranking del sitio.",
+        "Ranking: reglas oficiales actualizadas (versión 3), con Desafíos, Desafíos con meta y Ruleta diaria.",
+        "Avisos en el juego: cuando otro jugador caza y recoge un Great One o Súper raro, aparece durante 5 segundos en la esquina de la pantalla del juego (solo con licencia). Activa o desactiva en Configuración > Avisos.",
+        "Aviso de verificación de los datos: cada 30 minutos, con el juego abierto, una franja pasa por la pantalla informando de que los datos del Ranking se verifican. Vale para todos y se puede desactivar en Configuración > Avisos.",
+        "Prueba gratis: cada 30 minutos, con el juego abierto, una franja invita a adquirir la licencia. Desaparece en cuanto activas una licencia.",
+        "Overlay automático: haz clic derecho en Overlay y marca \"Activar el Overlay al abrir el juego\". Se abre solo con el juego.",
+        "Overlay: el Overlay automático muestra el contador que esté abierto en el panel (si es el del Gamo, aparece el del Gamo).",
+        "Personalizar HUD: opción \"Mostrar solo el número (sin icono)\" para cada contador, en el HUD, el Overlay y OBS.",
+        "Los iconos que cargas en Personalizar HUD ahora aparecen exactamente como el archivo, sin contorno.",
+        "Feedback: corregido el envío de mensajes sin imagen adjunta a la Bandeja de entrada.",
+        "Información revisada, sin repeticiones y con las novedades (Ruleta, Desafíos con meta, Overlay automático y avisos), en portugués, inglés y español.",
+        "Sitio actualizado con los Desafíos con meta, la Ruleta y las nuevas funciones, en los tres idiomas.",
+        "Mejoras en la conexión al actualizar el panel.",
+        "Textos y traducciones revisados en portugués, inglés y español."
+      ]
+    ],
     [
       "v37",
       [
