@@ -1,6 +1,31 @@
 {
   "pt": [
     [
+      "v39",
+      [
+        "Total Great One e Total Super raro: novos contadores gerais que somam todos os seus contadores, no painel, no HUD e no Overlay, cada um com o próprio menu e o próprio Zerar.",
+        "Abates: −1, +1, Inserir quantidade e Zerar Contador agora ficam no clique direito em Abates.",
+        "Super raro: Inserir e Remover Manualmente pedem a pelagem e a quantidade e contam também em Diamante.",
+        "Great One: +1, −1, Inserir e Remover Manualmente pedem a variante.",
+        "Ícones dos contadores mais nítidos, Great One um pouco maior e novos ícones de Abates e Total no HUD.",
+        "Personalizar HUD: na primeira vez, todas as opções vêm marcadas.",
+        "Pelagens raras e variantes Great One com os nomes oficiais do jogo, em Português, Inglês e Espanhol.",
+        "Novo Contador: a busca procura o animal em todas as reservas enquanto você digita.",
+        "Modo Compacto: com o menu recolhido, o botão aparece no rodapé.",
+        "Perfil do caçador: a lista de quem segue cada caçador agora é pública, e cada comemoração tem a sua animação.",
+        "Desafios: desafios diários fixos todos os dias, lista agrupada em Diários, Semanais e Mensais, com ícone de situação.",
+        "Metas: começam sozinhas com a temporada e todo caçador do Ranking participa sem precisar entrar.",
+        "Teste grátis: também participa dos Desafios e das Metas.",
+        "Banimentos: cada caçador aparece recolhido; o + mostra o motivo, a duração, a prova e o histórico em PDF.",
+        "Proteção dos contadores: a atualização nunca apaga os seus contadores e, se eles sumirem, o painel recupera sozinho.",
+        "Mensagem do desenvolvedor no jogo: de vez em quando o desenvolvedor pode enviar um recado que passa em uma faixa azul pelo alto da tela do jogo, uma vez, para todos (com licença ou em teste).",
+        "Atualizações mais leves: o painel passa a baixar só o que mudou, em vez do pacote inteiro.",
+        "Novidades da atualização: a janela agora mostra todas as notas da versão, com barra de rolagem.",
+        "Melhorias ao fechar o painel e correções gerais.",
+        "Informações e site atualizados com todas as novidades, em Português, Inglês e Espanhol."
+      ]
+    ],
+    [
       "v38",
       [
         "Desafios com meta: nova janela no Ranking (🏆 Desafios com meta) com metas de abates de um animal, pelagens raras (qualquer uma ou uma específica) e Super raros (de qualquer animal ou de um específico), com pontos, datas, prazo e barra de progresso.",
@@ -207,6 +232,31 @@
   ],
   "en": [
     [
+      "v39",
+      [
+        "Total Great One and Total Super rare: new overall counters that add up all your counters, in the panel, the HUD and the Overlay, each with its own menu and its own Reset.",
+        "Harvests: −1, +1, Enter amount and Reset Counter are now in the Harvests right-click menu.",
+        "Super rare: Enter and Remove Manually ask for the fur and the amount and also count in Diamond.",
+        "Great One: +1, −1, Enter and Remove Manually ask for the variant.",
+        "Sharper counter icons, a slightly bigger Great One and new Harvests and Total icons in the HUD.",
+        "Customize HUD: the first time, every option comes checked.",
+        "Rare furs and Great One variants use the game's official names, in Portuguese, English and Spanish.",
+        "New Counter: the search looks for the animal in every reserve as you type.",
+        "Compact Mode: with the menu collapsed, the button shows in the footer.",
+        "Hunter profile: the list of who follows each hunter is now public, and each cheer has its own animation.",
+        "Challenges: fixed daily challenges every day, a list grouped into Daily, Weekly and Monthly, with a status icon.",
+        "Goals: they start by themselves with the season and every Ranking hunter takes part without joining.",
+        "Free trial: also takes part in Challenges and Goals.",
+        "Bans: each hunter shows collapsed; the + shows the reason, the duration, the proof and the PDF history.",
+        "Counter protection: an update never deletes your counters and, if they go missing, the panel recovers them by itself.",
+        "Developer message in the game: from time to time the developer can send a note that scrolls once across the top of the game screen in a blue banner, for everyone (licensed or trial).",
+        "Lighter updates: the panel now downloads only what changed, instead of the whole package.",
+        "Update notes: the window now shows all the notes of the version, with a scroll bar.",
+        "Improvements when closing the panel and general fixes.",
+        "Information and website updated with everything new, in Portuguese, English and Spanish."
+      ]
+    ],
+    [
       "v38",
       [
         "Goal challenges: new window in the Ranking (🏆 Goal challenges) with goals for harvests of an animal, rare furs (any or a specific one) and Super rares (of any animal or a specific one), with points, dates, deadline and a progress bar.",
@@ -412,6 +462,31 @@
     ]
   ],
   "es": [
+    [
+      "v39",
+      [
+        "Total Great One y Total Súper raro: nuevos contadores generales que suman todos tus contadores, en el panel, el HUD y el Overlay, cada uno con su propio menú y su propio Reiniciar.",
+        "Abates: −1, +1, Introducir cantidad y Reiniciar contador ahora están en el clic derecho de Abates.",
+        "Súper raro: Introducir y Quitar manualmente piden el pelaje y la cantidad y también cuentan en Diamante.",
+        "Great One: +1, −1, Introducir y Quitar manualmente piden la variante.",
+        "Iconos de los contadores más nítidos, Great One un poco más grande y nuevos iconos de Abates y Total en el HUD.",
+        "Personalizar HUD: la primera vez, todas las opciones vienen marcadas.",
+        "Pelajes raros y variantes Great One con los nombres oficiales del juego, en portugués, inglés y español.",
+        "Nuevo contador: la búsqueda encuentra el animal en todas las reservas mientras escribes.",
+        "Modo Compacto: con el menú contraído, el botón aparece en el pie de la ventana.",
+        "Perfil del cazador: la lista de quién sigue a cada cazador ahora es pública, y cada celebración tiene su propia animación.",
+        "Desafíos: desafíos diarios fijos todos los días, lista agrupada en Diarios, Semanales y Mensuales, con icono de estado.",
+        "Metas: empiezan solas con la temporada y todo cazador del Ranking participa sin tener que unirse.",
+        "Prueba gratis: también participa en los Desafíos y las Metas.",
+        "Baneos: cada cazador aparece contraído; el + muestra el motivo, la duración, la prueba y el historial en PDF.",
+        "Protección de los contadores: una actualización nunca borra tus contadores y, si desaparecen, el panel los recupera solo.",
+        "Mensaje del desarrollador en el juego: de vez en cuando el desarrollador puede enviar un mensaje que pasa una vez en una franja azul por la parte superior de la pantalla del juego, para todos (con licencia o en prueba).",
+        "Actualizaciones más ligeras: el panel pasa a descargar solo lo que cambió, en lugar del paquete completo.",
+        "Novedades de la actualización: la ventana ahora muestra todas las notas de la versión, con barra de desplazamiento.",
+        "Mejoras al cerrar el panel y correcciones generales.",
+        "Información y sitio web actualizados con todas las novedades, en portugués, inglés y español."
+      ]
+    ],
     [
       "v38",
       [
