@@ -1,6 +1,23 @@
 {
   "pt": [
     [
+      "v40",
+      [
+        "Troll: a detecção agora usa a regra oficial do jogo, com o nível máximo de cada espécie tirado dos próprios dados do jogo.",
+        "Troll: quando os dados do abate chegam do jogo alguns segundos depois, o Troll é marcado assim que eles chegam.",
+        "Troll: se os dados do abate não chegarem na hora, o painel confirma depois pelo animal que sumiu do arquivo da reserva quando o jogo salvar.",
+        "Registro de abates: passe o mouse sobre um Ouro para ver o nível do animal no jogo e o motivo de ser ou não Troll.",
+        "Requisitos para Diamante corrigidos com os valores oficiais do jogo (por exemplo Codorna-dos-restolhos, Urso-de-óculos, Ganso-pega e Antilocapra).",
+        "Haggis-selvagem: nível máximo corrigido para 5.",
+        "Janelas do painel (Pelagens Raras, Variantes Great One, Ranking e outras) abrem direto, sem a janelinha piscando antes.",
+        "Personalizar HUD e Overlay: novo nome. Tudo o que você muda ali vale ao mesmo tempo para o HUD do OBS/Streamlabs e para o Overlay sobre o jogo.",
+        "Overlay: trave ou destrave os contadores pelo clique direito no botão Overlay. Travados, não se movem e deixam o clique passar para o jogo.",
+        "HUD e Overlay: os ícones dos animais agora aparecem sem a moldura em volta, mais limpos.",
+        "Ranking: clique em Status para filtrar entre todos, só online e só offline.",
+        "Desafios, Desafios diários e Metas: agora é possível exigir a distância do tiro (mínima, máxima ou faixa), combinada com arma, munição e animal."
+      ]
+    ],
+    [
       "v39",
       [
         "Total Great One e Total Super raro: novos contadores gerais que somam todos os seus contadores, no painel, no HUD e no Overlay, cada um com o próprio menu e o próprio Zerar.",
@@ -232,6 +249,23 @@
   ],
   "en": [
     [
+      "v40",
+      [
+        "Troll: detection now uses the game's official rule, with each species' maximum level taken from the game's own data.",
+        "Troll: when the harvest data arrives from the game a few seconds later, the Troll is marked as soon as it arrives.",
+        "Troll: if the harvest data does not arrive in time, the panel confirms it later from the animal that disappeared from the reserve file when the game saves.",
+        "Harvest log: hover a Gold to see the animal's in-game level and why it is or is not a Troll.",
+        "Diamond requirements corrected with the game's official values (for example Stubble Quail, Spectacled Bear, Magpie Goose and Pronghorn).",
+        "Wild Haggis: maximum level corrected to 5.",
+        "Panel windows (Rare Furs, Great One Variants, Ranking and others) open directly, without a small window flashing first.",
+        "Customize HUD & Overlay: new name. Everything you change there applies at the same time to the OBS/Streamlabs HUD and to the Overlay on the game.",
+        "Overlay: lock or unlock the counters from the right-click menu on the Overlay button. When locked, they can't be moved and clicks pass through to the game.",
+        "HUD and Overlay: the animal icons now appear without the frame around them, cleaner.",
+        "Ranking: click Status to filter between all, online only and offline only.",
+        "Challenges, daily challenges and Goals: you can now require the shot distance (minimum, maximum or range), combined with weapon, ammo and animal."
+      ]
+    ],
+    [
       "v39",
       [
         "Total Great One and Total Super rare: new overall counters that add up all your counters, in the panel, the HUD and the Overlay, each with its own menu and its own Reset.",
@@ -462,6 +496,23 @@
     ]
   ],
   "es": [
+    [
+      "v40",
+      [
+        "Troll: la detección ahora usa la regla oficial del juego, con el nivel máximo de cada especie tomado de los propios datos del juego.",
+        "Troll: cuando los datos de la captura llegan del juego unos segundos después, el Troll se marca en cuanto llegan.",
+        "Troll: si los datos de la captura no llegan a tiempo, el panel lo confirma después por el animal que desapareció del archivo de la reserva cuando el juego guarda.",
+        "Registro de capturas: pasa el ratón sobre un Oro para ver el nivel del animal en el juego y el motivo de ser o no Troll.",
+        "Requisitos de diamante corregidos con los valores oficiales del juego (por ejemplo Codorniz pectoral, Oso de anteojos, Ganso urraco y Antílope americano).",
+        "Haggis salvaje: nivel máximo corregido a 5.",
+        "Las ventanas del panel (Pelajes raros, Variantes Great One, Ranking y otras) se abren directamente, sin la ventanita que parpadeaba antes.",
+        "Personalizar HUD y Overlay: nuevo nombre. Todo lo que cambies ahí vale al mismo tiempo para el HUD de OBS/Streamlabs y para el Overlay sobre el juego.",
+        "Overlay: bloquea o desbloquea los contadores con el clic derecho en el botón Overlay. Bloqueados, no se mueven y el clic pasa al juego.",
+        "HUD y Overlay: los iconos de los animales ahora aparecen sin el marco alrededor, más limpios.",
+        "Ranking: haz clic en Estado para filtrar entre todos, solo en línea y solo desconectados.",
+        "Desafíos, desafíos diarios y Metas: ahora se puede exigir la distancia del disparo (mínima, máxima o rango), combinada con arma, munición y animal."
+      ]
+    ],
     [
       "v39",
       [
