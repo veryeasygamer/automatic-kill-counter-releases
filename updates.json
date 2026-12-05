@@ -1,746 +1,776 @@
 {
-  "pt": [
-    [
-      "v40",
-      [
-        "Troll: a detecção agora usa a regra oficial do jogo, com o nível máximo de cada espécie tirado dos próprios dados do jogo.",
-        "Troll: quando os dados do abate chegam do jogo alguns segundos depois, o Troll é marcado assim que eles chegam.",
-        "Troll: se os dados do abate não chegarem na hora, o painel confirma depois pelo animal que sumiu do arquivo da reserva quando o jogo salvar.",
-        "Registro de abates: passe o mouse sobre um Ouro para ver o nível do animal no jogo e o motivo de ser ou não Troll.",
-        "Requisitos para Diamante corrigidos com os valores oficiais do jogo (por exemplo Codorna-dos-restolhos, Urso-de-óculos, Ganso-pega e Antilocapra).",
-        "Haggis-selvagem: nível máximo corrigido para 5.",
-        "Janelas do painel (Pelagens Raras, Variantes Great One, Ranking e outras) abrem direto, sem a janelinha piscando antes.",
-        "Personalizar HUD e Overlay: novo nome. Tudo o que você muda ali vale ao mesmo tempo para o HUD do OBS/Streamlabs e para o Overlay sobre o jogo.",
-        "Overlay: trave ou destrave os contadores pelo clique direito no botão Overlay. Travados, não se movem e deixam o clique passar para o jogo.",
-        "HUD e Overlay: os ícones dos animais agora aparecem sem a moldura em volta, mais limpos.",
-        "Ranking: clique em Status para filtrar entre todos, só online e só offline.",
-        "Desafios, Desafios diários e Metas: agora é possível exigir a distância do tiro (mínima, máxima ou faixa), combinada com arma, munição e animal."
-      ]
-    ],
-    [
-      "v39",
-      [
-        "Total Great One e Total Super raro: novos contadores gerais que somam todos os seus contadores, no painel, no HUD e no Overlay, cada um com o próprio menu e o próprio Zerar.",
-        "Abates: −1, +1, Inserir quantidade e Zerar Contador agora ficam no clique direito em Abates.",
-        "Super raro: Inserir e Remover Manualmente pedem a pelagem e a quantidade e contam também em Diamante.",
-        "Great One: +1, −1, Inserir e Remover Manualmente pedem a variante.",
-        "Ícones dos contadores mais nítidos, Great One um pouco maior e novos ícones de Abates e Total no HUD.",
-        "Personalizar HUD: na primeira vez, todas as opções vêm marcadas.",
-        "Pelagens raras e variantes Great One com os nomes oficiais do jogo, em Português, Inglês e Espanhol.",
-        "Novo Contador: a busca procura o animal em todas as reservas enquanto você digita.",
-        "Modo Compacto: com o menu recolhido, o botão aparece no rodapé.",
-        "Perfil do caçador: a lista de quem segue cada caçador agora é pública, e cada comemoração tem a sua animação.",
-        "Desafios: desafios diários fixos todos os dias, lista agrupada em Diários, Semanais e Mensais, com ícone de situação.",
-        "Metas: começam sozinhas com a temporada e todo caçador do Ranking participa sem precisar entrar.",
-        "Teste grátis: também participa dos Desafios e das Metas.",
-        "Banimentos: cada caçador aparece recolhido; o + mostra o motivo, a duração, a prova e o histórico em PDF.",
-        "Proteção dos contadores: a atualização nunca apaga os seus contadores e, se eles sumirem, o painel recupera sozinho.",
-        "Mensagem do desenvolvedor no jogo: de vez em quando o desenvolvedor pode enviar um recado que passa em uma faixa azul pelo alto da tela do jogo, uma vez, para todos (com licença ou em teste).",
-        "Atualizações mais leves: o painel passa a baixar só o que mudou, em vez do pacote inteiro.",
-        "Novidades da atualização: a janela agora mostra todas as notas da versão, com barra de rolagem.",
-        "Melhorias ao fechar o painel e correções gerais.",
-        "Informações e site atualizados com todas as novidades, em Português, Inglês e Espanhol."
-      ]
-    ],
-    [
-      "v38",
-      [
-        "Desafios com meta: nova janela no Ranking (🏆 Desafios com meta) com metas de abates de um animal, pelagens raras (qualquer uma ou uma específica) e Super raros (de qualquer animal ou de um específico), com pontos, datas, prazo e barra de progresso.",
-        "Desafios com meta: só contam os abates automáticos que passaram na Verificação de abate, feitos depois de você entrar. Os pontos dos desafios concluídos entram no Ranking quando a temporada é encerrada.",
-        "Roleta diária: nova aba dentro de Desafios. Gire uma vez por dia e ganhe 100, 80, 60, 40, 20, 10, 5 ou 1 ponto, que aparecem na coluna Roleta do Ranking e somam no total. Tem som de giro e de vitória.",
-        "Roleta diária: quem está no teste grátis também gira; os pontos ficam guardados e entram no Ranking se a licença for adquirida na mesma temporada.",
-        "Ranking: Temporada, Desafios e Total aparecem na lista, no perfil, no pódio e no Hall da Fama.",
-        "Ranking: o status Online/Offline agora funciona no painel e também aparece no ranking do site.",
-        "Ranking: Regras oficiais atualizadas (versão 3), com Desafios, Desafios com meta e Roleta diária.",
-        "Avisos no jogo: quando outro jogador abate e recolhe um Great One ou Super raro, aparece por 5 segundos no canto da tela do jogo (só com licença). Ligue ou desligue em Configurações > Avisos.",
-        "Aviso de verificação dos dados: a cada 30 minutos, com o jogo aberto, uma faixa passa pela tela informando que os dados do Ranking são verificados. Vale para todos e dá para desligar em Configurações > Avisos.",
-        "Teste grátis: a cada 30 minutos, com o jogo aberto, uma faixa convida a adquirir a licença. Ela desaparece assim que você ativa uma licença.",
-        "Overlay automático: clique com o botão direito em Overlay e marque \"Ligar o Overlay ao abrir o jogo\". Ele abre sozinho com o jogo.",
-        "Overlay: o Overlay automático mostra o contador que estiver aberto no painel (se for o do Gamo, aparece o do Gamo).",
-        "Personalizar HUD: opção \"Mostrar só o número (sem ícone)\" para cada contador, no HUD, no Overlay e no OBS.",
-        "Os ícones que você carrega em Personalizar HUD agora aparecem exatamente como o arquivo, sem contorno.",
-        "Feedback: corrigido o envio de mensagens sem imagem anexada para a Caixa de entrada.",
-        "Informações revisadas, sem repetições e com as novidades (Roleta, Desafios com meta, Overlay automático e avisos), em Português, Inglês e Espanhol.",
-        "Site atualizado com os Desafios com meta, a Roleta e os novos recursos, nos três idiomas.",
-        "Melhorias na conexão ao atualizar o painel.",
-        "Textos e traduções revisados em Português, Inglês e Espanhol."
-      ]
-    ],
-    [
-      "v37",
-      [
-        "Contadores separados: em Personalizar HUD, ative \"Mover cada contador separadamente (Overlay)\" para arrastar cada contador pela tela e \"OBS: uma imagem para cada contador\" para gerar uma imagem por contador. Vem desligado.",
-        "Posição do contador: em Personalizar HUD, escolha se o número fica abaixo, à esquerda ou à direita do ícone.",
-        "Os ícones de Diamante, Great One, Pelagem rara, Super raro e Troll trocados em Personalizar HUD também aparecem no painel, em tamanho fixo.",
-        "Licença: cada computador usa uma licença só; quando ela termina, o painel oferece a renovação da licença atual.",
-        "Informações revisadas, sem repetições, e site atualizado com os recursos novos, em Português, Inglês e Espanhol.",
-        "Melhorias na verificação de atualizações.",
-        "Atualização obrigatória: ao abrir o painel, ele confere a versão nova e atualiza sozinho.",
-        "Menu lateral recolhível: passe o mouse na borda do menu e clique na barra para recolher ou abrir.",
-        "Ao abater outro animal, uma janela deixa você escolher entre incluir no contador, criar um contador novo ou ignorar.",
-        "Personalizar HUD: tamanho e cor próprios para cada número, e ícones de Animal, Abates e Total Geral maiores.",
-        "Backup Local agora salva na pasta de destino que você escolher. Botões renomeados para Backup Local e Backup Drive.",
-        "Novo menu Extra, abaixo de Feedback, com Limpar Histórico e Resetar Mapa/Reserva.",
-        "Modo Compacto mais enxuto: fica só o botão Modo completo.",
-        "Ranking: licença expirada vai para o fim da tabela e volta à posição certa ao renovar.",
-        "Textos e traduções revisados em Português, Inglês e Espanhol."
-      ]
-    ],
-    [
-      "v35",
-      [
-        "Estatísticas — cinco quadros novos no fim da janela: tudo o que já existia continua no mesmo lugar, e os quadros novos aparecem abaixo de tudo. Eles usam só o que o jogo realmente grava de cada abate. Abates antigos, de antes de o painel guardar arma, distância ou pontuação, não entram nesses quadros.",
-        "Estatísticas > Armas e munições: duas tabelas, uma por arma e outra por munição, com os abates, os Diamantes, os Great One e quantas vezes o abate passou na Verificação de abate.",
-        "Estatísticas > Distância dos tiros: distância média, o tiro mais longo (com animal, data e arma) e quantos abates foram de perto (até 50 m), de média distância (50 a 150 m) e de longe (mais de 150 m), em barras.",
-        "Estatísticas > Verificação de abate: quantos abates passaram e quantos NÃO passaram na Verificação de abate do jogo, com a porcentagem, por animal e por arma.",
-        "Estatísticas > Melhores troféus do animal: o maior peso e a maior pontuação já registrados de cada animal, com a data, a medalha e a arma usada. A pontuação só é guardada nos abates novos; o peso vem dos abates que têm detalhes gravados.",
-        "Estatísticas > Comparar dias: escolha dois dias e veja lado a lado o tempo jogado, os abates, os abates por hora, os Diamantes, os Great One, as pelagens raras, os super raros e os Troll. Cada dia soma tudo o que foi jogado nele (todas as sessões), e o valor maior de cada linha fica destacado, menos o tempo jogado.",
-        "Contador Troll mais exato em todos os animais: o painel agora reconhece o nível máximo de cada animal pela Dificuldade que o jogo grava no troféu (a mesma que define os níveis de 1 a 9 mostrados no jogo), com o limite certo para animais de 3, 5 e 9 níveis. Um abate vira Troll quando o animal está no nível máximo, o abate é limpo (passou na Verificação de abate) e mesmo assim recebe Ouro. Isso corrige animais que ficavam de fora, como o Urso-negro, que tinha o peso um pouco abaixo da faixa usada antes. Abates já registrados não são recontados; vale para os novos.",
-        "Estatísticas mais estáveis ao rolar: a janela não oscila nem se desfigura mais ao arrastar a barra de rolagem ou descer muito rápido com a roda do mouse, e o relógio do jogo não redesenha a tela enquanto você arrasta a barra.",
-        "Informações atualizada: a regra do Troll e os cinco quadros novos das Estatísticas estão explicados em Português, Inglês e Espanhol. As menções a \"nomes oficiais\" foram retiradas, porque o painel só mostra o que vem do próprio jogo.",
-        "Ranking — nova coluna Troll na tabela, entre Super raro e Pontos: mostra quantos Trolls cada caçador já fez, como as outras colunas de contagem. Os +20 ou −20 pontos de cada Troll continuam dentro dos Pontos. A legenda do Ranking explica a coluna.",
-        "Site: a simulação interativa de Estatísticas ganhou os cinco quadros novos, com dados de exemplo, nos três idiomas."
-      ]
-    ],
-    [
-      "v34",
-      [
-        "Ranking — Troll com pontos sorteados: cada Troll automático novo sorteia, ao acaso, +20 ou −20 pontos no Ranking. O sorteio é refeito a cada Troll, sem padrão nenhum. Só valem os Trolls novos (os que você já tinha não mudam) e a sua pontuação total pode ficar negativa. A legenda \"Como os pontos são calculados\" e as Regras do Ranking (agora na versão 2) mostram o Troll, com o +20 em verde e o −20 em vermelho.",
-        "Estatísticas > Registro de abates: ao passar o mouse sobre um abate, agora aparecem a arma e a munição usadas, com os nomes oficiais do jogo (no idioma do painel), e a Verificação de abate: passou ou NÃO passou. Ela é a conferência do próprio jogo de que o tiro foi dado com a arma e a munição certas e acertou um órgão vital. O painel só mostra o que o jogo realmente informa: se o nome oficial de uma arma ou munição não for conhecido, a linha simplesmente não aparece.",
-        "Pelagens Raras e Variantes Great One em janelas separadas: na tela principal ficou só um botão destacado para cada uma, e a interface do painel ficou menor. Na janela, o nome de cada pelagem aparece em dourado e em negrito, o contador é maior, e você fecha pelo botão Fechar, pela tecla Esc ou pelo X. A janela acompanha o animal ativo e se atualiza sozinha. A contagem e o menu do clique direito (+1, −1 e Zerar Contador) funcionam exatamente como antes.",
-        "HUD e Overlay por animal: cada animal guarda o seu próprio HUD (o visual do Personalizar HUD), o lado e o tamanho do Overlay. Ao trocar de contador, o painel mostra o HUD daquele animal, e não mais o do contador anterior. Um animal novo abre com o HUD padrão, com a imagem padrão do próprio animal; um animal que você já personalizou volta sempre como você deixou e só muda quando você mudar. A personalização que você já tinha passa a valer para o primeiro animal que abrir depois desta atualização. Os perfis salvos continuam sendo comuns a todos os animais.",
-        "Feedback > Caixa de entrada: a Caixa de entrada agora fica dentro da janela do Feedback, e o botão Feedback da barra lateral mostra quantas mensagens não lidas você tem. As respostas do desenvolvedor aparecem como em um e-mail, com dia, mês, ano e hora (no seu horário) em cada conversa e em cada mensagem. Você pode marcar uma ou mais conversas (ou usar Marcar todas) e clicar em Excluir selecionadas, excluir uma a uma pelo ✕ ou usar Excluir todas, sempre com confirmação. A conversa some só do painel e volta a aparecer se o desenvolvedor responder de novo.",
-        "Backup na Nuvem: o e-mail da sua conta Google agora fica oculto por padrão. Use o olhinho 👁, ao lado de Sair da conta, para mostrar ou ocultar o e-mail.",
-        "Ranking > Desafios: nova aba ℹ Como funciona, com o passo a passo dos desafios (quem cria, onde ver, como participar, o que conta, a pontuação e como sair).",
-        "Barra lateral: o botão Configurações ganhou o mesmo destaque dos demais botões.",
-        "Informações e idiomas: o botão Informações foi atualizado com todas as novidades desta versão e revisado (itens repetidos foram unidos), e todo o painel foi conferido de novo em Português, Inglês e Espanhol, incluindo janelas de confirmação, avisos e mensagens de erro."
-      ]
-    ],
-    [
-      "v33",
-      [
-        "Estatísticas: novo Registro de abates, com uma linha do tempo e uma lista de cada abate (data e hora, hora do jogo, animal, medalha, pelagem e se foi Great One, Super raro, Pelagem rara ou Troll), e a estimativa por hora jogada (abates, diamantes, Great One, pelagem rara, super raro e troll por hora, a cada quantos abates deve sair o próximo e o nível de confiança de cada número).",
-        "Estatísticas: o painel agora lê a hora de dentro do jogo. A janela mostra o relógio do jogo ao vivo, o Mapa de horários abre em Hora do jogo (com botão para alternar para Hora real e uma linha marcando a hora atual), e há o novo quadro Melhores horas do jogo (para abates, Great One e raros). A hora do jogo só é gravada com o jogo aberto e a partir desta versão.",
-        "Resumo da sessão: ao fechar o painel, uma janela mostra o que você fez na sessão (abates, raros e tempo jogado).",
-        "Avisos opcionais (Configurações > Avisos): aviso de ultrapassagem no Ranking, dizendo exatamente quem passou você e para qual posição, e aviso quando a meta do mês estiver perto de ser batida.",
-        "Licença: novo aviso 7 dias antes de vencer, com o botão Renovar agora. Ao renovar, o tempo é somado à mesma licença e à mesma chave (pagamento automático). Se a licença já expirou, a tela de acesso também traz o botão Renovar licença atual.",
-        "Teste gratuito: um aviso mostra o que o Ranking e as Estatísticas oferecem, com atalho para ver os planos de licença.",
-        "Ranking: nova aba 🏁 Desafios. São desafios criados pelo desenvolvedor, com datas, métrica e, às vezes, uma espécie; você entra nos que quiser e aparece numa tabela só com a pontuação do desafio. Também há uma caixa convidando amigos, com botão para a página de licenças do site.",
-        "Feedback: agora você pode incluir um relatório técnico de erros (sem dados pessoais) e ver exatamente o que será enviado antes de enviar.",
-        "Informações e idiomas: o botão Informações foi revisado e atualizado, e todo o painel foi conferido em Português, Inglês e Espanhol."
-      ]
-    ],
-    [
-      "v32",
-      [
-        "Licença: corrigida a informação de plano. Os planos disponíveis são 3 meses, 6 meses e permanente; o plano mensal (30 dias) não existe mais e a tela de informações agora cita os planos corretos.",
-        "Ranking: corrigido o perfil duplicado. Cada licença agora mantém um único perfil com apelido, foto e abates reunidos.",
-        "Compra pelo site: após o pagamento, a chave de licença agora aparece em uma janela grande em destaque, com botões Copiar chave e Baixar .txt e o passo a passo para ativar.",
-        "Comprar licença pelo painel: o botão Comprar licença (aviso de licença, menu Licença e janela de acesso) abre a página de compra do site. Escolha 3 meses, 6 meses ou permanente, pague com Pix, cartão, boleto ou saldo do Mercado Pago e a chave aparece na tela assim que o pagamento é confirmado.",
-        "Ranking: o contador de dias restantes da temporada agora aparece inteiro, em uma linha logo abaixo dos botões da tela inicial, em vez de ficar cortado ao lado do botão Ranking.",
-        "Hall da Fama: agora cada temporada encerrada tem um pódio com os 3 primeiros, foto do Ranking, histórico ao passar o mouse, confetes e som de fogos de artifício.",
-        "Ranking: novo sinalizador Online/Offline entre Pos. e Caçador; novos botões ⚖ Critérios de Desempate e ★ Conquistas (passe o mouse nos ícones de conquista para ver o que são).",
-        "Feedback: agora você pode anexar até 3 imagens (📎) para mostrar o problema; elas ficam num armazenamento privado e só o desenvolvedor vê.",
-        "Estatísticas: o Histórico de ciclos agora é um gráfico de pontos (passe o mouse para ver os detalhes), a janela não pisca mais e há o botão ⟳ Atualizar estatísticas.",
-        "Ranking: seus abates agora são enviados e atualizados a cada 30 segundos (antes, 5 minutos).",
-        "Correção: depois de um Great One, o contador Abates continua do número que aparecia na tela (antes podia pular para a contagem automática quando havia ajuste manual)."
-      ]
-    ],
-    [
-      "v31",
-      [
-        "Comprar licença pelo painel: o botão Comprar licença (aviso de licença, menu Licença e janela de acesso) abre a página de compra do site. Escolha 3 meses, 6 meses ou permanente, pague com Pix, cartão, boleto ou saldo do Mercado Pago e a chave aparece na tela assim que o pagamento é confirmado.",
-        "Ranking: o contador de dias restantes da temporada agora aparece inteiro, em uma linha logo abaixo dos botões da tela inicial, em vez de ficar cortado ao lado do botão Ranking.",
-        "Hall da Fama: agora cada temporada encerrada tem um pódio com os 3 primeiros, foto do Ranking, histórico ao passar o mouse, confetes e som de fogos de artifício.",
-        "Ranking: novo sinalizador Online/Offline entre Pos. e Caçador; novos botões ⚖ Critérios de Desempate e ★ Conquistas (passe o mouse nos ícones de conquista para ver o que são).",
-        "Feedback: agora você pode anexar até 3 imagens (📎) para mostrar o problema; elas ficam num armazenamento privado e só o desenvolvedor vê.",
-        "Estatísticas: o Histórico de ciclos agora é um gráfico de pontos (passe o mouse para ver os detalhes), a janela não pisca mais e há o botão ⟳ Atualizar estatísticas.",
-        "Ranking: seus abates agora são enviados e atualizados a cada 30 segundos (antes, 5 minutos).",
-        "Correção: depois de um Great One, o contador Abates continua do número que aparecia na tela (antes podia pular para a contagem automática quando havia ajuste manual)."
-      ]
-    ],
-    [
-      "v30",
-      [
-        "Novo Ranking dos caçadores licenciados (botão Ranking): Abates, Great One, Diamante, Pelagem rara, Super raro e Pontos por temporada, só com abates automáticos. Também há Semana, Por espécie, busca, Hall da Fama, ★ Recordes, ⚖ Regras e ⛔ Banimentos.",
-        "No Ranking: foto e apelido, conquistas no perfil do caçador, Seguir amigos (o perfil mostra quantos seguidores o caçador tem) e reações de comemoração ⭐ 🚀 🎉 🔥 nos perfis.",
-        "Zerar Contador e Great One: escolha zerar só Abates ou todos os contadores. Se o Great One for encontrado com o painel fechado, a escolha aparece ao abrir (depois dos créditos) e os abates feitos depois dele são mantidos.",
-        "Estatísticas: novo Histórico de ciclos, com os dados reais de cada Great One encontrado, e as médias de abates, Diamantes, pelagens raras e Super raros até achar um Great One.",
-        "Novo botão Feedback, abaixo de Backup na Nuvem: envie ao desenvolvedor um bug, uma opinião ou uma sugestão.",
-        "Personalizar HUD: imagens PNG com fundo transparente são carregadas direto, sem remover o fundo, no Overlay e no HUD do OBS/Streamlabs.",
-        "Remoção automática de fundo melhorada para JPG, WEBP, BMP e GIF: chifres, galhadas e outras partes finas dos animais não são mais cortados.",
-        "Textos e a janela Informações atualizados em português, inglês e espanhol."
-      ]
-    ],
-    [
-      "v29",
-      [
-        "Estatísticas alinhadas com os contadores: a janela ganhou o quadro Contadores, com Abates, Total Geral, Diamante, Great One, Pelagem rara, Super raro e Troll exatamente como no painel. Para cada um, mostra quanto vem do histórico por dia e quanto foi adicionado manualmente (inserido ou ajustado à mão, ou trazido de outros contadores usados anteriormente). Troll agora também entra no histórico, e Great One não é mais contado como Pelagem rara nas Estatísticas.",
-        "Contadores de Pelagem rara e Super raro revisados: o número de cada ícone é a soma das caixinhas do seu grupo (Pelagem rara = pelagens raras de animais que não são Diamante; Super raro = Diamantes com pelagem rara) mais os ajustes manuais livres. Um Diamante com pelagem rara conta só em Super raro, e as variantes Great One têm contadores próprios e não entram em Pelagem rara. As caixinhas de pelagem continuam somando os dois grupos. Isso corrige as pelagens raras automáticas (como a eritrística do gamo) que podiam não aparecer no número do ícone em contadores longos. As 433 pelagens raras do catálogo foram testadas na contagem.",
-        "Inserir Manualmente e Remover Manualmente nos contadores: ao clicar com o botão direito em Diamante, Great One, Pelagem rara, Super raro ou Troll, além de +1 e −1, você agora pode somar ou subtrair uma quantidade digitada. Inserir Manualmente soma ao que já existe (com 100 no contador, inserir 200 resulta em 300) e Remover Manualmente subtrai. Em Pelagem rara e Super raro, +1 e −1 continuam pedindo a pelagem, mas Inserir Manualmente e Remover Manualmente não pedem: só mudam o número do ícone, sem alterar as caixinhas de pelagem, Abates nem Total Geral; no Troll o painel pergunta a pelagem uma vez e ela vale para todos; em Great One pede uma única confirmação. Se não der para remover tudo o que foi pedido, o painel avisa quantos foram removidos. Em Diamante, somar ou subtrair também soma ou subtrai em Abates e no Total Geral, como acontece com o Troll.",
-        "O HUD também é compatível com o Streamlabs. O HUD transparente funciona da mesma forma no OBS Studio e no Streamlabs (Streamlabs Desktop): os passos são os mesmos e o painel gera os mesmos PNGs horizontal e vertical. Janelas, menus, dicas, mensagens e a seção Informações agora citam os dois programas.",
-        "Backup na Nuvem: a janela não fica mais presa em \"Enviando para a nuvem…\". Quando o envio, a verificação ou a atualização termina, o resultado aparece na hora (horário do backup, quantos arquivos foram enviados).",
-        "Backup na Nuvem: a janela \"Save diferente na nuvem\" voltou a abrir corretamente quando o seu save e o da nuvem são diferentes. Nela você escolhe entre atualizar este computador com a nuvem, enviar este computador para a nuvem ou decidir depois.",
-        "Backup na Nuvem: se algo der errado ao mostrar o resultado, o painel avisa e libera os botões em vez de ficar parado. Use Verificar agora para conferir se o backup foi concluído.",
-        "Revisão em 3 idiomas (português, inglês e espanhol) das mensagens novas do Backup na Nuvem."
-      ]
-    ],
-    [
-      "v28",
-      [
-        "Novo botão Overlay: mostra o HUD por cima do jogo, em modo janela ou tela cheia sem bordas, sem precisar do OBS. É opcional e não altera o HUD da transmissão. Não funciona em tela cheia exclusiva (limitação do Windows): use janela ou janela sem bordas.",
-        "O Overlay é igual ao HUD que vai para o OBS: usa exatamente o que você definiu em Personalizar HUD (ícones, tamanhos, cores, textos e quais contadores aparecem), tanto na horizontal quanto na vertical.",
-        "Posição do Overlay: esquerda, direita, horizontal em cima ou horizontal embaixo (botão direito no botão Overlay). A troca é instantânea, sem precisar desligar e ligar, e mantém sua personalização em todas as posições.",
-        "Arraste o Overlay para qualquer lugar da tela: passe o mouse sobre o ícone do animal e, quando aparecer a indicação de arrastar, segure e mova. A posição fica salva; escolher uma posição pronta devolve o Overlay à borda.",
-        "Tamanho do Overlay: barra de ajuste livre de 10% a 100% (botão direito em Overlay, depois Tamanho do Overlay). Horizontal e vertical usam sempre a mesma escala.",
-        "Os cliques passam direto para o jogo; só o ícone do animal captura o mouse (para arrastar). Se você transmite a tela inteira no OBS, o HUD aparecerá duas vezes; capture apenas a janela do jogo.",
-        "Os botões HUD e Overlay ativos agora ficam em verde, diferente dos demais botões, para você saber o que está ligado. Os dois ganharam dicas explicando como funcionam e suas limitações.",
-        "Personalizar HUD: ao clicar em Aplicar, uma mensagem confirma que a personalização foi salva. A seção repetida Ícones dos rótulos foi removida; os ícones continuam sendo escolhidos nos cartões de cada contador.",
-        "Personalizar HUD: o HUD horizontal e o vertical agora seguem exatamente a mesma personalização. Ao alterar um, o outro acompanha.",
-        "Ícones e imagens carregados no Personalizar HUD ficam muito mais limpos: a remoção de fundo foi refeita para eliminar manchas e resíduos ao redor do desenho.",
-        "Correção do contador Troll: animais que não estavam no nível máximo (por exemplo, um gamo e um alce de classe 4) estavam sendo contados como Troll por engano. Agora, além do nível máximo, o painel confere também o peso do animal e só conta Troll quando ele realmente está na faixa de peso do nível máximo da espécie. Se algum Troll já foi contado errado, ajuste pelo botão direito no número do Troll.",
-        "Revisão completa dos 3 idiomas (português, inglês e espanhol): mensagens do atualizador, da cópia na nuvem e do login do Google, erros do GitHub, menus, dicas e a janela Informações, incluindo o Overlay."
-      ]
-    ],
-    [
-      "v27",
-      [
-        "O contador Abates (desde o último Great One), com −1, +1 e Zerar Contador, agora só aparece para animais que têm Great One; nos demais, fica apenas o Total Geral de Abates.",
-        "No HUD da transmissão, o contador de Abates após o último Great One, o rótulo e o ícone Great One só aparecem quando o animal ativo tem Great One.",
-        "Modo Compacto: a janela agora termina logo abaixo do bloco USUÁRIOS, sem o rodapé Personalizar HUD/HUD, e a altura é recalculada quando os números carregam.",
-        "Personalizar HUD: o rótulo de Abates e o rótulo do Total Geral de Abates agora são opções separadas, em texto de duas linhas, e cada rótulo pertence só ao seu ícone.",
-        "Quando o Total Geral de Abates fica sozinho (animal sem Great One), ele assume a aparência do contador Abates: mesma cor, tamanho e posição.",
-        "Novas Estatísticas por contador: botão no quadro do animal com prévia, janela por mês com tempo jogado (só com o jogo aberto), abates por dia e por sessão, evolução diária com picos, troféus (com pelagem rara e super raro), metas, melhores marcas, sequência de dias, mapa de horários, reservas, resumo mensal, ranking de todos os contadores, exportação em imagem/CSV e backup só das estatísticas.",
-        "Textos e a janela Informações atualizados."
-      ]
-    ],
-    [
-      "v26",
-      [
-        "Novo mapa de Zonas de Necessidade: escolha reserva, animal e tipo de zona (Comida, Bebida, Descanso ou Todas) e veja as zonas no mapa, com horários de cada tipo abaixo dos botões.",
-        "Zoom com a roda do mouse e arrastar o mapa, válidos apenas dentro da janela do mapa; o botão Restaurar zoom volta à vista completa.",
-        "As zonas agora são carregadas de uma referência fixa, sem precisar ler o save para exibir os pontos; os horários continuam vindo do seu save.",
-        "Botão Zonas de Necessidade reposicionado na barra lateral, entre Modo Compacto e Limpar Histórico.",
-        "Modo Compacto renomeado e a janela ajusta a altura para mostrar a barra lateral sem cortes.",
-        "Backup na Nuvem exibe o intervalo do backup automático configurado.",
-        "Textos revisados nos três idiomas e janela de Informações atualizada com as novidades, sem repetições."
-      ]
-    ],
-    [
-      "v25",
-      [
-        "Novo Backup na Nuvem (Google Drive): envia o save para uma pasta privada do painel na sua conta do Google, com backup manual ou automático, guarda 2 versões e baixa de volta com substituição só do que mudou.",
-        "Meus Contadores agora mostra primeiro a lista de reservas; clique numa reserva para expandir seus contadores dentro da mesma janela, sem abrir uma janela nova por reserva.",
-        "A janela de Informações do animal agora indica quando a espécie tem variante Great One reconhecida.",
-        "O painel se adapta melhor a diferentes resoluções e escalas de tela do Windows."
-      ]
-    ],
-    [
-      "v24",
-      [
-        "Janelas do painel com títulos próprios e melhor controle para captura no OBS.",
-        "Catálogo das 127 espécies, alerta sonoro de espécie nova e seleção da origem local do save.",
-        "Editor do HUD com perfis, ícones e tamanhos ajustáveis; modo compacto, alinhamento e ferramentas de backup/reset.",
-        "Consultas de animais e galeria de pelagens e probabilidades em uma única janela capturável no OBS.",
-        "Totais históricos de Trial e Licenciados, atualizados a cada 20 minutos, e contador de usuários simultâneos.",
-        "Troll automático compara a população antes/depois e só marca uma remoção única com potencial Diamante, nível máximo, Ouro e integridade aprovada. Em caso de ambiguidade, não adivinha. Ícone Troll agora sem halo externo."
-      ]
-    ]
+ "pt": [
+  [
+   "v41",
+   [
+    "Desafios do Ranking agora podem exigir acertar um órgão vital específico: coração, pulmão, pescoço, cérebro e outros.",
+    "Desafios podem ter janela por horário, com início e fim por hora e minuto — dá para criar eventos de poucos minutos ou de horas.",
+    "Overlay pode acompanhar o jogo: ele some quando você sai da tela do jogo, volta ao retornar e fecha quando o jogo fecha.",
+    "Ao abrir o painel pela primeira vez, você lê e aceita os Termos de Uso.",
+    "Melhorias gerais e de estabilidade."
+   ]
   ],
-  "en": [
-    [
-      "v40",
-      [
-        "Troll: detection now uses the game's official rule, with each species' maximum level taken from the game's own data.",
-        "Troll: when the harvest data arrives from the game a few seconds later, the Troll is marked as soon as it arrives.",
-        "Troll: if the harvest data does not arrive in time, the panel confirms it later from the animal that disappeared from the reserve file when the game saves.",
-        "Harvest log: hover a Gold to see the animal's in-game level and why it is or is not a Troll.",
-        "Diamond requirements corrected with the game's official values (for example Stubble Quail, Spectacled Bear, Magpie Goose and Pronghorn).",
-        "Wild Haggis: maximum level corrected to 5.",
-        "Panel windows (Rare Furs, Great One Variants, Ranking and others) open directly, without a small window flashing first.",
-        "Customize HUD & Overlay: new name. Everything you change there applies at the same time to the OBS/Streamlabs HUD and to the Overlay on the game.",
-        "Overlay: lock or unlock the counters from the right-click menu on the Overlay button. When locked, they can't be moved and clicks pass through to the game.",
-        "HUD and Overlay: the animal icons now appear without the frame around them, cleaner.",
-        "Ranking: click Status to filter between all, online only and offline only.",
-        "Challenges, daily challenges and Goals: you can now require the shot distance (minimum, maximum or range), combined with weapon, ammo and animal."
-      ]
-    ],
-    [
-      "v39",
-      [
-        "Total Great One and Total Super rare: new overall counters that add up all your counters, in the panel, the HUD and the Overlay, each with its own menu and its own Reset.",
-        "Harvests: −1, +1, Enter amount and Reset Counter are now in the Harvests right-click menu.",
-        "Super rare: Enter and Remove Manually ask for the fur and the amount and also count in Diamond.",
-        "Great One: +1, −1, Enter and Remove Manually ask for the variant.",
-        "Sharper counter icons, a slightly bigger Great One and new Harvests and Total icons in the HUD.",
-        "Customize HUD: the first time, every option comes checked.",
-        "Rare furs and Great One variants use the game's official names, in Portuguese, English and Spanish.",
-        "New Counter: the search looks for the animal in every reserve as you type.",
-        "Compact Mode: with the menu collapsed, the button shows in the footer.",
-        "Hunter profile: the list of who follows each hunter is now public, and each cheer has its own animation.",
-        "Challenges: fixed daily challenges every day, a list grouped into Daily, Weekly and Monthly, with a status icon.",
-        "Goals: they start by themselves with the season and every Ranking hunter takes part without joining.",
-        "Free trial: also takes part in Challenges and Goals.",
-        "Bans: each hunter shows collapsed; the + shows the reason, the duration, the proof and the PDF history.",
-        "Counter protection: an update never deletes your counters and, if they go missing, the panel recovers them by itself.",
-        "Developer message in the game: from time to time the developer can send a note that scrolls once across the top of the game screen in a blue banner, for everyone (licensed or trial).",
-        "Lighter updates: the panel now downloads only what changed, instead of the whole package.",
-        "Update notes: the window now shows all the notes of the version, with a scroll bar.",
-        "Improvements when closing the panel and general fixes.",
-        "Information and website updated with everything new, in Portuguese, English and Spanish."
-      ]
-    ],
-    [
-      "v38",
-      [
-        "Goal challenges: new window in the Ranking (🏆 Goal challenges) with goals for harvests of an animal, rare furs (any or a specific one) and Super rares (of any animal or a specific one), with points, dates, deadline and a progress bar.",
-        "Goal challenges: only the automatic kills that passed the Kill verification count, made after you join. The points of completed challenges go into the Ranking when the season is closed.",
-        "Daily roulette: new tab inside Challenges. Spin once a day and win 100, 80, 60, 40, 20, 10, 5 or 1 point, shown in the Ranking's Roulette column and added to the total. It has spin and victory sounds.",
-        "Daily roulette: free trial users can spin too; the points are kept and enter the Ranking if a license is purchased in the same season.",
-        "Ranking: Season, Challenges and Total appear in the list, the profile, the podium and the Hall of Fame.",
-        "Ranking: the Online/Offline status now works in the panel and also appears in the website ranking.",
-        "Ranking: official rules updated (version 3), covering Challenges, Goal challenges and the Daily roulette.",
-        "In-game notices: when another player harvests and collects a Great One or Super rare, it appears for 5 seconds in the corner of the game screen (license only). Turn it on or off in Settings > Notices.",
-        "Data verification notice: every 30 minutes, with the game open, a banner scrolls across the screen saying the Ranking data is verified. It applies to everyone and can be turned off in Settings > Notices.",
-        "Free trial: every 30 minutes, with the game open, a banner invites you to get a license. It disappears as soon as you activate a license.",
-        "Automatic Overlay: right-click Overlay and check \"Turn the Overlay on when the game opens\". It opens by itself with the game.",
-        "Overlay: the automatic Overlay shows the counter that is open in the panel (if it is the Fallow Deer one, the Fallow Deer one appears).",
-        "Customize HUD: \"Show only the number (no icon)\" option for each counter, in the HUD, the Overlay and OBS.",
-        "Icons you load in Customize HUD now appear exactly like the file, without an outline.",
-        "Feedback: fixed sending messages without an attached image to the Inbox.",
-        "Information reviewed, without repetitions and with the new features (Roulette, Goal challenges, automatic Overlay and notices), in Portuguese, English and Spanish.",
-        "Website updated with the Goal challenges, the Roulette and the new features, in the three languages.",
-        "Improvements to the connection when updating the panel.",
-        "Texts and translations reviewed in Portuguese, English and Spanish."
-      ]
-    ],
-    [
-      "v37",
-      [
-        "Separate counters: in Customize HUD, turn on \"Move each counter separately (Overlay)\" to drag each counter around the screen and \"OBS: one image for each counter\" to generate one image per counter. Off by default.",
-        "Counter position: in Customize HUD, choose whether the number goes below, left or right of the icon.",
-        "The Diamond, Great One, Rare fur, Super rare and Troll icons changed in Customize HUD also appear in the panel, at a fixed size.",
-        "License: each computer uses only one license; when it ends, the panel offers the renewal of the current license.",
-        "Information reviewed, without repetitions, and the website updated with the new features, in Portuguese, English and Spanish.",
-        "Improvements to the update check.",
-        "Mandatory update: when you open the panel, it checks for the new version and updates by itself.",
-        "Collapsible side menu: hover the menu edge and click the bar to collapse or open it.",
-        "When you harvest another animal, a window lets you choose between adding to the counter, creating a new counter or ignoring it.",
-        "Customize HUD: own size and color for each number, and larger Animal, Kills and Overall total icons.",
-        "Local Backup now saves to the destination folder you choose. Buttons renamed to Local Backup and Drive Backup.",
-        "New Extra menu, below Feedback, with Clear History and Reset Map/Reserve.",
-        "Leaner Compact Mode: only the Full mode button remains.",
-        "Ranking: an expired license goes to the end of the table and returns to the right position when renewed.",
-        "Texts and translations reviewed in Portuguese, English and Spanish."
-      ]
-    ],
-    [
-      "v35",
-      [
-        "Statistics — five new cards at the bottom of the window: everything that was already there stays in the same place, and the new cards appear below it all. They only use what the game actually records for each harvest. Old harvests, from before the panel stored weapon, distance or score, are not included in these cards.",
-        "Statistics > Weapons and ammo: two tables, one by weapon and one by ammo, with the harvests, Diamonds, Great Ones and how many times the harvest passed the kill verification.",
-        "Statistics > Shot distance: average distance, the longest shot (with animal, date and weapon) and how many harvests were near (up to 50 m), medium (50 to 150 m) and long (over 150 m), shown as bars.",
-        "Statistics > Kill verification: how many harvests passed and how many did NOT pass the game's kill verification, with the percentage, by animal and by weapon.",
-        "Statistics > Best trophies per animal: the highest weight and highest score ever recorded for each animal, with the date, medal and weapon used. The score is only stored for new harvests; the weight comes from harvests that have saved details.",
-        "Statistics > Compare days: pick two days and see play time, harvests, harvests per hour, Diamonds, Great Ones, rare furs, super rares and Troll side by side. Each day adds up everything played in it (all sessions), and the higher value in each row is highlighted, except play time.",
-        "More accurate Troll counter for every animal: the panel now recognises each animal's maximum level from the Difficulty the game saves in the trophy (the same one that defines the levels 1 to 9 shown in the game), with the right limit for animals of 3, 5 and 9 levels. A harvest becomes a Troll when the animal is at its maximum level, the harvest is clean (it passed the kill verification) and it still receives Gold. This fixes animals that were being left out, such as the Black Bear, whose weight was slightly below the range used before. Harvests already recorded are not recounted; it applies to new ones.",
-        "More stable scrolling in Statistics: the window no longer wobbles or breaks up when you drag the scroll bar or scroll very fast with the mouse wheel, and the game clock does not redraw the screen while you drag the bar.",
-        "Information updated: the Troll rule and the five new Statistics cards are explained in Portuguese, English and Spanish. The mentions of \"official names\" were removed, because the panel only shows what comes from the game itself.",
-        "Ranking — new Troll column in the table, between Super rare and Points: it shows how many Trolls each hunter has made, like the other count columns. The +20 or −20 points of each Troll stay inside the Points. The Ranking legend explains the column.",
-        "Website: the interactive Statistics simulation now includes the five new cards, with sample data, in all three languages."
-      ]
-    ],
-    [
-      "v34",
-      [
-        "Ranking — Troll with drawn points: each new automatic Troll randomly draws +20 or −20 points in the Ranking. The draw is made again for every Troll, with no pattern. Only new Trolls count (the ones you already had do not change) and your total score can go negative. The \"How points are calculated\" legend and the Ranking Rules (now version 2) show the Troll, with +20 in green and −20 in red.",
-        "Statistics > Harvest log: when you hover over a harvest, you now see the weapon and ammunition used, with the game's official names (in the panel's language), and the Kill verification: passed or did NOT pass. It is the game's own check that the shot was fired with the right weapon and ammunition and hit a vital organ. The panel only shows what the game really reports: if the official name of a weapon or ammunition is not known, the line simply does not appear.",
-        "Rare Furs and Great One Variants in separate windows: the main screen now has just one highlighted button for each, and the panel interface is smaller. In the window, each fur name appears in gold and bold, the counter is bigger, and you close it with the Close button, the Esc key or the X. The window follows the active animal and updates by itself. Counting and the right-click menu (+1, −1 and Reset Counter) work exactly as before.",
-        "HUD and Overlay per animal: each animal keeps its own HUD (the Customize HUD look), the side and the size of the Overlay. When you switch counters, the panel shows that animal's HUD, no longer the previous counter's. A new animal opens with the default HUD, with the animal's own default image; an animal you already customized always comes back as you left it and only changes when you change it. The customization you already had now applies to the first animal you open after this update. Saved profiles are still shared by all animals.",
-        "Feedback > Inbox: the Inbox is now inside the Feedback window, and the sidebar Feedback button shows how many unread messages you have. The developer's answers appear like an e-mail, with day, month, year and time (in your local time) on each conversation and each message. You can tick one or more conversations (or use Select all) and click Delete selected, delete them one by one with the ✕ or use Delete all, always with confirmation. The conversation disappears only from the panel and shows up again if the developer replies again.",
-        "Cloud Backup: the e-mail of your Google account is now hidden by default. Use the eye 👁 next to Sign out to show or hide the e-mail.",
-        "Ranking > Challenges: new ℹ How it works tab, with the step-by-step of the challenges (who creates them, where to see them, how to join, what counts, the score and how to leave).",
-        "Sidebar: the Settings button now has the same highlight as the other buttons.",
-        "Information and languages: the Information button was updated with every novelty in this version and reviewed (repeated items were merged), and the whole panel was checked again in Portuguese, English and Spanish, including confirmation windows, notices and error messages."
-      ]
-    ],
-    [
-      "v33",
-      [
-        "Statistics: new Harvest log, with a timeline and a list of every harvest (date and time, game time, animal, medal, fur and whether it was a Great One, Super rare, Rare fur or Troll), and the estimate per hour played (harvests, diamonds, Great One, rare fur, super rare and troll per hour, every how many harvests the next one should come and the confidence level of each number).",
-        "Statistics: the panel now reads the in-game time. The window shows the live game clock, the Time map opens in Game time (with a button to switch to Real time and a line marking the current hour), and there is a new Best game hours card (for harvests, Great Ones and rares). Game time is only saved while the game is open and from this version on.",
-        "Session summary: when you close the panel, a window shows what you did in the session (harvests, rares and time played).",
-        "Optional notices (Settings > Notices): a Ranking overtake notice, saying exactly who passed you and to which position, and a notice when your monthly goal is close to being reached.",
-        "License: new notice 7 days before it expires, with the Renew now button. When you renew, the time is added to the same license and the same key (automatic payment). If the license has already expired, the access screen also has the Renew current license button.",
-        "Free trial: a notice shows what Ranking and Statistics offer, with a shortcut to see the license plans.",
-        "Ranking: new 🏁 Challenges tab. They are challenges created by the developer, with dates, a metric and sometimes a species; you join the ones you like and appear in a table with the challenge score only. There is also a box inviting friends, with a button to the website's licenses page.",
-        "Feedback: you can now include a technical error report (no personal data) and see exactly what will be sent before sending it.",
-        "Information and languages: the Information button was reviewed and updated, and the whole panel was checked in Portuguese, English and Spanish."
-      ]
-    ],
-    [
-      "v32",
-      [
-        "License: plan information fixed. The available plans are 3 months, 6 months and lifetime; the monthly (30-day) plan no longer exists and the information screen now lists the correct plans.",
-        "Ranking: fixed a duplicate profile. Each license now keeps a single profile with nickname, photo and harvests together.",
-        "Buying on the website: after payment, the license key now appears in a large highlighted window, with Copy key and Download .txt buttons and the activation steps.",
-        "Buy a license from the panel: the Buy license button (license notice, License menu and access window) opens the purchase page on the website. Pick 3 months, 6 months or permanent, pay with Pix, card, boleto or Mercado Pago balance, and the key shows on screen as soon as the payment is confirmed.",
-        "Ranking: the season days-left counter now shows in full, on a line right below the home screen buttons, instead of being cut off next to the Ranking button.",
-        "Hall of Fame: each closed season now has a podium with the top 3, Ranking photo, record on hover, confetti and fireworks sound.",
-        "Ranking: new Online/Offline indicator between Pos. and Hunter; new ⚖ Tie-break rules and ★ Achievements buttons (hover the achievement icons to see what they are).",
-        "Feedback: you can now attach up to 3 images (📎) to show the problem; they go to private storage and only the developer sees them.",
-        "Statistics: the Cycle history is now a dot chart (hover for details), the window no longer flickers and there is a ⟳ Refresh statistics button.",
-        "Ranking: your kills are now sent and updated every 30 seconds (it was 5 minutes).",
-        "Fix: after a Great One, the Kills counter now continues from the number shown on screen (before it could jump to the automatic count when there was a manual adjustment)."
-      ]
-    ],
-    [
-      "v31",
-      [
-        "Buy a license from the panel: the Buy license button (license notice, License menu and access window) opens the purchase page on the website. Pick 3 months, 6 months or permanent, pay with Pix, card, boleto or Mercado Pago balance, and the key shows on screen as soon as the payment is confirmed.",
-        "Ranking: the season days-left counter now shows in full, on a line right below the home screen buttons, instead of being cut off next to the Ranking button.",
-        "Hall of Fame: each closed season now has a podium with the top 3, Ranking photo, record on hover, confetti and fireworks sound.",
-        "Ranking: new Online/Offline indicator between Pos. and Hunter; new ⚖ Tie-break rules and ★ Achievements buttons (hover the achievement icons to see what they are).",
-        "Feedback: you can now attach up to 3 images (📎) to show the problem; they go to private storage and only the developer sees them.",
-        "Statistics: the Cycle history is now a dot chart (hover for details), the window no longer flickers and there is a ⟳ Refresh statistics button.",
-        "Ranking: your kills are now sent and updated every 30 seconds (it was 5 minutes).",
-        "Fix: after a Great One, the Kills counter now continues from the number shown on screen (before it could jump to the automatic count when there was a manual adjustment)."
-      ]
-    ],
-    [
-      "v30",
-      [
-        "New Ranking of licensed hunters (Ranking button): Kills, Great One, Diamond, Rare fur, Super rare and Points per season, counting only automatic kills. It also has Week, By species, search, Hall of Fame, ★ Records, ⚖ Rules and ⛔ Bans.",
-        "In the Ranking: photo and nickname, achievements on the hunter's profile, Follow friends (the profile shows how many followers the hunter has) and celebration reactions ⭐ 🚀 🎉 🔥 on profiles.",
-        "Reset Counter and Great One: choose between resetting only Harvests or all counters. If the Great One is found while the panel is closed, the choice appears when you open it (after the credits) and the harvests made after it are kept.",
-        "Statistics: new Cycle history, with the real data of each Great One found, and the averages of harvests, Diamonds, rare furs and Super rares until a Great One is found.",
-        "New Feedback button, below Cloud Backup: send the developer a bug, an opinion or a suggestion.",
-        "Customize HUD: PNG images with a transparent background are loaded as they are, without background removal, in the Overlay and in the OBS/Streamlabs HUD.",
-        "Automatic background removal improved for JPG, WEBP, BMP and GIF: antlers, horns and other thin parts of animals are no longer cut off.",
-        "Texts and the Information window updated in Portuguese, English and Spanish."
-      ]
-    ],
-    [
-      "v29",
-      [
-        "Statistics aligned with the counters: the window now has a Counters card with Harvests, Overall Harvests, Diamond, Great One, Rare fur, Super rare and Troll exactly as in the panel. For each one it shows how much comes from the daily history and how much was added manually (entered or adjusted by hand, or brought from other counters used previously). Troll is now part of the history too, and Great One is no longer counted as Rare fur in Statistics.",
-        "Rare fur and Super rare counters reviewed: each icon's number is the sum of the fur boxes of its group (Rare fur = rare furs of animals that are not Diamond; Super rare = Diamonds with a rare fur) plus free manual adjustments. A Diamond with a rare fur counts only in Super rare, and Great One variants have their own counters and are not part of Rare fur. The fur boxes keep adding both groups together. This fixes automatic rare furs (such as the Fallow Deer's Erythristic) that could fail to show in the icon's number on long counters. All 433 rare furs in the catalog were tested in the count.",
-        "Enter Manually and Remove Manually on counters: when you right-click Diamond, Great One, Rare fur, Super rare or Troll, besides +1 and −1 you can now add or subtract a quantity you type. Enter Manually adds to what is already there (with 100 on the counter, entering 200 gives 300) and Remove Manually subtracts. For Rare fur and Super rare, +1 and −1 still ask for the fur, but Enter Manually and Remove Manually do not: they only change the icon's number, leaving the fur tiles, Harvests and Overall Harvests untouched; for Troll the panel asks for the fur once and it applies to all of them; for Great One it asks for a single confirmation. If the full amount cannot be removed, the panel tells you how many were removed. For Diamond, adding or subtracting also adds or subtracts on Harvests and Overall Harvests, just like Troll.",
-        "The HUD is now also compatible with Streamlabs. The transparent HUD works the same way in OBS Studio and Streamlabs (Streamlabs Desktop): the steps are the same and the panel generates the same horizontal and vertical PNGs. Windows, menus, tips, messages and the Information section now mention both programs.",
-        "Cloud Backup: the window no longer gets stuck on \"Uploading to the cloud…\". When an upload, check or update finishes, the result shows right away (backup time and how many files were sent).",
-        "Cloud Backup: the \"Different save in the cloud\" window opens correctly again when your save and the cloud's differ. There you choose to update this computer from the cloud, send this computer to the cloud, or decide later.",
-        "Cloud Backup: if something goes wrong while showing the result, the panel warns you and frees the buttons instead of freezing. Use Check now to confirm the backup finished.",
-        "Review in 3 languages (Portuguese, English and Spanish) of the new Cloud Backup messages."
-      ]
-    ],
-    [
-      "v28",
-      [
-        "New Overlay button: shows the HUD on top of the game, in windowed or borderless fullscreen mode, without needing OBS. It is optional and does not change the stream HUD. It does not work in exclusive fullscreen (a Windows limitation): use windowed or borderless.",
-        "The Overlay matches the HUD sent to OBS: it uses exactly what you set in Customize HUD (icons, sizes, colors, texts and which counters are shown), both horizontal and vertical.",
-        "Overlay position: left, right, horizontal top or horizontal bottom (right-click the Overlay button). Switching is instant, with no need to turn it off and on, and keeps your personalisation in every position.",
-        "Drag the Overlay anywhere on the screen: hover over the animal icon and, when the drag hint appears, hold and move. The position is saved; choosing a preset position sends the Overlay back to that edge.",
-        "Overlay size: free adjustment bar from 10% to 100% (right-click Overlay, then Overlay size). Horizontal and vertical always use the same scale.",
-        "Clicks go straight through to the game; only the animal icon captures the mouse (for dragging). If you stream your whole screen in OBS, the HUD will show twice; capture only the game window.",
-        "The active HUD and Overlay buttons now turn green, different from the other buttons, so you can tell what is on. Both now have tooltips explaining how they work and their limits.",
-        "Customize HUD: clicking Apply now shows a message confirming the personalisation was saved. The duplicated Label icons section was removed; icons are still chosen in each counter's card.",
-        "Customize HUD: the horizontal and vertical HUD now follow exactly the same personalisation. Changing one updates the other.",
-        "Icons and images loaded in Customize HUD come out much cleaner: background removal was rebuilt to eliminate smudges and residue around the artwork.",
-        "Troll counter fix: animals that were not at the maximum level (for example a class 4 fallow deer and a class 4 moose) were being counted as Troll by mistake. Now, besides the maximum level, the panel also checks the animal's weight and only counts a Troll when it is really within the species' maximum-level weight range. If a Troll was already counted wrongly, adjust it with a right-click on the Troll number.",
-        "Full review of all 3 languages (Portuguese, English and Spanish): updater, cloud backup and Google login messages, GitHub errors, menus, tooltips and the Information window, including the Overlay."
-      ]
-    ],
-    [
-      "v27",
-      [
-        "The Harvests counter (since the last Great One), with its −1, +1 and Reset Counter buttons, now only appears for animals that have a Great One; for all others, only Overall Harvests is shown.",
-        "On the stream HUD, the Harvests-after-the-last-Great-One counter, its label and the Great One icon only appear when the active animal has a Great One.",
-        "Compact Mode: the window now ends right below the USERS block, without the Customize HUD/HUD footer, and its height is recalculated once the numbers load.",
-        "Customize HUD: the Harvests label and the Overall Harvests label are now separate options, as two-line text, and each label belongs only to its own icon.",
-        "When Overall Harvests is alone (animal without a Great One), it takes on the look of the Harvests counter: same color, size and position.",
-        "New per-counter Statistics: a button on the animal card with a preview, a per-month window with play time (only while the game is running), harvests per day and per session, daily progress with peaks, trophies (with rare fur and super rare), goals, personal bests, day streak, hour map, reserves, monthly summary, ranking of all counters, image/CSV export and a statistics-only backup.",
-        "Texts and the Information window updated."
-      ]
-    ],
-    [
-      "v26",
-      [
-        "New Need Zones map: choose reserve, animal and zone type (Food, Drink, Rest or All) and see the zones on the map, with each type's hours below the zoom buttons.",
-        "Mouse wheel zoom and map dragging, active only inside the map window; Reset zoom returns to the full view.",
-        "Zones now come from a fixed reference, so the save is not read to display the points; active hours still come from your save.",
-        "Need Zones button moved in the sidebar, between Compact Mode and Clear History.",
-        "Compact Mode renamed, and the window height adjusts to show the whole sidebar without clipping.",
-        "Cloud Backup shows the configured automatic backup interval.",
-        "Texts reviewed in all three languages, and the Information window updated with the new features without repetition."
-      ]
-    ],
-    [
-      "v25",
-      [
-        "New Cloud Backup (Google Drive): uploads the save to a private panel folder in your Google account, with manual or automatic backup, keeps 2 versions, and downloads back replacing only what changed.",
-        "My Counters now shows the reserve list first; click a reserve to expand its counters inside the same window, without opening a new window per reserve.",
-        "The animal Information window now shows when a species has a recognized Great One variant.",
-        "The panel now adapts better to different Windows screen resolutions and scaling settings."
-      ]
-    ],
-    [
-      "v24",
-      [
-        "Panel windows have individual titles and improved controls for OBS window capture.",
-        "Catalog for all 127 species, sound alert for unknown species, and local save-source selection.",
-        "HUD editor with profiles, custom icons and sizing; compact mode, alignment, and backup/reset tools.",
-        "Animal details and coat/probability gallery in one OBS-capturable window.",
-        "Historical Trial and Licensed totals refresh every 20 minutes, with a simultaneous-user counter.",
-        "Automatic Troll detection compares population before/after and marks only one unique removal with Diamond potential, max level, Gold, and passed integrity checks. Ambiguous matches are not guessed. Troll icon now has no outer halo."
-      ]
-    ]
+  [
+   "v40",
+   [
+    "Troll: a detecção agora usa a regra oficial do jogo, com o nível máximo de cada espécie tirado dos próprios dados do jogo.",
+    "Troll: quando os dados do abate chegam do jogo alguns segundos depois, o Troll é marcado assim que eles chegam.",
+    "Troll: se os dados do abate não chegarem na hora, o painel confirma depois pelo animal que sumiu do arquivo da reserva quando o jogo salvar.",
+    "Registro de abates: passe o mouse sobre um Ouro para ver o nível do animal no jogo e o motivo de ser ou não Troll.",
+    "Requisitos para Diamante corrigidos com os valores oficiais do jogo (por exemplo Codorna-dos-restolhos, Urso-de-óculos, Ganso-pega e Antilocapra).",
+    "Haggis-selvagem: nível máximo corrigido para 5.",
+    "Janelas do painel (Pelagens Raras, Variantes Great One, Ranking e outras) abrem direto, sem a janelinha piscando antes.",
+    "Personalizar HUD e Overlay: novo nome. Tudo o que você muda ali vale ao mesmo tempo para o HUD do OBS/Streamlabs e para o Overlay sobre o jogo.",
+    "Overlay: trave ou destrave os contadores pelo clique direito no botão Overlay. Travados, não se movem e deixam o clique passar para o jogo.",
+    "HUD e Overlay: os ícones dos animais agora aparecem sem a moldura em volta, mais limpos.",
+    "Ranking: clique em Status para filtrar entre todos, só online e só offline.",
+    "Desafios, Desafios diários e Metas: agora é possível exigir a distância do tiro (mínima, máxima ou faixa), combinada com arma, munição e animal."
+   ]
   ],
-  "es": [
-    [
-      "v40",
-      [
-        "Troll: la detección ahora usa la regla oficial del juego, con el nivel máximo de cada especie tomado de los propios datos del juego.",
-        "Troll: cuando los datos de la captura llegan del juego unos segundos después, el Troll se marca en cuanto llegan.",
-        "Troll: si los datos de la captura no llegan a tiempo, el panel lo confirma después por el animal que desapareció del archivo de la reserva cuando el juego guarda.",
-        "Registro de capturas: pasa el ratón sobre un Oro para ver el nivel del animal en el juego y el motivo de ser o no Troll.",
-        "Requisitos de diamante corregidos con los valores oficiales del juego (por ejemplo Codorniz pectoral, Oso de anteojos, Ganso urraco y Antílope americano).",
-        "Haggis salvaje: nivel máximo corregido a 5.",
-        "Las ventanas del panel (Pelajes raros, Variantes Great One, Ranking y otras) se abren directamente, sin la ventanita que parpadeaba antes.",
-        "Personalizar HUD y Overlay: nuevo nombre. Todo lo que cambies ahí vale al mismo tiempo para el HUD de OBS/Streamlabs y para el Overlay sobre el juego.",
-        "Overlay: bloquea o desbloquea los contadores con el clic derecho en el botón Overlay. Bloqueados, no se mueven y el clic pasa al juego.",
-        "HUD y Overlay: los iconos de los animales ahora aparecen sin el marco alrededor, más limpios.",
-        "Ranking: haz clic en Estado para filtrar entre todos, solo en línea y solo desconectados.",
-        "Desafíos, desafíos diarios y Metas: ahora se puede exigir la distancia del disparo (mínima, máxima o rango), combinada con arma, munición y animal."
-      ]
-    ],
-    [
-      "v39",
-      [
-        "Total Great One y Total Súper raro: nuevos contadores generales que suman todos tus contadores, en el panel, el HUD y el Overlay, cada uno con su propio menú y su propio Reiniciar.",
-        "Abates: −1, +1, Introducir cantidad y Reiniciar contador ahora están en el clic derecho de Abates.",
-        "Súper raro: Introducir y Quitar manualmente piden el pelaje y la cantidad y también cuentan en Diamante.",
-        "Great One: +1, −1, Introducir y Quitar manualmente piden la variante.",
-        "Iconos de los contadores más nítidos, Great One un poco más grande y nuevos iconos de Abates y Total en el HUD.",
-        "Personalizar HUD: la primera vez, todas las opciones vienen marcadas.",
-        "Pelajes raros y variantes Great One con los nombres oficiales del juego, en portugués, inglés y español.",
-        "Nuevo contador: la búsqueda encuentra el animal en todas las reservas mientras escribes.",
-        "Modo Compacto: con el menú contraído, el botón aparece en el pie de la ventana.",
-        "Perfil del cazador: la lista de quién sigue a cada cazador ahora es pública, y cada celebración tiene su propia animación.",
-        "Desafíos: desafíos diarios fijos todos los días, lista agrupada en Diarios, Semanales y Mensuales, con icono de estado.",
-        "Metas: empiezan solas con la temporada y todo cazador del Ranking participa sin tener que unirse.",
-        "Prueba gratis: también participa en los Desafíos y las Metas.",
-        "Baneos: cada cazador aparece contraído; el + muestra el motivo, la duración, la prueba y el historial en PDF.",
-        "Protección de los contadores: una actualización nunca borra tus contadores y, si desaparecen, el panel los recupera solo.",
-        "Mensaje del desarrollador en el juego: de vez en cuando el desarrollador puede enviar un mensaje que pasa una vez en una franja azul por la parte superior de la pantalla del juego, para todos (con licencia o en prueba).",
-        "Actualizaciones más ligeras: el panel pasa a descargar solo lo que cambió, en lugar del paquete completo.",
-        "Novedades de la actualización: la ventana ahora muestra todas las notas de la versión, con barra de desplazamiento.",
-        "Mejoras al cerrar el panel y correcciones generales.",
-        "Información y sitio web actualizados con todas las novedades, en portugués, inglés y español."
-      ]
-    ],
-    [
-      "v38",
-      [
-        "Desafíos con meta: nueva ventana en el Ranking (🏆 Desafíos con meta) con metas de capturas de un animal, pelajes raros (cualquiera o uno específico) y Súper raros (de cualquier animal o de uno específico), con puntos, fechas, plazo y barra de progreso.",
-        "Desafíos con meta: solo cuentan las cacerías automáticas que pasaron la Verificación de abate, hechas después de entrar. Los puntos de los desafíos completados entran en el Ranking cuando se cierra la temporada.",
-        "Ruleta diaria: nueva pestaña dentro de Desafíos. Gira una vez al día y gana 100, 80, 60, 40, 20, 10, 5 o 1 punto, que aparecen en la columna Ruleta del Ranking y suman al total. Tiene sonido de giro y de victoria.",
-        "Ruleta diaria: quien está en la prueba gratis también gira; los puntos se guardan y entran en el Ranking si se adquiere la licencia en la misma temporada.",
-        "Ranking: Temporada, Desafíos y Total aparecen en la lista, el perfil, el podio y el Salón de la Fama.",
-        "Ranking: el estado Online/Offline ahora funciona en el panel y también aparece en el ranking del sitio.",
-        "Ranking: reglas oficiales actualizadas (versión 3), con Desafíos, Desafíos con meta y Ruleta diaria.",
-        "Avisos en el juego: cuando otro jugador caza y recoge un Great One o Súper raro, aparece durante 5 segundos en la esquina de la pantalla del juego (solo con licencia). Activa o desactiva en Configuración > Avisos.",
-        "Aviso de verificación de los datos: cada 30 minutos, con el juego abierto, una franja pasa por la pantalla informando de que los datos del Ranking se verifican. Vale para todos y se puede desactivar en Configuración > Avisos.",
-        "Prueba gratis: cada 30 minutos, con el juego abierto, una franja invita a adquirir la licencia. Desaparece en cuanto activas una licencia.",
-        "Overlay automático: haz clic derecho en Overlay y marca \"Activar el Overlay al abrir el juego\". Se abre solo con el juego.",
-        "Overlay: el Overlay automático muestra el contador que esté abierto en el panel (si es el del Gamo, aparece el del Gamo).",
-        "Personalizar HUD: opción \"Mostrar solo el número (sin icono)\" para cada contador, en el HUD, el Overlay y OBS.",
-        "Los iconos que cargas en Personalizar HUD ahora aparecen exactamente como el archivo, sin contorno.",
-        "Feedback: corregido el envío de mensajes sin imagen adjunta a la Bandeja de entrada.",
-        "Información revisada, sin repeticiones y con las novedades (Ruleta, Desafíos con meta, Overlay automático y avisos), en portugués, inglés y español.",
-        "Sitio actualizado con los Desafíos con meta, la Ruleta y las nuevas funciones, en los tres idiomas.",
-        "Mejoras en la conexión al actualizar el panel.",
-        "Textos y traducciones revisados en portugués, inglés y español."
-      ]
-    ],
-    [
-      "v37",
-      [
-        "Contadores separados: en Personalizar HUD, activa \"Mover cada contador por separado (Overlay)\" para arrastrar cada contador por la pantalla y \"OBS: una imagen para cada contador\" para generar una imagen por contador. Viene desactivado.",
-        "Posición del contador: en Personalizar HUD, elige si el número va debajo, a la izquierda o a la derecha del icono.",
-        "Los iconos de Diamante, Great One, Pelaje raro, Super raro y Troll cambiados en Personalizar HUD también aparecen en el panel, con tamaño fijo.",
-        "Licencia: cada equipo usa una sola licencia; cuando termina, el panel ofrece la renovación de la licencia actual.",
-        "Información revisada, sin repeticiones, y sitio web actualizado con las nuevas funciones, en portugués, inglés y español.",
-        "Mejoras en la verificación de actualizaciones.",
-        "Actualización obligatoria: al abrir el panel, comprueba la versión nueva y se actualiza solo.",
-        "Menú lateral plegable: pasa el ratón por el borde del menú y haz clic en la barra para plegarlo o abrirlo.",
-        "Al cazar otro animal, una ventana te deja elegir entre añadir al contador, crear un contador nuevo o ignorar.",
-        "Personalizar HUD: tamaño y color propios para cada número, e iconos de Animal, Abates y Total general más grandes.",
-        "Backup Local ahora guarda en la carpeta de destino que elijas. Botones renombrados a Backup Local y Backup Drive.",
-        "Nuevo menú Extra, debajo de Feedback, con Limpiar historial y Restablecer mapa/reserva.",
-        "Modo Compacto más ligero: solo queda el botón Modo completo.",
-        "Ranking: una licencia vencida va al final de la tabla y vuelve a su posición correcta al renovar.",
-        "Textos y traducciones revisados en Portugués, Inglés y Español."
-      ]
-    ],
-    [
-      "v35",
-      [
-        "Estadísticas — cinco cuadros nuevos al final de la ventana: todo lo que ya existía sigue en el mismo lugar, y los cuadros nuevos aparecen debajo de todo. Solo usan lo que el juego realmente registra de cada captura. Las capturas antiguas, de antes de que el panel guardara arma, distancia o puntuación, no entran en estos cuadros.",
-        "Estadísticas > Armas y municiones: dos tablas, una por arma y otra por munición, con las capturas, los Diamantes, los Great One y cuántas veces la captura pasó la Verificación de abate.",
-        "Estadísticas > Distancia de los disparos: distancia media, el disparo más largo (con animal, fecha y arma) y cuántas capturas fueron de cerca (hasta 50 m), de distancia media (50 a 150 m) y de lejos (más de 150 m), en barras.",
-        "Estadísticas > Verificación de abate: cuántas capturas pasaron y cuántas NO pasaron la Verificación de abate del juego, con el porcentaje, por animal y por arma.",
-        "Estadísticas > Mejores trofeos del animal: el mayor peso y la mayor puntuación registrados de cada animal, con la fecha, la medalla y el arma usada. La puntuación solo se guarda en las capturas nuevas; el peso viene de las capturas que tienen detalles guardados.",
-        "Estadísticas > Comparar días: elige dos días y compara lado a lado el tiempo jugado, las capturas, las capturas por hora, los Diamantes, los Great One, los pelajes raros, los súper raros y los Troll. Cada día suma todo lo jugado en él (todas las sesiones), y el valor mayor de cada fila queda resaltado, menos el tiempo jugado.",
-        "Contador Troll más exacto en todos los animales: el panel ahora reconoce el nivel máximo de cada animal por la Dificultad que el juego guarda en el trofeo (la misma que define los niveles del 1 al 9 que se muestran en el juego), con el límite correcto para animales de 3, 5 y 9 niveles. Una captura se convierte en Troll cuando el animal está en el nivel máximo, la captura es limpia (pasó la Verificación de abate) y aun así recibe Oro. Esto corrige animales que quedaban fuera, como el Oso negro, cuyo peso estaba un poco por debajo del rango usado antes. Las capturas ya registradas no se recuentan; vale para las nuevas.",
-        "Estadísticas más estables al desplazarse: la ventana ya no oscila ni se deforma al arrastrar la barra de desplazamiento o bajar muy rápido con la rueda del ratón, y el reloj del juego no redibuja la pantalla mientras arrastras la barra.",
-        "Información actualizada: la regla del Troll y los cinco cuadros nuevos de las Estadísticas están explicados en portugués, inglés y español. Se quitaron las menciones a \"nombres oficiales\", porque el panel solo muestra lo que viene del propio juego.",
-        "Ranking — nueva columna Troll en la tabla, entre Súper raro y Puntos: muestra cuántos Troll ha hecho cada cazador, como las otras columnas de conteo. Los +20 o −20 puntos de cada Troll siguen dentro de los Puntos. La leyenda del Ranking explica la columna.",
-        "Sitio web: la simulación interactiva de Estadísticas incluye ahora los cinco cuadros nuevos, con datos de ejemplo, en los tres idiomas."
-      ]
-    ],
-    [
-      "v34",
-      [
-        "Ranking — Troll con puntos sorteados: cada Troll automático nuevo sortea al azar +20 o −20 puntos en el Ranking. El sorteo se repite con cada Troll, sin ningún patrón. Solo valen los Trolls nuevos (los que ya tenías no cambian) y tu puntuación total puede quedar en negativo. La leyenda \"Cómo se calculan los puntos\" y las Reglas del Ranking (ahora en la versión 2) muestran el Troll, con el +20 en verde y el −20 en rojo.",
-        "Estadísticas > Registro de capturas: al pasar el ratón sobre una captura, ahora aparecen el arma y la munición usadas, con los nombres oficiales del juego (en el idioma del panel), y la Verificación de abate: pasó o NO pasó. Es la comprobación del propio juego de que el disparo se hizo con el arma y la munición correctas y alcanzó un órgano vital. El panel solo muestra lo que el juego realmente informa: si no se conoce el nombre oficial de un arma o una munición, la línea simplemente no aparece.",
-        "Pelajes raros y variantes Great One en ventanas separadas: en la pantalla principal quedó solo un botón destacado para cada una, y la interfaz del panel quedó más pequeña. En la ventana, el nombre de cada pelaje aparece en dorado y en negrita, el contador es más grande, y la cierras con el botón Cerrar, la tecla Esc o la X. La ventana sigue al animal activo y se actualiza sola. El conteo y el menú del clic derecho (+1, −1 y Reiniciar contador) funcionan exactamente como antes.",
-        "HUD y Overlay por animal: cada animal guarda su propio HUD (el aspecto de Personalizar HUD), el lado y el tamaño del Overlay. Al cambiar de contador, el panel muestra el HUD de ese animal, y ya no el del contador anterior. Un animal nuevo se abre con el HUD predeterminado, con la imagen predeterminada del propio animal; un animal que ya personalizaste vuelve siempre como lo dejaste y solo cambia cuando tú lo cambies. La personalización que ya tenías pasa a valer para el primer animal que abras después de esta actualización. Los perfiles guardados siguen siendo comunes a todos los animales.",
-        "Feedback > Bandeja de entrada: la Bandeja de entrada ahora está dentro de la ventana del Feedback, y el botón Feedback de la barra lateral muestra cuántos mensajes sin leer tienes. Las respuestas del desarrollador aparecen como en un correo, con día, mes, año y hora (en tu hora local) en cada conversación y en cada mensaje. Puedes marcar una o más conversaciones (o usar Marcar todas) y hacer clic en Eliminar seleccionadas, eliminarlas una a una con la ✕ o usar Eliminar todas, siempre con confirmación. La conversación desaparece solo del panel y vuelve a aparecer si el desarrollador responde de nuevo.",
-        "Copia en la nube: el correo de tu cuenta de Google ahora está oculto por defecto. Usa el ojito 👁, junto a Cerrar sesión, para mostrar u ocultar el correo.",
-        "Ranking > Desafíos: nueva pestaña ℹ Cómo funciona, con el paso a paso de los desafíos (quién los crea, dónde verlos, cómo participar, qué cuenta, la puntuación y cómo salir).",
-        "Barra lateral: el botón Configuración ahora tiene el mismo destaque que los demás botones.",
-        "Información e idiomas: el botón Información se actualizó con todas las novedades de esta versión y se revisó (los elementos repetidos se unieron), y todo el panel se comprobó de nuevo en portugués, inglés y español, incluidas las ventanas de confirmación, los avisos y los mensajes de error."
-      ]
-    ],
-    [
-      "v33",
-      [
-        "Estadísticas: nuevo Registro de capturas, con una línea de tiempo y una lista de cada captura (fecha y hora, hora del juego, animal, medalla, pelaje y si fue Great One, Súper raro, Pelaje raro o Troll), y la estimación por hora jugada (capturas, diamantes, Great One, pelaje raro, súper raro y troll por hora, cada cuántas capturas debería salir el próximo y el nivel de confianza de cada número).",
-        "Estadísticas: el panel ahora lee la hora de dentro del juego. La ventana muestra el reloj del juego en vivo, el Mapa de horarios se abre en Hora del juego (con un botón para cambiar a Hora real y una línea que marca la hora actual), y hay un nuevo cuadro Mejores horas del juego (para capturas, Great One y raros). La hora del juego solo se guarda con el juego abierto y desde esta versión.",
-        "Resumen de la sesión: al cerrar el panel, una ventana muestra lo que hiciste en la sesión (capturas, raros y tiempo jugado).",
-        "Avisos opcionales (Configuración > Avisos): aviso de adelantamiento en el Ranking, diciendo exactamente quién te superó y a qué posición, y aviso cuando la meta del mes esté cerca de cumplirse.",
-        "Licencia: nuevo aviso 7 días antes de vencer, con el botón Renovar ahora. Al renovar, el tiempo se suma a la misma licencia y a la misma clave (pago automático). Si la licencia ya venció, la pantalla de acceso también trae el botón Renovar licencia actual.",
-        "Prueba gratuita: un aviso muestra lo que ofrecen el Ranking y las Estadísticas, con un acceso directo para ver los planes de licencia.",
-        "Ranking: nueva pestaña 🏁 Desafíos. Son desafíos creados por el desarrollador, con fechas, una métrica y a veces una especie; te unes a los que quieras y apareces en una tabla solo con la puntuación del desafío. También hay una caja que invita a tus amigos, con un botón a la página de licencias del sitio.",
-        "Feedback: ahora puedes incluir un informe técnico de errores (sin datos personales) y ver exactamente qué se enviará antes de enviarlo.",
-        "Información e idiomas: el botón Información fue revisado y actualizado, y todo el panel fue verificado en Portugués, Inglés y Español."
-      ]
-    ],
-    [
-      "v32",
-      [
-        "Licencia: corregida la información del plan. Los planes disponibles son 3 meses, 6 meses y permanente; el plan mensual (30 días) ya no existe y la pantalla de información ahora menciona los planes correctos.",
-        "Ranking: corregido el perfil duplicado. Cada licencia ahora mantiene un único perfil con apodo, foto y capturas reunidos.",
-        "Compra en el sitio: tras el pago, la clave de licencia ahora aparece en una ventana grande y destacada, con botones Copiar clave y Descargar .txt y los pasos para activarla.",
-        "Comprar licencia desde el panel: el botón Comprar licencia (aviso de licencia, menú Licencia y ventana de acceso) abre la página de compra del sitio web. Elige 3 meses, 6 meses o permanente, paga con Pix, tarjeta, boleto o saldo de Mercado Pago, y la clave aparece en pantalla en cuanto se confirma el pago.",
-        "Ranking: el contador de días restantes de la temporada ahora se muestra completo, en una línea justo debajo de los botones de la pantalla de inicio, en lugar de verse cortado junto al botón Ranking.",
-        "Salón de la Fama: cada temporada terminada tiene ahora un podio con los 3 primeros, foto del Ranking, historial al pasar el ratón, confeti y sonido de fuegos artificiales.",
-        "Ranking: nuevo indicador En línea/Desconectado entre Pos. y Cazador; nuevos botones ⚖ Criterios de Desempate y ★ Logros (pasa el ratón sobre los iconos de logro para ver qué son).",
-        "Feedback: ahora puedes adjuntar hasta 3 imágenes (📎) para mostrar el problema; quedan en un almacenamiento privado y solo el desarrollador las ve.",
-        "Estadísticas: el Historial de ciclos ahora es un gráfico de puntos (pasa el ratón para ver detalles), la ventana ya no parpadea y hay un botón ⟳ Actualizar estadísticas.",
-        "Ranking: tus cacerías ahora se envían y actualizan cada 30 segundos (antes, 5 minutos).",
-        "Corrección: después de un Great One, el contador de Capturas continúa desde el número que se veía en pantalla (antes podía saltar a la cuenta automática si había un ajuste manual)."
-      ]
-    ],
-    [
-      "v31",
-      [
-        "Comprar licencia desde el panel: el botón Comprar licencia (aviso de licencia, menú Licencia y ventana de acceso) abre la página de compra del sitio web. Elige 3 meses, 6 meses o permanente, paga con Pix, tarjeta, boleto o saldo de Mercado Pago, y la clave aparece en pantalla en cuanto se confirma el pago.",
-        "Ranking: el contador de días restantes de la temporada ahora se muestra completo, en una línea justo debajo de los botones de la pantalla de inicio, en lugar de verse cortado junto al botón Ranking.",
-        "Salón de la Fama: cada temporada terminada tiene ahora un podio con los 3 primeros, foto del Ranking, historial al pasar el ratón, confeti y sonido de fuegos artificiales.",
-        "Ranking: nuevo indicador En línea/Desconectado entre Pos. y Cazador; nuevos botones ⚖ Criterios de Desempate y ★ Logros (pasa el ratón sobre los iconos de logro para ver qué son).",
-        "Feedback: ahora puedes adjuntar hasta 3 imágenes (📎) para mostrar el problema; quedan en un almacenamiento privado y solo el desarrollador las ve.",
-        "Estadísticas: el Historial de ciclos ahora es un gráfico de puntos (pasa el ratón para ver detalles), la ventana ya no parpadea y hay un botón ⟳ Actualizar estadísticas.",
-        "Ranking: tus cacerías ahora se envían y actualizan cada 30 segundos (antes, 5 minutos).",
-        "Corrección: después de un Great One, el contador de Capturas continúa desde el número que se veía en pantalla (antes podía saltar a la cuenta automática si había un ajuste manual)."
-      ]
-    ],
-    [
-      "v30",
-      [
-        "Nuevo Ranking de cazadores con licencia (botón Ranking): Cacerías, Great One, Diamante, Pelaje raro, Súper raro y Puntos por temporada, contando solo las cacerías automáticas. También hay Semana, Por especie, búsqueda, Salón de la Fama, ★ Récords, ⚖ Reglas y ⛔ Baneos.",
-        "En el Ranking: foto y apodo, logros en el perfil del cazador, Seguir amigos (el perfil muestra cuántos seguidores tiene el cazador) y reacciones de celebración ⭐ 🚀 🎉 🔥 en los perfiles.",
-        "Reiniciar contador y Great One: elige entre reiniciar solo Abates o todos los contadores. Si el Great One se encuentra con el panel cerrado, la elección aparece al abrirlo (después de los créditos) y se conservan los abates hechos después.",
-        "Estadísticas: nuevo Historial de ciclos, con los datos reales de cada Great One encontrado, y los promedios de abates, Diamantes, pelajes raros y Súper raros hasta encontrar un Great One.",
-        "Nuevo botón Feedback, debajo de Copia en la nube: envía al desarrollador un bug, una opinión o una sugerencia.",
-        "Personalizar HUD: las imágenes PNG con fondo transparente se cargan tal cual, sin quitar el fondo, en el Overlay y en el HUD de OBS/Streamlabs.",
-        "Eliminación automática del fondo mejorada para JPG, WEBP, BMP y GIF: las astas, cuernos y otras partes finas de los animales ya no se cortan.",
-        "Textos y ventana Información actualizados en portugués, inglés y español."
-      ]
-    ],
-    [
-      "v29",
-      [
-        "Estadísticas alineadas con los contadores: la ventana ahora tiene el cuadro Contadores con Abates, Total general, Diamante, Great One, Pelaje raro, Super raro y Troll exactamente como en el panel. Para cada uno muestra cuánto viene del historial por día y cuánto se añadió manualmente (introducido o ajustado a mano, o traído de otros contadores usados anteriormente). Troll también entra ahora en el historial, y Great One ya no se cuenta como Pelaje raro en las Estadísticas.",
-        "Contadores de Pelaje raro y Super raro revisados: el número de cada icono es la suma de las casillas de su grupo (Pelaje raro = pelajes raros de animales que no son Diamante; Super raro = Diamantes con pelaje raro) más los ajustes manuales libres. Un Diamante con pelaje raro cuenta solo en Super raro, y las variantes Great One tienen contadores propios y no entran en Pelaje raro. Las casillas de pelaje siguen sumando los dos grupos. Esto corrige los pelajes raros automáticos (como el eritrístico del gamo) que podían no aparecer en el número del icono en contadores largos. Los 433 pelajes raros del catálogo se probaron en el recuento.",
-        "Introducir manualmente y Quitar manualmente en los contadores: al hacer clic derecho en Diamante, Great One, Pelaje raro, Super raro o Troll, además de +1 y −1 ahora puedes sumar o restar una cantidad escrita. Introducir manualmente suma a lo que ya hay (con 100 en el contador, introducir 200 da 300) y Quitar manualmente resta. En Pelaje raro y Super raro, +1 y −1 siguen pidiendo el pelaje, pero Introducir manualmente y Quitar manualmente no: solo cambian el número del icono, sin tocar las casillas de pelaje, Abates ni el Total general; en Troll el panel pregunta el pelaje una vez y vale para todos; en Great One pide una única confirmación. Si no se puede quitar todo lo pedido, el panel avisa cuántos se quitaron. En Diamante, sumar o restar también suma o resta en Abates y en el Total general, como ocurre con el Troll.",
-        "El HUD ahora también es compatible con Streamlabs. El HUD transparente funciona igual en OBS Studio y en Streamlabs (Streamlabs Desktop): los pasos son los mismos y el panel genera los mismos PNG horizontal y vertical. Ventanas, menús, sugerencias, mensajes y la sección Información ahora mencionan ambos programas.",
-        "Copia en la nube: la ventana ya no se queda atascada en \"Enviando a la nube…\". Cuando termina un envío, una comprobación o una actualización, el resultado aparece al instante (hora de la copia y cuántos archivos se enviaron).",
-        "Copia en la nube: la ventana \"Guardado distinto en la nube\" vuelve a abrirse correctamente cuando tu guardado y el de la nube son diferentes. Ahí eliges entre actualizar este equipo con la nube, enviar este equipo a la nube o decidir después.",
-        "Copia en la nube: si algo falla al mostrar el resultado, el panel avisa y libera los botones en lugar de quedarse parado. Usa Comprobar ahora para confirmar que la copia terminó.",
-        "Revisión en 3 idiomas (portugués, inglés y español) de los mensajes nuevos de la Copia en la nube."
-      ]
-    ],
-    [
-      "v28",
-      [
-        "Nuevo botón Overlay: muestra el HUD sobre el juego, en modo ventana o pantalla completa sin bordes, sin necesitar OBS. Es opcional y no cambia el HUD de la transmisión. No funciona en pantalla completa exclusiva (limitación de Windows): usa ventana o ventana sin bordes.",
-        "El Overlay es igual al HUD que va a OBS: usa exactamente lo que definiste en Personalizar HUD (iconos, tamaños, colores, textos y qué contadores aparecen), tanto en horizontal como en vertical.",
-        "Posición del Overlay: izquierda, derecha, horizontal arriba u horizontal abajo (clic derecho en el botón Overlay). El cambio es instantáneo, sin apagar y encender, y mantiene tu personalización en todas las posiciones.",
-        "Arrastra el Overlay a cualquier lugar de la pantalla: pasa el ratón sobre el icono del animal y, cuando aparezca la indicación de arrastre, mantén y mueve. La posición se guarda; elegir una posición predefinida devuelve el Overlay al borde.",
-        "Tamaño del Overlay: barra de ajuste libre del 10% al 100% (clic derecho en Overlay, luego Tamaño del Overlay). Horizontal y vertical usan siempre la misma escala.",
-        "Los clics pasan directamente al juego; solo el icono del animal captura el ratón (para arrastrar). Si transmites toda la pantalla en OBS, el HUD aparecerá dos veces; captura solo la ventana del juego.",
-        "Los botones HUD y Overlay activos ahora se ponen en verde, distinto de los demás botones, para saber qué está encendido. Ambos tienen sugerencias que explican cómo funcionan y sus límites.",
-        "Personalizar HUD: al hacer clic en Aplicar, un mensaje confirma que la personalización se guardó. Se quitó la sección repetida Iconos de las etiquetas; los iconos se siguen eligiendo en las tarjetas de cada contador.",
-        "Personalizar HUD: el HUD horizontal y el vertical ahora siguen exactamente la misma personalización. Al cambiar uno, el otro lo acompaña.",
-        "Los iconos e imágenes cargados en Personalizar HUD quedan mucho más limpios: se rehízo la eliminación de fondo para quitar manchas y residuos alrededor del dibujo.",
-        "Corrección del contador Troll: animales que no estaban en el nivel máximo (por ejemplo, un gamo y un alce de clase 4) se contaban como Troll por error. Ahora, además del nivel máximo, el panel también comprueba el peso del animal y solo cuenta un Troll cuando realmente está dentro del rango de peso del nivel máximo de la especie. Si un Troll ya se contó mal, ajústalo con clic derecho en el número del Troll.",
-        "Revisión completa de los 3 idiomas (portugués, inglés y español): mensajes del actualizador, de la copia en la nube y del inicio de sesión de Google, errores de GitHub, menús, sugerencias y la ventana Información, incluido el Overlay."
-      ]
-    ],
-    [
-      "v27",
-      [
-        "El contador Abates (desde el último Great One), con −1, +1 y Reiniciar contador, ahora solo aparece para animales que tienen Great One; en los demás solo se muestra el Total general.",
-        "En el HUD de la retransmisión, el contador de Abates posterior al último Great One, su etiqueta y el icono Great One solo aparecen cuando el animal activo tiene Great One.",
-        "Modo Compacto: la ventana ahora termina justo debajo del bloque USUARIOS, sin el pie Personalizar HUD/HUD, y la altura se recalcula cuando cargan los números.",
-        "Personalizar HUD: la etiqueta de Abates y la etiqueta del Total general ahora son opciones separadas, en texto de dos líneas, y cada etiqueta pertenece solo a su icono.",
-        "Cuando el Total general queda solo (animal sin Great One), adopta el aspecto del contador Abates: mismo color, tamaño y posición.",
-        "Nuevas Estadísticas por contador: botón en el cuadro del animal con vista previa, ventana por mes con tiempo jugado (solo con el juego abierto), capturas por día y por sesión, evolución diaria con picos, trofeos (con pelaje raro y super raro), metas, mejores marcas, racha de días, mapa de horarios, reservas, resumen mensual, ranking de todos los contadores, exportación a imagen/CSV y respaldo solo de las estadísticas.",
-        "Textos y ventana de Información actualizados."
-      ]
-    ],
-    [
-      "v26",
-      [
-        "Nuevo mapa de Zonas de necesidad: elige reserva, animal y tipo de zona (Comida, Bebida, Descanso o Todas) y ve las zonas en el mapa, con los horarios de cada tipo debajo de los botones de zoom.",
-        "Zoom con la rueda del ratón y arrastre del mapa, válidos solo dentro de la ventana del mapa; Restablecer zoom vuelve a la vista completa.",
-        "Las zonas ahora provienen de una referencia fija, sin leer la partida para mostrar los puntos; los horarios siguen viniendo de tu partida.",
-        "Botón Zonas de necesidad reubicado en la barra lateral, entre Modo Compacto y Limpiar historial.",
-        "Modo Compacto renombrado y la ventana ajusta su altura para mostrar toda la barra lateral sin cortes.",
-        "Copia en la nube muestra el intervalo configurado de la copia automática.",
-        "Textos revisados en los tres idiomas y ventana de Información actualizada con las novedades, sin repeticiones."
-      ]
-    ],
-    [
-      "v25",
-      [
-        "Nueva Copia en la nube (Google Drive): envía la partida a una carpeta privada del panel en tu cuenta de Google, con copia manual o automática, conserva 2 versiones y descarga de vuelta sustituyendo solo lo que cambió.",
-        "Mis contadores ahora muestra primero la lista de reservas; haz clic en una reserva para expandir sus contadores dentro de la misma ventana, sin abrir una ventana nueva por reserva.",
-        "La ventana de Información del animal ahora indica cuándo la especie tiene una variante Great One reconocida.",
-        "El panel ahora se adapta mejor a distintas resoluciones y escalas de pantalla de Windows."
-      ]
-    ],
-    [
-      "v24",
-      [
-        "Las ventanas del panel tienen títulos propios y mejores controles para capturarlas en OBS.",
-        "Catálogo de las 127 especies, alerta sonora para especies desconocidas y selección del origen local de la partida.",
-        "Editor HUD con perfiles, iconos y tamaños personalizables; modo compacto, alineación y herramientas de copia/restablecimiento.",
-        "Detalles de animales y galería de pelajes/probabilidades en una sola ventana capturable en OBS.",
-        "Totales históricos de Trial y Licenciados, actualizados cada 20 minutos, y contador de usuarios simultáneos.",
-        "La detección automática de Troll compara la población antes/después y solo marca una eliminación única con potencial Diamante, nivel máximo, Oro e integridad aprobada. No adivina si hay ambigüedad. El icono Troll ya no tiene halo exterior."
-      ]
-    ]
+  [
+   "v39",
+   [
+    "Total Great One e Total Super raro: novos contadores gerais que somam todos os seus contadores, no painel, no HUD e no Overlay, cada um com o próprio menu e o próprio Zerar.",
+    "Abates: −1, +1, Inserir quantidade e Zerar Contador agora ficam no clique direito em Abates.",
+    "Super raro: Inserir e Remover Manualmente pedem a pelagem e a quantidade e contam também em Diamante.",
+    "Great One: +1, −1, Inserir e Remover Manualmente pedem a variante.",
+    "Ícones dos contadores mais nítidos, Great One um pouco maior e novos ícones de Abates e Total no HUD.",
+    "Personalizar HUD: na primeira vez, todas as opções vêm marcadas.",
+    "Pelagens raras e variantes Great One com os nomes oficiais do jogo, em Português, Inglês e Espanhol.",
+    "Novo Contador: a busca procura o animal em todas as reservas enquanto você digita.",
+    "Modo Compacto: com o menu recolhido, o botão aparece no rodapé.",
+    "Perfil do caçador: a lista de quem segue cada caçador agora é pública, e cada comemoração tem a sua animação.",
+    "Desafios: desafios diários fixos todos os dias, lista agrupada em Diários, Semanais e Mensais, com ícone de situação.",
+    "Metas: começam sozinhas com a temporada e todo caçador do Ranking participa sem precisar entrar.",
+    "Teste grátis: também participa dos Desafios e das Metas.",
+    "Banimentos: cada caçador aparece recolhido; o + mostra o motivo, a duração, a prova e o histórico em PDF.",
+    "Proteção dos contadores: a atualização nunca apaga os seus contadores e, se eles sumirem, o painel recupera sozinho.",
+    "Mensagem do desenvolvedor no jogo: de vez em quando o desenvolvedor pode enviar um recado que passa em uma faixa azul pelo alto da tela do jogo, uma vez, para todos (com licença ou em teste).",
+    "Atualizações mais leves: o painel passa a baixar só o que mudou, em vez do pacote inteiro.",
+    "Novidades da atualização: a janela agora mostra todas as notas da versão, com barra de rolagem.",
+    "Melhorias ao fechar o painel e correções gerais.",
+    "Informações e site atualizados com todas as novidades, em Português, Inglês e Espanhol."
+   ]
+  ],
+  [
+   "v38",
+   [
+    "Desafios com meta: nova janela no Ranking (🏆 Desafios com meta) com metas de abates de um animal, pelagens raras (qualquer uma ou uma específica) e Super raros (de qualquer animal ou de um específico), com pontos, datas, prazo e barra de progresso.",
+    "Desafios com meta: só contam os abates automáticos que passaram na Verificação de abate, feitos depois de você entrar. Os pontos dos desafios concluídos entram no Ranking quando a temporada é encerrada.",
+    "Roleta diária: nova aba dentro de Desafios. Gire uma vez por dia e ganhe 100, 80, 60, 40, 20, 10, 5 ou 1 ponto, que aparecem na coluna Roleta do Ranking e somam no total. Tem som de giro e de vitória.",
+    "Roleta diária: quem está no teste grátis também gira; os pontos ficam guardados e entram no Ranking se a licença for adquirida na mesma temporada.",
+    "Ranking: Temporada, Desafios e Total aparecem na lista, no perfil, no pódio e no Hall da Fama.",
+    "Ranking: o status Online/Offline agora funciona no painel e também aparece no ranking do site.",
+    "Ranking: Regras oficiais atualizadas (versão 3), com Desafios, Desafios com meta e Roleta diária.",
+    "Avisos no jogo: quando outro jogador abate e recolhe um Great One ou Super raro, aparece por 5 segundos no canto da tela do jogo (só com licença). Ligue ou desligue em Configurações > Avisos.",
+    "Aviso de verificação dos dados: a cada 30 minutos, com o jogo aberto, uma faixa passa pela tela informando que os dados do Ranking são verificados. Vale para todos e dá para desligar em Configurações > Avisos.",
+    "Teste grátis: a cada 30 minutos, com o jogo aberto, uma faixa convida a adquirir a licença. Ela desaparece assim que você ativa uma licença.",
+    "Overlay automático: clique com o botão direito em Overlay e marque \"Ligar o Overlay ao abrir o jogo\". Ele abre sozinho com o jogo.",
+    "Overlay: o Overlay automático mostra o contador que estiver aberto no painel (se for o do Gamo, aparece o do Gamo).",
+    "Personalizar HUD: opção \"Mostrar só o número (sem ícone)\" para cada contador, no HUD, no Overlay e no OBS.",
+    "Os ícones que você carrega em Personalizar HUD agora aparecem exatamente como o arquivo, sem contorno.",
+    "Feedback: corrigido o envio de mensagens sem imagem anexada para a Caixa de entrada.",
+    "Informações revisadas, sem repetições e com as novidades (Roleta, Desafios com meta, Overlay automático e avisos), em Português, Inglês e Espanhol.",
+    "Site atualizado com os Desafios com meta, a Roleta e os novos recursos, nos três idiomas.",
+    "Melhorias na conexão ao atualizar o painel.",
+    "Textos e traduções revisados em Português, Inglês e Espanhol."
+   ]
+  ],
+  [
+   "v37",
+   [
+    "Contadores separados: em Personalizar HUD, ative \"Mover cada contador separadamente (Overlay)\" para arrastar cada contador pela tela e \"OBS: uma imagem para cada contador\" para gerar uma imagem por contador. Vem desligado.",
+    "Posição do contador: em Personalizar HUD, escolha se o número fica abaixo, à esquerda ou à direita do ícone.",
+    "Os ícones de Diamante, Great One, Pelagem rara, Super raro e Troll trocados em Personalizar HUD também aparecem no painel, em tamanho fixo.",
+    "Licença: cada computador usa uma licença só; quando ela termina, o painel oferece a renovação da licença atual.",
+    "Informações revisadas, sem repetições, e site atualizado com os recursos novos, em Português, Inglês e Espanhol.",
+    "Melhorias na verificação de atualizações.",
+    "Atualização obrigatória: ao abrir o painel, ele confere a versão nova e atualiza sozinho.",
+    "Menu lateral recolhível: passe o mouse na borda do menu e clique na barra para recolher ou abrir.",
+    "Ao abater outro animal, uma janela deixa você escolher entre incluir no contador, criar um contador novo ou ignorar.",
+    "Personalizar HUD: tamanho e cor próprios para cada número, e ícones de Animal, Abates e Total Geral maiores.",
+    "Backup Local agora salva na pasta de destino que você escolher. Botões renomeados para Backup Local e Backup Drive.",
+    "Novo menu Extra, abaixo de Feedback, com Limpar Histórico e Resetar Mapa/Reserva.",
+    "Modo Compacto mais enxuto: fica só o botão Modo completo.",
+    "Ranking: licença expirada vai para o fim da tabela e volta à posição certa ao renovar.",
+    "Textos e traduções revisados em Português, Inglês e Espanhol."
+   ]
+  ],
+  [
+   "v35",
+   [
+    "Estatísticas — cinco quadros novos no fim da janela: tudo o que já existia continua no mesmo lugar, e os quadros novos aparecem abaixo de tudo. Eles usam só o que o jogo realmente grava de cada abate. Abates antigos, de antes de o painel guardar arma, distância ou pontuação, não entram nesses quadros.",
+    "Estatísticas > Armas e munições: duas tabelas, uma por arma e outra por munição, com os abates, os Diamantes, os Great One e quantas vezes o abate passou na Verificação de abate.",
+    "Estatísticas > Distância dos tiros: distância média, o tiro mais longo (com animal, data e arma) e quantos abates foram de perto (até 50 m), de média distância (50 a 150 m) e de longe (mais de 150 m), em barras.",
+    "Estatísticas > Verificação de abate: quantos abates passaram e quantos NÃO passaram na Verificação de abate do jogo, com a porcentagem, por animal e por arma.",
+    "Estatísticas > Melhores troféus do animal: o maior peso e a maior pontuação já registrados de cada animal, com a data, a medalha e a arma usada. A pontuação só é guardada nos abates novos; o peso vem dos abates que têm detalhes gravados.",
+    "Estatísticas > Comparar dias: escolha dois dias e veja lado a lado o tempo jogado, os abates, os abates por hora, os Diamantes, os Great One, as pelagens raras, os super raros e os Troll. Cada dia soma tudo o que foi jogado nele (todas as sessões), e o valor maior de cada linha fica destacado, menos o tempo jogado.",
+    "Contador Troll mais exato em todos os animais: o painel agora reconhece o nível máximo de cada animal pela Dificuldade que o jogo grava no troféu (a mesma que define os níveis de 1 a 9 mostrados no jogo), com o limite certo para animais de 3, 5 e 9 níveis. Um abate vira Troll quando o animal está no nível máximo, o abate é limpo (passou na Verificação de abate) e mesmo assim recebe Ouro. Isso corrige animais que ficavam de fora, como o Urso-negro, que tinha o peso um pouco abaixo da faixa usada antes. Abates já registrados não são recontados; vale para os novos.",
+    "Estatísticas mais estáveis ao rolar: a janela não oscila nem se desfigura mais ao arrastar a barra de rolagem ou descer muito rápido com a roda do mouse, e o relógio do jogo não redesenha a tela enquanto você arrasta a barra.",
+    "Informações atualizada: a regra do Troll e os cinco quadros novos das Estatísticas estão explicados em Português, Inglês e Espanhol. As menções a \"nomes oficiais\" foram retiradas, porque o painel só mostra o que vem do próprio jogo.",
+    "Ranking — nova coluna Troll na tabela, entre Super raro e Pontos: mostra quantos Trolls cada caçador já fez, como as outras colunas de contagem. Os +20 ou −20 pontos de cada Troll continuam dentro dos Pontos. A legenda do Ranking explica a coluna.",
+    "Site: a simulação interativa de Estatísticas ganhou os cinco quadros novos, com dados de exemplo, nos três idiomas."
+   ]
+  ],
+  [
+   "v34",
+   [
+    "Ranking — Troll com pontos sorteados: cada Troll automático novo sorteia, ao acaso, +20 ou −20 pontos no Ranking. O sorteio é refeito a cada Troll, sem padrão nenhum. Só valem os Trolls novos (os que você já tinha não mudam) e a sua pontuação total pode ficar negativa. A legenda \"Como os pontos são calculados\" e as Regras do Ranking (agora na versão 2) mostram o Troll, com o +20 em verde e o −20 em vermelho.",
+    "Estatísticas > Registro de abates: ao passar o mouse sobre um abate, agora aparecem a arma e a munição usadas, com os nomes oficiais do jogo (no idioma do painel), e a Verificação de abate: passou ou NÃO passou. Ela é a conferência do próprio jogo de que o tiro foi dado com a arma e a munição certas e acertou um órgão vital. O painel só mostra o que o jogo realmente informa: se o nome oficial de uma arma ou munição não for conhecido, a linha simplesmente não aparece.",
+    "Pelagens Raras e Variantes Great One em janelas separadas: na tela principal ficou só um botão destacado para cada uma, e a interface do painel ficou menor. Na janela, o nome de cada pelagem aparece em dourado e em negrito, o contador é maior, e você fecha pelo botão Fechar, pela tecla Esc ou pelo X. A janela acompanha o animal ativo e se atualiza sozinha. A contagem e o menu do clique direito (+1, −1 e Zerar Contador) funcionam exatamente como antes.",
+    "HUD e Overlay por animal: cada animal guarda o seu próprio HUD (o visual do Personalizar HUD), o lado e o tamanho do Overlay. Ao trocar de contador, o painel mostra o HUD daquele animal, e não mais o do contador anterior. Um animal novo abre com o HUD padrão, com a imagem padrão do próprio animal; um animal que você já personalizou volta sempre como você deixou e só muda quando você mudar. A personalização que você já tinha passa a valer para o primeiro animal que abrir depois desta atualização. Os perfis salvos continuam sendo comuns a todos os animais.",
+    "Feedback > Caixa de entrada: a Caixa de entrada agora fica dentro da janela do Feedback, e o botão Feedback da barra lateral mostra quantas mensagens não lidas você tem. As respostas do desenvolvedor aparecem como em um e-mail, com dia, mês, ano e hora (no seu horário) em cada conversa e em cada mensagem. Você pode marcar uma ou mais conversas (ou usar Marcar todas) e clicar em Excluir selecionadas, excluir uma a uma pelo ✕ ou usar Excluir todas, sempre com confirmação. A conversa some só do painel e volta a aparecer se o desenvolvedor responder de novo.",
+    "Backup na Nuvem: o e-mail da sua conta Google agora fica oculto por padrão. Use o olhinho 👁, ao lado de Sair da conta, para mostrar ou ocultar o e-mail.",
+    "Ranking > Desafios: nova aba ℹ Como funciona, com o passo a passo dos desafios (quem cria, onde ver, como participar, o que conta, a pontuação e como sair).",
+    "Barra lateral: o botão Configurações ganhou o mesmo destaque dos demais botões.",
+    "Informações e idiomas: o botão Informações foi atualizado com todas as novidades desta versão e revisado (itens repetidos foram unidos), e todo o painel foi conferido de novo em Português, Inglês e Espanhol, incluindo janelas de confirmação, avisos e mensagens de erro."
+   ]
+  ],
+  [
+   "v33",
+   [
+    "Estatísticas: novo Registro de abates, com uma linha do tempo e uma lista de cada abate (data e hora, hora do jogo, animal, medalha, pelagem e se foi Great One, Super raro, Pelagem rara ou Troll), e a estimativa por hora jogada (abates, diamantes, Great One, pelagem rara, super raro e troll por hora, a cada quantos abates deve sair o próximo e o nível de confiança de cada número).",
+    "Estatísticas: o painel agora lê a hora de dentro do jogo. A janela mostra o relógio do jogo ao vivo, o Mapa de horários abre em Hora do jogo (com botão para alternar para Hora real e uma linha marcando a hora atual), e há o novo quadro Melhores horas do jogo (para abates, Great One e raros). A hora do jogo só é gravada com o jogo aberto e a partir desta versão.",
+    "Resumo da sessão: ao fechar o painel, uma janela mostra o que você fez na sessão (abates, raros e tempo jogado).",
+    "Avisos opcionais (Configurações > Avisos): aviso de ultrapassagem no Ranking, dizendo exatamente quem passou você e para qual posição, e aviso quando a meta do mês estiver perto de ser batida.",
+    "Licença: novo aviso 7 dias antes de vencer, com o botão Renovar agora. Ao renovar, o tempo é somado à mesma licença e à mesma chave (pagamento automático). Se a licença já expirou, a tela de acesso também traz o botão Renovar licença atual.",
+    "Teste gratuito: um aviso mostra o que o Ranking e as Estatísticas oferecem, com atalho para ver os planos de licença.",
+    "Ranking: nova aba 🏁 Desafios. São desafios criados pelo desenvolvedor, com datas, métrica e, às vezes, uma espécie; você entra nos que quiser e aparece numa tabela só com a pontuação do desafio. Também há uma caixa convidando amigos, com botão para a página de licenças do site.",
+    "Feedback: agora você pode incluir um relatório técnico de erros (sem dados pessoais) e ver exatamente o que será enviado antes de enviar.",
+    "Informações e idiomas: o botão Informações foi revisado e atualizado, e todo o painel foi conferido em Português, Inglês e Espanhol."
+   ]
+  ],
+  [
+   "v32",
+   [
+    "Licença: corrigida a informação de plano. Os planos disponíveis são 3 meses, 6 meses e permanente; o plano mensal (30 dias) não existe mais e a tela de informações agora cita os planos corretos.",
+    "Ranking: corrigido o perfil duplicado. Cada licença agora mantém um único perfil com apelido, foto e abates reunidos.",
+    "Compra pelo site: após o pagamento, a chave de licença agora aparece em uma janela grande em destaque, com botões Copiar chave e Baixar .txt e o passo a passo para ativar.",
+    "Comprar licença pelo painel: o botão Comprar licença (aviso de licença, menu Licença e janela de acesso) abre a página de compra do site. Escolha 3 meses, 6 meses ou permanente, pague com Pix, cartão, boleto ou saldo do Mercado Pago e a chave aparece na tela assim que o pagamento é confirmado.",
+    "Ranking: o contador de dias restantes da temporada agora aparece inteiro, em uma linha logo abaixo dos botões da tela inicial, em vez de ficar cortado ao lado do botão Ranking.",
+    "Hall da Fama: agora cada temporada encerrada tem um pódio com os 3 primeiros, foto do Ranking, histórico ao passar o mouse, confetes e som de fogos de artifício.",
+    "Ranking: novo sinalizador Online/Offline entre Pos. e Caçador; novos botões ⚖ Critérios de Desempate e ★ Conquistas (passe o mouse nos ícones de conquista para ver o que são).",
+    "Feedback: agora você pode anexar até 3 imagens (📎) para mostrar o problema; elas ficam num armazenamento privado e só o desenvolvedor vê.",
+    "Estatísticas: o Histórico de ciclos agora é um gráfico de pontos (passe o mouse para ver os detalhes), a janela não pisca mais e há o botão ⟳ Atualizar estatísticas.",
+    "Ranking: seus abates agora são enviados e atualizados a cada 30 segundos (antes, 5 minutos).",
+    "Correção: depois de um Great One, o contador Abates continua do número que aparecia na tela (antes podia pular para a contagem automática quando havia ajuste manual)."
+   ]
+  ],
+  [
+   "v31",
+   [
+    "Comprar licença pelo painel: o botão Comprar licença (aviso de licença, menu Licença e janela de acesso) abre a página de compra do site. Escolha 3 meses, 6 meses ou permanente, pague com Pix, cartão, boleto ou saldo do Mercado Pago e a chave aparece na tela assim que o pagamento é confirmado.",
+    "Ranking: o contador de dias restantes da temporada agora aparece inteiro, em uma linha logo abaixo dos botões da tela inicial, em vez de ficar cortado ao lado do botão Ranking.",
+    "Hall da Fama: agora cada temporada encerrada tem um pódio com os 3 primeiros, foto do Ranking, histórico ao passar o mouse, confetes e som de fogos de artifício.",
+    "Ranking: novo sinalizador Online/Offline entre Pos. e Caçador; novos botões ⚖ Critérios de Desempate e ★ Conquistas (passe o mouse nos ícones de conquista para ver o que são).",
+    "Feedback: agora você pode anexar até 3 imagens (📎) para mostrar o problema; elas ficam num armazenamento privado e só o desenvolvedor vê.",
+    "Estatísticas: o Histórico de ciclos agora é um gráfico de pontos (passe o mouse para ver os detalhes), a janela não pisca mais e há o botão ⟳ Atualizar estatísticas.",
+    "Ranking: seus abates agora são enviados e atualizados a cada 30 segundos (antes, 5 minutos).",
+    "Correção: depois de um Great One, o contador Abates continua do número que aparecia na tela (antes podia pular para a contagem automática quando havia ajuste manual)."
+   ]
+  ],
+  [
+   "v30",
+   [
+    "Novo Ranking dos caçadores licenciados (botão Ranking): Abates, Great One, Diamante, Pelagem rara, Super raro e Pontos por temporada, só com abates automáticos. Também há Semana, Por espécie, busca, Hall da Fama, ★ Recordes, ⚖ Regras e ⛔ Banimentos.",
+    "No Ranking: foto e apelido, conquistas no perfil do caçador, Seguir amigos (o perfil mostra quantos seguidores o caçador tem) e reações de comemoração ⭐ 🚀 🎉 🔥 nos perfis.",
+    "Zerar Contador e Great One: escolha zerar só Abates ou todos os contadores. Se o Great One for encontrado com o painel fechado, a escolha aparece ao abrir (depois dos créditos) e os abates feitos depois dele são mantidos.",
+    "Estatísticas: novo Histórico de ciclos, com os dados reais de cada Great One encontrado, e as médias de abates, Diamantes, pelagens raras e Super raros até achar um Great One.",
+    "Novo botão Feedback, abaixo de Backup na Nuvem: envie ao desenvolvedor um bug, uma opinião ou uma sugestão.",
+    "Personalizar HUD: imagens PNG com fundo transparente são carregadas direto, sem remover o fundo, no Overlay e no HUD do OBS/Streamlabs.",
+    "Remoção automática de fundo melhorada para JPG, WEBP, BMP e GIF: chifres, galhadas e outras partes finas dos animais não são mais cortados.",
+    "Textos e a janela Informações atualizados em português, inglês e espanhol."
+   ]
+  ],
+  [
+   "v29",
+   [
+    "Estatísticas alinhadas com os contadores: a janela ganhou o quadro Contadores, com Abates, Total Geral, Diamante, Great One, Pelagem rara, Super raro e Troll exatamente como no painel. Para cada um, mostra quanto vem do histórico por dia e quanto foi adicionado manualmente (inserido ou ajustado à mão, ou trazido de outros contadores usados anteriormente). Troll agora também entra no histórico, e Great One não é mais contado como Pelagem rara nas Estatísticas.",
+    "Contadores de Pelagem rara e Super raro revisados: o número de cada ícone é a soma das caixinhas do seu grupo (Pelagem rara = pelagens raras de animais que não são Diamante; Super raro = Diamantes com pelagem rara) mais os ajustes manuais livres. Um Diamante com pelagem rara conta só em Super raro, e as variantes Great One têm contadores próprios e não entram em Pelagem rara. As caixinhas de pelagem continuam somando os dois grupos. Isso corrige as pelagens raras automáticas (como a eritrística do gamo) que podiam não aparecer no número do ícone em contadores longos. As 433 pelagens raras do catálogo foram testadas na contagem.",
+    "Inserir Manualmente e Remover Manualmente nos contadores: ao clicar com o botão direito em Diamante, Great One, Pelagem rara, Super raro ou Troll, além de +1 e −1, você agora pode somar ou subtrair uma quantidade digitada. Inserir Manualmente soma ao que já existe (com 100 no contador, inserir 200 resulta em 300) e Remover Manualmente subtrai. Em Pelagem rara e Super raro, +1 e −1 continuam pedindo a pelagem, mas Inserir Manualmente e Remover Manualmente não pedem: só mudam o número do ícone, sem alterar as caixinhas de pelagem, Abates nem Total Geral; no Troll o painel pergunta a pelagem uma vez e ela vale para todos; em Great One pede uma única confirmação. Se não der para remover tudo o que foi pedido, o painel avisa quantos foram removidos. Em Diamante, somar ou subtrair também soma ou subtrai em Abates e no Total Geral, como acontece com o Troll.",
+    "O HUD também é compatível com o Streamlabs. O HUD transparente funciona da mesma forma no OBS Studio e no Streamlabs (Streamlabs Desktop): os passos são os mesmos e o painel gera os mesmos PNGs horizontal e vertical. Janelas, menus, dicas, mensagens e a seção Informações agora citam os dois programas.",
+    "Backup na Nuvem: a janela não fica mais presa em \"Enviando para a nuvem…\". Quando o envio, a verificação ou a atualização termina, o resultado aparece na hora (horário do backup, quantos arquivos foram enviados).",
+    "Backup na Nuvem: a janela \"Save diferente na nuvem\" voltou a abrir corretamente quando o seu save e o da nuvem são diferentes. Nela você escolhe entre atualizar este computador com a nuvem, enviar este computador para a nuvem ou decidir depois.",
+    "Backup na Nuvem: se algo der errado ao mostrar o resultado, o painel avisa e libera os botões em vez de ficar parado. Use Verificar agora para conferir se o backup foi concluído.",
+    "Revisão em 3 idiomas (português, inglês e espanhol) das mensagens novas do Backup na Nuvem."
+   ]
+  ],
+  [
+   "v28",
+   [
+    "Novo botão Overlay: mostra o HUD por cima do jogo, em modo janela ou tela cheia sem bordas, sem precisar do OBS. É opcional e não altera o HUD da transmissão. Não funciona em tela cheia exclusiva (limitação do Windows): use janela ou janela sem bordas.",
+    "O Overlay é igual ao HUD que vai para o OBS: usa exatamente o que você definiu em Personalizar HUD (ícones, tamanhos, cores, textos e quais contadores aparecem), tanto na horizontal quanto na vertical.",
+    "Posição do Overlay: esquerda, direita, horizontal em cima ou horizontal embaixo (botão direito no botão Overlay). A troca é instantânea, sem precisar desligar e ligar, e mantém sua personalização em todas as posições.",
+    "Arraste o Overlay para qualquer lugar da tela: passe o mouse sobre o ícone do animal e, quando aparecer a indicação de arrastar, segure e mova. A posição fica salva; escolher uma posição pronta devolve o Overlay à borda.",
+    "Tamanho do Overlay: barra de ajuste livre de 10% a 100% (botão direito em Overlay, depois Tamanho do Overlay). Horizontal e vertical usam sempre a mesma escala.",
+    "Os cliques passam direto para o jogo; só o ícone do animal captura o mouse (para arrastar). Se você transmite a tela inteira no OBS, o HUD aparecerá duas vezes; capture apenas a janela do jogo.",
+    "Os botões HUD e Overlay ativos agora ficam em verde, diferente dos demais botões, para você saber o que está ligado. Os dois ganharam dicas explicando como funcionam e suas limitações.",
+    "Personalizar HUD: ao clicar em Aplicar, uma mensagem confirma que a personalização foi salva. A seção repetida Ícones dos rótulos foi removida; os ícones continuam sendo escolhidos nos cartões de cada contador.",
+    "Personalizar HUD: o HUD horizontal e o vertical agora seguem exatamente a mesma personalização. Ao alterar um, o outro acompanha.",
+    "Ícones e imagens carregados no Personalizar HUD ficam muito mais limpos: a remoção de fundo foi refeita para eliminar manchas e resíduos ao redor do desenho.",
+    "Correção do contador Troll: animais que não estavam no nível máximo (por exemplo, um gamo e um alce de classe 4) estavam sendo contados como Troll por engano. Agora, além do nível máximo, o painel confere também o peso do animal e só conta Troll quando ele realmente está na faixa de peso do nível máximo da espécie. Se algum Troll já foi contado errado, ajuste pelo botão direito no número do Troll.",
+    "Revisão completa dos 3 idiomas (português, inglês e espanhol): mensagens do atualizador, da cópia na nuvem e do login do Google, erros do GitHub, menus, dicas e a janela Informações, incluindo o Overlay."
+   ]
+  ],
+  [
+   "v27",
+   [
+    "O contador Abates (desde o último Great One), com −1, +1 e Zerar Contador, agora só aparece para animais que têm Great One; nos demais, fica apenas o Total Geral de Abates.",
+    "No HUD da transmissão, o contador de Abates após o último Great One, o rótulo e o ícone Great One só aparecem quando o animal ativo tem Great One.",
+    "Modo Compacto: a janela agora termina logo abaixo do bloco USUÁRIOS, sem o rodapé Personalizar HUD/HUD, e a altura é recalculada quando os números carregam.",
+    "Personalizar HUD: o rótulo de Abates e o rótulo do Total Geral de Abates agora são opções separadas, em texto de duas linhas, e cada rótulo pertence só ao seu ícone.",
+    "Quando o Total Geral de Abates fica sozinho (animal sem Great One), ele assume a aparência do contador Abates: mesma cor, tamanho e posição.",
+    "Novas Estatísticas por contador: botão no quadro do animal com prévia, janela por mês com tempo jogado (só com o jogo aberto), abates por dia e por sessão, evolução diária com picos, troféus (com pelagem rara e super raro), metas, melhores marcas, sequência de dias, mapa de horários, reservas, resumo mensal, ranking de todos os contadores, exportação em imagem/CSV e backup só das estatísticas.",
+    "Textos e a janela Informações atualizados."
+   ]
+  ],
+  [
+   "v26",
+   [
+    "Novo mapa de Zonas de Necessidade: escolha reserva, animal e tipo de zona (Comida, Bebida, Descanso ou Todas) e veja as zonas no mapa, com horários de cada tipo abaixo dos botões.",
+    "Zoom com a roda do mouse e arrastar o mapa, válidos apenas dentro da janela do mapa; o botão Restaurar zoom volta à vista completa.",
+    "As zonas agora são carregadas de uma referência fixa, sem precisar ler o save para exibir os pontos; os horários continuam vindo do seu save.",
+    "Botão Zonas de Necessidade reposicionado na barra lateral, entre Modo Compacto e Limpar Histórico.",
+    "Modo Compacto renomeado e a janela ajusta a altura para mostrar a barra lateral sem cortes.",
+    "Backup na Nuvem exibe o intervalo do backup automático configurado.",
+    "Textos revisados nos três idiomas e janela de Informações atualizada com as novidades, sem repetições."
+   ]
+  ],
+  [
+   "v25",
+   [
+    "Novo Backup na Nuvem (Google Drive): envia o save para uma pasta privada do painel na sua conta do Google, com backup manual ou automático, guarda 2 versões e baixa de volta com substituição só do que mudou.",
+    "Meus Contadores agora mostra primeiro a lista de reservas; clique numa reserva para expandir seus contadores dentro da mesma janela, sem abrir uma janela nova por reserva.",
+    "A janela de Informações do animal agora indica quando a espécie tem variante Great One reconhecida.",
+    "O painel se adapta melhor a diferentes resoluções e escalas de tela do Windows."
+   ]
+  ],
+  [
+   "v24",
+   [
+    "Janelas do painel com títulos próprios e melhor controle para captura no OBS.",
+    "Catálogo das 127 espécies, alerta sonoro de espécie nova e seleção da origem local do save.",
+    "Editor do HUD com perfis, ícones e tamanhos ajustáveis; modo compacto, alinhamento e ferramentas de backup/reset.",
+    "Consultas de animais e galeria de pelagens e probabilidades em uma única janela capturável no OBS.",
+    "Totais históricos de Trial e Licenciados, atualizados a cada 20 minutos, e contador de usuários simultâneos.",
+    "Troll automático compara a população antes/depois e só marca uma remoção única com potencial Diamante, nível máximo, Ouro e integridade aprovada. Em caso de ambiguidade, não adivinha. Ícone Troll agora sem halo externo."
+   ]
   ]
+ ],
+ "en": [
+  [
+   "v41",
+   [
+    "Ranking Challenges can now require hitting a specific vital organ: heart, lung, neck, brain and more.",
+    "Challenges can have a time window, with start and end by hour and minute — you can create events lasting a few minutes or hours.",
+    "The Overlay can follow the game: it hides when you leave the game screen, returns when you come back, and closes when the game closes.",
+    "The first time you open the panel, you read and accept the Terms of Use.",
+    "General and stability improvements."
+   ]
+  ],
+  [
+   "v40",
+   [
+    "Troll: detection now uses the game's official rule, with each species' maximum level taken from the game's own data.",
+    "Troll: when the harvest data arrives from the game a few seconds later, the Troll is marked as soon as it arrives.",
+    "Troll: if the harvest data does not arrive in time, the panel confirms it later from the animal that disappeared from the reserve file when the game saves.",
+    "Harvest log: hover a Gold to see the animal's in-game level and why it is or is not a Troll.",
+    "Diamond requirements corrected with the game's official values (for example Stubble Quail, Spectacled Bear, Magpie Goose and Pronghorn).",
+    "Wild Haggis: maximum level corrected to 5.",
+    "Panel windows (Rare Furs, Great One Variants, Ranking and others) open directly, without a small window flashing first.",
+    "Customize HUD & Overlay: new name. Everything you change there applies at the same time to the OBS/Streamlabs HUD and to the Overlay on the game.",
+    "Overlay: lock or unlock the counters from the right-click menu on the Overlay button. When locked, they can't be moved and clicks pass through to the game.",
+    "HUD and Overlay: the animal icons now appear without the frame around them, cleaner.",
+    "Ranking: click Status to filter between all, online only and offline only.",
+    "Challenges, daily challenges and Goals: you can now require the shot distance (minimum, maximum or range), combined with weapon, ammo and animal."
+   ]
+  ],
+  [
+   "v39",
+   [
+    "Total Great One and Total Super rare: new overall counters that add up all your counters, in the panel, the HUD and the Overlay, each with its own menu and its own Reset.",
+    "Harvests: −1, +1, Enter amount and Reset Counter are now in the Harvests right-click menu.",
+    "Super rare: Enter and Remove Manually ask for the fur and the amount and also count in Diamond.",
+    "Great One: +1, −1, Enter and Remove Manually ask for the variant.",
+    "Sharper counter icons, a slightly bigger Great One and new Harvests and Total icons in the HUD.",
+    "Customize HUD: the first time, every option comes checked.",
+    "Rare furs and Great One variants use the game's official names, in Portuguese, English and Spanish.",
+    "New Counter: the search looks for the animal in every reserve as you type.",
+    "Compact Mode: with the menu collapsed, the button shows in the footer.",
+    "Hunter profile: the list of who follows each hunter is now public, and each cheer has its own animation.",
+    "Challenges: fixed daily challenges every day, a list grouped into Daily, Weekly and Monthly, with a status icon.",
+    "Goals: they start by themselves with the season and every Ranking hunter takes part without joining.",
+    "Free trial: also takes part in Challenges and Goals.",
+    "Bans: each hunter shows collapsed; the + shows the reason, the duration, the proof and the PDF history.",
+    "Counter protection: an update never deletes your counters and, if they go missing, the panel recovers them by itself.",
+    "Developer message in the game: from time to time the developer can send a note that scrolls once across the top of the game screen in a blue banner, for everyone (licensed or trial).",
+    "Lighter updates: the panel now downloads only what changed, instead of the whole package.",
+    "Update notes: the window now shows all the notes of the version, with a scroll bar.",
+    "Improvements when closing the panel and general fixes.",
+    "Information and website updated with everything new, in Portuguese, English and Spanish."
+   ]
+  ],
+  [
+   "v38",
+   [
+    "Goal challenges: new window in the Ranking (🏆 Goal challenges) with goals for harvests of an animal, rare furs (any or a specific one) and Super rares (of any animal or a specific one), with points, dates, deadline and a progress bar.",
+    "Goal challenges: only the automatic kills that passed the Kill verification count, made after you join. The points of completed challenges go into the Ranking when the season is closed.",
+    "Daily roulette: new tab inside Challenges. Spin once a day and win 100, 80, 60, 40, 20, 10, 5 or 1 point, shown in the Ranking's Roulette column and added to the total. It has spin and victory sounds.",
+    "Daily roulette: free trial users can spin too; the points are kept and enter the Ranking if a license is purchased in the same season.",
+    "Ranking: Season, Challenges and Total appear in the list, the profile, the podium and the Hall of Fame.",
+    "Ranking: the Online/Offline status now works in the panel and also appears in the website ranking.",
+    "Ranking: official rules updated (version 3), covering Challenges, Goal challenges and the Daily roulette.",
+    "In-game notices: when another player harvests and collects a Great One or Super rare, it appears for 5 seconds in the corner of the game screen (license only). Turn it on or off in Settings > Notices.",
+    "Data verification notice: every 30 minutes, with the game open, a banner scrolls across the screen saying the Ranking data is verified. It applies to everyone and can be turned off in Settings > Notices.",
+    "Free trial: every 30 minutes, with the game open, a banner invites you to get a license. It disappears as soon as you activate a license.",
+    "Automatic Overlay: right-click Overlay and check \"Turn the Overlay on when the game opens\". It opens by itself with the game.",
+    "Overlay: the automatic Overlay shows the counter that is open in the panel (if it is the Fallow Deer one, the Fallow Deer one appears).",
+    "Customize HUD: \"Show only the number (no icon)\" option for each counter, in the HUD, the Overlay and OBS.",
+    "Icons you load in Customize HUD now appear exactly like the file, without an outline.",
+    "Feedback: fixed sending messages without an attached image to the Inbox.",
+    "Information reviewed, without repetitions and with the new features (Roulette, Goal challenges, automatic Overlay and notices), in Portuguese, English and Spanish.",
+    "Website updated with the Goal challenges, the Roulette and the new features, in the three languages.",
+    "Improvements to the connection when updating the panel.",
+    "Texts and translations reviewed in Portuguese, English and Spanish."
+   ]
+  ],
+  [
+   "v37",
+   [
+    "Separate counters: in Customize HUD, turn on \"Move each counter separately (Overlay)\" to drag each counter around the screen and \"OBS: one image for each counter\" to generate one image per counter. Off by default.",
+    "Counter position: in Customize HUD, choose whether the number goes below, left or right of the icon.",
+    "The Diamond, Great One, Rare fur, Super rare and Troll icons changed in Customize HUD also appear in the panel, at a fixed size.",
+    "License: each computer uses only one license; when it ends, the panel offers the renewal of the current license.",
+    "Information reviewed, without repetitions, and the website updated with the new features, in Portuguese, English and Spanish.",
+    "Improvements to the update check.",
+    "Mandatory update: when you open the panel, it checks for the new version and updates by itself.",
+    "Collapsible side menu: hover the menu edge and click the bar to collapse or open it.",
+    "When you harvest another animal, a window lets you choose between adding to the counter, creating a new counter or ignoring it.",
+    "Customize HUD: own size and color for each number, and larger Animal, Kills and Overall total icons.",
+    "Local Backup now saves to the destination folder you choose. Buttons renamed to Local Backup and Drive Backup.",
+    "New Extra menu, below Feedback, with Clear History and Reset Map/Reserve.",
+    "Leaner Compact Mode: only the Full mode button remains.",
+    "Ranking: an expired license goes to the end of the table and returns to the right position when renewed.",
+    "Texts and translations reviewed in Portuguese, English and Spanish."
+   ]
+  ],
+  [
+   "v35",
+   [
+    "Statistics — five new cards at the bottom of the window: everything that was already there stays in the same place, and the new cards appear below it all. They only use what the game actually records for each harvest. Old harvests, from before the panel stored weapon, distance or score, are not included in these cards.",
+    "Statistics > Weapons and ammo: two tables, one by weapon and one by ammo, with the harvests, Diamonds, Great Ones and how many times the harvest passed the kill verification.",
+    "Statistics > Shot distance: average distance, the longest shot (with animal, date and weapon) and how many harvests were near (up to 50 m), medium (50 to 150 m) and long (over 150 m), shown as bars.",
+    "Statistics > Kill verification: how many harvests passed and how many did NOT pass the game's kill verification, with the percentage, by animal and by weapon.",
+    "Statistics > Best trophies per animal: the highest weight and highest score ever recorded for each animal, with the date, medal and weapon used. The score is only stored for new harvests; the weight comes from harvests that have saved details.",
+    "Statistics > Compare days: pick two days and see play time, harvests, harvests per hour, Diamonds, Great Ones, rare furs, super rares and Troll side by side. Each day adds up everything played in it (all sessions), and the higher value in each row is highlighted, except play time.",
+    "More accurate Troll counter for every animal: the panel now recognises each animal's maximum level from the Difficulty the game saves in the trophy (the same one that defines the levels 1 to 9 shown in the game), with the right limit for animals of 3, 5 and 9 levels. A harvest becomes a Troll when the animal is at its maximum level, the harvest is clean (it passed the kill verification) and it still receives Gold. This fixes animals that were being left out, such as the Black Bear, whose weight was slightly below the range used before. Harvests already recorded are not recounted; it applies to new ones.",
+    "More stable scrolling in Statistics: the window no longer wobbles or breaks up when you drag the scroll bar or scroll very fast with the mouse wheel, and the game clock does not redraw the screen while you drag the bar.",
+    "Information updated: the Troll rule and the five new Statistics cards are explained in Portuguese, English and Spanish. The mentions of \"official names\" were removed, because the panel only shows what comes from the game itself.",
+    "Ranking — new Troll column in the table, between Super rare and Points: it shows how many Trolls each hunter has made, like the other count columns. The +20 or −20 points of each Troll stay inside the Points. The Ranking legend explains the column.",
+    "Website: the interactive Statistics simulation now includes the five new cards, with sample data, in all three languages."
+   ]
+  ],
+  [
+   "v34",
+   [
+    "Ranking — Troll with drawn points: each new automatic Troll randomly draws +20 or −20 points in the Ranking. The draw is made again for every Troll, with no pattern. Only new Trolls count (the ones you already had do not change) and your total score can go negative. The \"How points are calculated\" legend and the Ranking Rules (now version 2) show the Troll, with +20 in green and −20 in red.",
+    "Statistics > Harvest log: when you hover over a harvest, you now see the weapon and ammunition used, with the game's official names (in the panel's language), and the Kill verification: passed or did NOT pass. It is the game's own check that the shot was fired with the right weapon and ammunition and hit a vital organ. The panel only shows what the game really reports: if the official name of a weapon or ammunition is not known, the line simply does not appear.",
+    "Rare Furs and Great One Variants in separate windows: the main screen now has just one highlighted button for each, and the panel interface is smaller. In the window, each fur name appears in gold and bold, the counter is bigger, and you close it with the Close button, the Esc key or the X. The window follows the active animal and updates by itself. Counting and the right-click menu (+1, −1 and Reset Counter) work exactly as before.",
+    "HUD and Overlay per animal: each animal keeps its own HUD (the Customize HUD look), the side and the size of the Overlay. When you switch counters, the panel shows that animal's HUD, no longer the previous counter's. A new animal opens with the default HUD, with the animal's own default image; an animal you already customized always comes back as you left it and only changes when you change it. The customization you already had now applies to the first animal you open after this update. Saved profiles are still shared by all animals.",
+    "Feedback > Inbox: the Inbox is now inside the Feedback window, and the sidebar Feedback button shows how many unread messages you have. The developer's answers appear like an e-mail, with day, month, year and time (in your local time) on each conversation and each message. You can tick one or more conversations (or use Select all) and click Delete selected, delete them one by one with the ✕ or use Delete all, always with confirmation. The conversation disappears only from the panel and shows up again if the developer replies again.",
+    "Cloud Backup: the e-mail of your Google account is now hidden by default. Use the eye 👁 next to Sign out to show or hide the e-mail.",
+    "Ranking > Challenges: new ℹ How it works tab, with the step-by-step of the challenges (who creates them, where to see them, how to join, what counts, the score and how to leave).",
+    "Sidebar: the Settings button now has the same highlight as the other buttons.",
+    "Information and languages: the Information button was updated with every novelty in this version and reviewed (repeated items were merged), and the whole panel was checked again in Portuguese, English and Spanish, including confirmation windows, notices and error messages."
+   ]
+  ],
+  [
+   "v33",
+   [
+    "Statistics: new Harvest log, with a timeline and a list of every harvest (date and time, game time, animal, medal, fur and whether it was a Great One, Super rare, Rare fur or Troll), and the estimate per hour played (harvests, diamonds, Great One, rare fur, super rare and troll per hour, every how many harvests the next one should come and the confidence level of each number).",
+    "Statistics: the panel now reads the in-game time. The window shows the live game clock, the Time map opens in Game time (with a button to switch to Real time and a line marking the current hour), and there is a new Best game hours card (for harvests, Great Ones and rares). Game time is only saved while the game is open and from this version on.",
+    "Session summary: when you close the panel, a window shows what you did in the session (harvests, rares and time played).",
+    "Optional notices (Settings > Notices): a Ranking overtake notice, saying exactly who passed you and to which position, and a notice when your monthly goal is close to being reached.",
+    "License: new notice 7 days before it expires, with the Renew now button. When you renew, the time is added to the same license and the same key (automatic payment). If the license has already expired, the access screen also has the Renew current license button.",
+    "Free trial: a notice shows what Ranking and Statistics offer, with a shortcut to see the license plans.",
+    "Ranking: new 🏁 Challenges tab. They are challenges created by the developer, with dates, a metric and sometimes a species; you join the ones you like and appear in a table with the challenge score only. There is also a box inviting friends, with a button to the website's licenses page.",
+    "Feedback: you can now include a technical error report (no personal data) and see exactly what will be sent before sending it.",
+    "Information and languages: the Information button was reviewed and updated, and the whole panel was checked in Portuguese, English and Spanish."
+   ]
+  ],
+  [
+   "v32",
+   [
+    "License: plan information fixed. The available plans are 3 months, 6 months and lifetime; the monthly (30-day) plan no longer exists and the information screen now lists the correct plans.",
+    "Ranking: fixed a duplicate profile. Each license now keeps a single profile with nickname, photo and harvests together.",
+    "Buying on the website: after payment, the license key now appears in a large highlighted window, with Copy key and Download .txt buttons and the activation steps.",
+    "Buy a license from the panel: the Buy license button (license notice, License menu and access window) opens the purchase page on the website. Pick 3 months, 6 months or permanent, pay with Pix, card, boleto or Mercado Pago balance, and the key shows on screen as soon as the payment is confirmed.",
+    "Ranking: the season days-left counter now shows in full, on a line right below the home screen buttons, instead of being cut off next to the Ranking button.",
+    "Hall of Fame: each closed season now has a podium with the top 3, Ranking photo, record on hover, confetti and fireworks sound.",
+    "Ranking: new Online/Offline indicator between Pos. and Hunter; new ⚖ Tie-break rules and ★ Achievements buttons (hover the achievement icons to see what they are).",
+    "Feedback: you can now attach up to 3 images (📎) to show the problem; they go to private storage and only the developer sees them.",
+    "Statistics: the Cycle history is now a dot chart (hover for details), the window no longer flickers and there is a ⟳ Refresh statistics button.",
+    "Ranking: your kills are now sent and updated every 30 seconds (it was 5 minutes).",
+    "Fix: after a Great One, the Kills counter now continues from the number shown on screen (before it could jump to the automatic count when there was a manual adjustment)."
+   ]
+  ],
+  [
+   "v31",
+   [
+    "Buy a license from the panel: the Buy license button (license notice, License menu and access window) opens the purchase page on the website. Pick 3 months, 6 months or permanent, pay with Pix, card, boleto or Mercado Pago balance, and the key shows on screen as soon as the payment is confirmed.",
+    "Ranking: the season days-left counter now shows in full, on a line right below the home screen buttons, instead of being cut off next to the Ranking button.",
+    "Hall of Fame: each closed season now has a podium with the top 3, Ranking photo, record on hover, confetti and fireworks sound.",
+    "Ranking: new Online/Offline indicator between Pos. and Hunter; new ⚖ Tie-break rules and ★ Achievements buttons (hover the achievement icons to see what they are).",
+    "Feedback: you can now attach up to 3 images (📎) to show the problem; they go to private storage and only the developer sees them.",
+    "Statistics: the Cycle history is now a dot chart (hover for details), the window no longer flickers and there is a ⟳ Refresh statistics button.",
+    "Ranking: your kills are now sent and updated every 30 seconds (it was 5 minutes).",
+    "Fix: after a Great One, the Kills counter now continues from the number shown on screen (before it could jump to the automatic count when there was a manual adjustment)."
+   ]
+  ],
+  [
+   "v30",
+   [
+    "New Ranking of licensed hunters (Ranking button): Kills, Great One, Diamond, Rare fur, Super rare and Points per season, counting only automatic kills. It also has Week, By species, search, Hall of Fame, ★ Records, ⚖ Rules and ⛔ Bans.",
+    "In the Ranking: photo and nickname, achievements on the hunter's profile, Follow friends (the profile shows how many followers the hunter has) and celebration reactions ⭐ 🚀 🎉 🔥 on profiles.",
+    "Reset Counter and Great One: choose between resetting only Harvests or all counters. If the Great One is found while the panel is closed, the choice appears when you open it (after the credits) and the harvests made after it are kept.",
+    "Statistics: new Cycle history, with the real data of each Great One found, and the averages of harvests, Diamonds, rare furs and Super rares until a Great One is found.",
+    "New Feedback button, below Cloud Backup: send the developer a bug, an opinion or a suggestion.",
+    "Customize HUD: PNG images with a transparent background are loaded as they are, without background removal, in the Overlay and in the OBS/Streamlabs HUD.",
+    "Automatic background removal improved for JPG, WEBP, BMP and GIF: antlers, horns and other thin parts of animals are no longer cut off.",
+    "Texts and the Information window updated in Portuguese, English and Spanish."
+   ]
+  ],
+  [
+   "v29",
+   [
+    "Statistics aligned with the counters: the window now has a Counters card with Harvests, Overall Harvests, Diamond, Great One, Rare fur, Super rare and Troll exactly as in the panel. For each one it shows how much comes from the daily history and how much was added manually (entered or adjusted by hand, or brought from other counters used previously). Troll is now part of the history too, and Great One is no longer counted as Rare fur in Statistics.",
+    "Rare fur and Super rare counters reviewed: each icon's number is the sum of the fur boxes of its group (Rare fur = rare furs of animals that are not Diamond; Super rare = Diamonds with a rare fur) plus free manual adjustments. A Diamond with a rare fur counts only in Super rare, and Great One variants have their own counters and are not part of Rare fur. The fur boxes keep adding both groups together. This fixes automatic rare furs (such as the Fallow Deer's Erythristic) that could fail to show in the icon's number on long counters. All 433 rare furs in the catalog were tested in the count.",
+    "Enter Manually and Remove Manually on counters: when you right-click Diamond, Great One, Rare fur, Super rare or Troll, besides +1 and −1 you can now add or subtract a quantity you type. Enter Manually adds to what is already there (with 100 on the counter, entering 200 gives 300) and Remove Manually subtracts. For Rare fur and Super rare, +1 and −1 still ask for the fur, but Enter Manually and Remove Manually do not: they only change the icon's number, leaving the fur tiles, Harvests and Overall Harvests untouched; for Troll the panel asks for the fur once and it applies to all of them; for Great One it asks for a single confirmation. If the full amount cannot be removed, the panel tells you how many were removed. For Diamond, adding or subtracting also adds or subtracts on Harvests and Overall Harvests, just like Troll.",
+    "The HUD is now also compatible with Streamlabs. The transparent HUD works the same way in OBS Studio and Streamlabs (Streamlabs Desktop): the steps are the same and the panel generates the same horizontal and vertical PNGs. Windows, menus, tips, messages and the Information section now mention both programs.",
+    "Cloud Backup: the window no longer gets stuck on \"Uploading to the cloud…\". When an upload, check or update finishes, the result shows right away (backup time and how many files were sent).",
+    "Cloud Backup: the \"Different save in the cloud\" window opens correctly again when your save and the cloud's differ. There you choose to update this computer from the cloud, send this computer to the cloud, or decide later.",
+    "Cloud Backup: if something goes wrong while showing the result, the panel warns you and frees the buttons instead of freezing. Use Check now to confirm the backup finished.",
+    "Review in 3 languages (Portuguese, English and Spanish) of the new Cloud Backup messages."
+   ]
+  ],
+  [
+   "v28",
+   [
+    "New Overlay button: shows the HUD on top of the game, in windowed or borderless fullscreen mode, without needing OBS. It is optional and does not change the stream HUD. It does not work in exclusive fullscreen (a Windows limitation): use windowed or borderless.",
+    "The Overlay matches the HUD sent to OBS: it uses exactly what you set in Customize HUD (icons, sizes, colors, texts and which counters are shown), both horizontal and vertical.",
+    "Overlay position: left, right, horizontal top or horizontal bottom (right-click the Overlay button). Switching is instant, with no need to turn it off and on, and keeps your personalisation in every position.",
+    "Drag the Overlay anywhere on the screen: hover over the animal icon and, when the drag hint appears, hold and move. The position is saved; choosing a preset position sends the Overlay back to that edge.",
+    "Overlay size: free adjustment bar from 10% to 100% (right-click Overlay, then Overlay size). Horizontal and vertical always use the same scale.",
+    "Clicks go straight through to the game; only the animal icon captures the mouse (for dragging). If you stream your whole screen in OBS, the HUD will show twice; capture only the game window.",
+    "The active HUD and Overlay buttons now turn green, different from the other buttons, so you can tell what is on. Both now have tooltips explaining how they work and their limits.",
+    "Customize HUD: clicking Apply now shows a message confirming the personalisation was saved. The duplicated Label icons section was removed; icons are still chosen in each counter's card.",
+    "Customize HUD: the horizontal and vertical HUD now follow exactly the same personalisation. Changing one updates the other.",
+    "Icons and images loaded in Customize HUD come out much cleaner: background removal was rebuilt to eliminate smudges and residue around the artwork.",
+    "Troll counter fix: animals that were not at the maximum level (for example a class 4 fallow deer and a class 4 moose) were being counted as Troll by mistake. Now, besides the maximum level, the panel also checks the animal's weight and only counts a Troll when it is really within the species' maximum-level weight range. If a Troll was already counted wrongly, adjust it with a right-click on the Troll number.",
+    "Full review of all 3 languages (Portuguese, English and Spanish): updater, cloud backup and Google login messages, GitHub errors, menus, tooltips and the Information window, including the Overlay."
+   ]
+  ],
+  [
+   "v27",
+   [
+    "The Harvests counter (since the last Great One), with its −1, +1 and Reset Counter buttons, now only appears for animals that have a Great One; for all others, only Overall Harvests is shown.",
+    "On the stream HUD, the Harvests-after-the-last-Great-One counter, its label and the Great One icon only appear when the active animal has a Great One.",
+    "Compact Mode: the window now ends right below the USERS block, without the Customize HUD/HUD footer, and its height is recalculated once the numbers load.",
+    "Customize HUD: the Harvests label and the Overall Harvests label are now separate options, as two-line text, and each label belongs only to its own icon.",
+    "When Overall Harvests is alone (animal without a Great One), it takes on the look of the Harvests counter: same color, size and position.",
+    "New per-counter Statistics: a button on the animal card with a preview, a per-month window with play time (only while the game is running), harvests per day and per session, daily progress with peaks, trophies (with rare fur and super rare), goals, personal bests, day streak, hour map, reserves, monthly summary, ranking of all counters, image/CSV export and a statistics-only backup.",
+    "Texts and the Information window updated."
+   ]
+  ],
+  [
+   "v26",
+   [
+    "New Need Zones map: choose reserve, animal and zone type (Food, Drink, Rest or All) and see the zones on the map, with each type's hours below the zoom buttons.",
+    "Mouse wheel zoom and map dragging, active only inside the map window; Reset zoom returns to the full view.",
+    "Zones now come from a fixed reference, so the save is not read to display the points; active hours still come from your save.",
+    "Need Zones button moved in the sidebar, between Compact Mode and Clear History.",
+    "Compact Mode renamed, and the window height adjusts to show the whole sidebar without clipping.",
+    "Cloud Backup shows the configured automatic backup interval.",
+    "Texts reviewed in all three languages, and the Information window updated with the new features without repetition."
+   ]
+  ],
+  [
+   "v25",
+   [
+    "New Cloud Backup (Google Drive): uploads the save to a private panel folder in your Google account, with manual or automatic backup, keeps 2 versions, and downloads back replacing only what changed.",
+    "My Counters now shows the reserve list first; click a reserve to expand its counters inside the same window, without opening a new window per reserve.",
+    "The animal Information window now shows when a species has a recognized Great One variant.",
+    "The panel now adapts better to different Windows screen resolutions and scaling settings."
+   ]
+  ],
+  [
+   "v24",
+   [
+    "Panel windows have individual titles and improved controls for OBS window capture.",
+    "Catalog for all 127 species, sound alert for unknown species, and local save-source selection.",
+    "HUD editor with profiles, custom icons and sizing; compact mode, alignment, and backup/reset tools.",
+    "Animal details and coat/probability gallery in one OBS-capturable window.",
+    "Historical Trial and Licensed totals refresh every 20 minutes, with a simultaneous-user counter.",
+    "Automatic Troll detection compares population before/after and marks only one unique removal with Diamond potential, max level, Gold, and passed integrity checks. Ambiguous matches are not guessed. Troll icon now has no outer halo."
+   ]
+  ]
+ ],
+ "es": [
+  [
+   "v41",
+   [
+    "Los Desafíos del Ranking ahora pueden exigir acertar un órgano vital específico: corazón, pulmón, cuello, cerebro y más.",
+    "Los desafíos pueden tener ventana por horario, con inicio y fin por hora y minuto — puedes crear eventos de pocos minutos o de horas.",
+    "El Overlay puede seguir al juego: se oculta al salir de la pantalla del juego, vuelve al regresar y se cierra cuando el juego se cierra.",
+    "Al abrir el panel por primera vez, lees y aceptas los Términos de Uso.",
+    "Mejoras generales y de estabilidad."
+   ]
+  ],
+  [
+   "v40",
+   [
+    "Troll: la detección ahora usa la regla oficial del juego, con el nivel máximo de cada especie tomado de los propios datos del juego.",
+    "Troll: cuando los datos de la captura llegan del juego unos segundos después, el Troll se marca en cuanto llegan.",
+    "Troll: si los datos de la captura no llegan a tiempo, el panel lo confirma después por el animal que desapareció del archivo de la reserva cuando el juego guarda.",
+    "Registro de capturas: pasa el ratón sobre un Oro para ver el nivel del animal en el juego y el motivo de ser o no Troll.",
+    "Requisitos de diamante corregidos con los valores oficiales del juego (por ejemplo Codorniz pectoral, Oso de anteojos, Ganso urraco y Antílope americano).",
+    "Haggis salvaje: nivel máximo corregido a 5.",
+    "Las ventanas del panel (Pelajes raros, Variantes Great One, Ranking y otras) se abren directamente, sin la ventanita que parpadeaba antes.",
+    "Personalizar HUD y Overlay: nuevo nombre. Todo lo que cambies ahí vale al mismo tiempo para el HUD de OBS/Streamlabs y para el Overlay sobre el juego.",
+    "Overlay: bloquea o desbloquea los contadores con el clic derecho en el botón Overlay. Bloqueados, no se mueven y el clic pasa al juego.",
+    "HUD y Overlay: los iconos de los animales ahora aparecen sin el marco alrededor, más limpios.",
+    "Ranking: haz clic en Estado para filtrar entre todos, solo en línea y solo desconectados.",
+    "Desafíos, desafíos diarios y Metas: ahora se puede exigir la distancia del disparo (mínima, máxima o rango), combinada con arma, munición y animal."
+   ]
+  ],
+  [
+   "v39",
+   [
+    "Total Great One y Total Súper raro: nuevos contadores generales que suman todos tus contadores, en el panel, el HUD y el Overlay, cada uno con su propio menú y su propio Reiniciar.",
+    "Abates: −1, +1, Introducir cantidad y Reiniciar contador ahora están en el clic derecho de Abates.",
+    "Súper raro: Introducir y Quitar manualmente piden el pelaje y la cantidad y también cuentan en Diamante.",
+    "Great One: +1, −1, Introducir y Quitar manualmente piden la variante.",
+    "Iconos de los contadores más nítidos, Great One un poco más grande y nuevos iconos de Abates y Total en el HUD.",
+    "Personalizar HUD: la primera vez, todas las opciones vienen marcadas.",
+    "Pelajes raros y variantes Great One con los nombres oficiales del juego, en portugués, inglés y español.",
+    "Nuevo contador: la búsqueda encuentra el animal en todas las reservas mientras escribes.",
+    "Modo Compacto: con el menú contraído, el botón aparece en el pie de la ventana.",
+    "Perfil del cazador: la lista de quién sigue a cada cazador ahora es pública, y cada celebración tiene su propia animación.",
+    "Desafíos: desafíos diarios fijos todos los días, lista agrupada en Diarios, Semanales y Mensuales, con icono de estado.",
+    "Metas: empiezan solas con la temporada y todo cazador del Ranking participa sin tener que unirse.",
+    "Prueba gratis: también participa en los Desafíos y las Metas.",
+    "Baneos: cada cazador aparece contraído; el + muestra el motivo, la duración, la prueba y el historial en PDF.",
+    "Protección de los contadores: una actualización nunca borra tus contadores y, si desaparecen, el panel los recupera solo.",
+    "Mensaje del desarrollador en el juego: de vez en cuando el desarrollador puede enviar un mensaje que pasa una vez en una franja azul por la parte superior de la pantalla del juego, para todos (con licencia o en prueba).",
+    "Actualizaciones más ligeras: el panel pasa a descargar solo lo que cambió, en lugar del paquete completo.",
+    "Novedades de la actualización: la ventana ahora muestra todas las notas de la versión, con barra de desplazamiento.",
+    "Mejoras al cerrar el panel y correcciones generales.",
+    "Información y sitio web actualizados con todas las novedades, en portugués, inglés y español."
+   ]
+  ],
+  [
+   "v38",
+   [
+    "Desafíos con meta: nueva ventana en el Ranking (🏆 Desafíos con meta) con metas de capturas de un animal, pelajes raros (cualquiera o uno específico) y Súper raros (de cualquier animal o de uno específico), con puntos, fechas, plazo y barra de progreso.",
+    "Desafíos con meta: solo cuentan las cacerías automáticas que pasaron la Verificación de abate, hechas después de entrar. Los puntos de los desafíos completados entran en el Ranking cuando se cierra la temporada.",
+    "Ruleta diaria: nueva pestaña dentro de Desafíos. Gira una vez al día y gana 100, 80, 60, 40, 20, 10, 5 o 1 punto, que aparecen en la columna Ruleta del Ranking y suman al total. Tiene sonido de giro y de victoria.",
+    "Ruleta diaria: quien está en la prueba gratis también gira; los puntos se guardan y entran en el Ranking si se adquiere la licencia en la misma temporada.",
+    "Ranking: Temporada, Desafíos y Total aparecen en la lista, el perfil, el podio y el Salón de la Fama.",
+    "Ranking: el estado Online/Offline ahora funciona en el panel y también aparece en el ranking del sitio.",
+    "Ranking: reglas oficiales actualizadas (versión 3), con Desafíos, Desafíos con meta y Ruleta diaria.",
+    "Avisos en el juego: cuando otro jugador caza y recoge un Great One o Súper raro, aparece durante 5 segundos en la esquina de la pantalla del juego (solo con licencia). Activa o desactiva en Configuración > Avisos.",
+    "Aviso de verificación de los datos: cada 30 minutos, con el juego abierto, una franja pasa por la pantalla informando de que los datos del Ranking se verifican. Vale para todos y se puede desactivar en Configuración > Avisos.",
+    "Prueba gratis: cada 30 minutos, con el juego abierto, una franja invita a adquirir la licencia. Desaparece en cuanto activas una licencia.",
+    "Overlay automático: haz clic derecho en Overlay y marca \"Activar el Overlay al abrir el juego\". Se abre solo con el juego.",
+    "Overlay: el Overlay automático muestra el contador que esté abierto en el panel (si es el del Gamo, aparece el del Gamo).",
+    "Personalizar HUD: opción \"Mostrar solo el número (sin icono)\" para cada contador, en el HUD, el Overlay y OBS.",
+    "Los iconos que cargas en Personalizar HUD ahora aparecen exactamente como el archivo, sin contorno.",
+    "Feedback: corregido el envío de mensajes sin imagen adjunta a la Bandeja de entrada.",
+    "Información revisada, sin repeticiones y con las novedades (Ruleta, Desafíos con meta, Overlay automático y avisos), en portugués, inglés y español.",
+    "Sitio actualizado con los Desafíos con meta, la Ruleta y las nuevas funciones, en los tres idiomas.",
+    "Mejoras en la conexión al actualizar el panel.",
+    "Textos y traducciones revisados en portugués, inglés y español."
+   ]
+  ],
+  [
+   "v37",
+   [
+    "Contadores separados: en Personalizar HUD, activa \"Mover cada contador por separado (Overlay)\" para arrastrar cada contador por la pantalla y \"OBS: una imagen para cada contador\" para generar una imagen por contador. Viene desactivado.",
+    "Posición del contador: en Personalizar HUD, elige si el número va debajo, a la izquierda o a la derecha del icono.",
+    "Los iconos de Diamante, Great One, Pelaje raro, Super raro y Troll cambiados en Personalizar HUD también aparecen en el panel, con tamaño fijo.",
+    "Licencia: cada equipo usa una sola licencia; cuando termina, el panel ofrece la renovación de la licencia actual.",
+    "Información revisada, sin repeticiones, y sitio web actualizado con las nuevas funciones, en portugués, inglés y español.",
+    "Mejoras en la verificación de actualizaciones.",
+    "Actualización obligatoria: al abrir el panel, comprueba la versión nueva y se actualiza solo.",
+    "Menú lateral plegable: pasa el ratón por el borde del menú y haz clic en la barra para plegarlo o abrirlo.",
+    "Al cazar otro animal, una ventana te deja elegir entre añadir al contador, crear un contador nuevo o ignorar.",
+    "Personalizar HUD: tamaño y color propios para cada número, e iconos de Animal, Abates y Total general más grandes.",
+    "Backup Local ahora guarda en la carpeta de destino que elijas. Botones renombrados a Backup Local y Backup Drive.",
+    "Nuevo menú Extra, debajo de Feedback, con Limpiar historial y Restablecer mapa/reserva.",
+    "Modo Compacto más ligero: solo queda el botón Modo completo.",
+    "Ranking: una licencia vencida va al final de la tabla y vuelve a su posición correcta al renovar.",
+    "Textos y traducciones revisados en Portugués, Inglés y Español."
+   ]
+  ],
+  [
+   "v35",
+   [
+    "Estadísticas — cinco cuadros nuevos al final de la ventana: todo lo que ya existía sigue en el mismo lugar, y los cuadros nuevos aparecen debajo de todo. Solo usan lo que el juego realmente registra de cada captura. Las capturas antiguas, de antes de que el panel guardara arma, distancia o puntuación, no entran en estos cuadros.",
+    "Estadísticas > Armas y municiones: dos tablas, una por arma y otra por munición, con las capturas, los Diamantes, los Great One y cuántas veces la captura pasó la Verificación de abate.",
+    "Estadísticas > Distancia de los disparos: distancia media, el disparo más largo (con animal, fecha y arma) y cuántas capturas fueron de cerca (hasta 50 m), de distancia media (50 a 150 m) y de lejos (más de 150 m), en barras.",
+    "Estadísticas > Verificación de abate: cuántas capturas pasaron y cuántas NO pasaron la Verificación de abate del juego, con el porcentaje, por animal y por arma.",
+    "Estadísticas > Mejores trofeos del animal: el mayor peso y la mayor puntuación registrados de cada animal, con la fecha, la medalla y el arma usada. La puntuación solo se guarda en las capturas nuevas; el peso viene de las capturas que tienen detalles guardados.",
+    "Estadísticas > Comparar días: elige dos días y compara lado a lado el tiempo jugado, las capturas, las capturas por hora, los Diamantes, los Great One, los pelajes raros, los súper raros y los Troll. Cada día suma todo lo jugado en él (todas las sesiones), y el valor mayor de cada fila queda resaltado, menos el tiempo jugado.",
+    "Contador Troll más exacto en todos los animales: el panel ahora reconoce el nivel máximo de cada animal por la Dificultad que el juego guarda en el trofeo (la misma que define los niveles del 1 al 9 que se muestran en el juego), con el límite correcto para animales de 3, 5 y 9 niveles. Una captura se convierte en Troll cuando el animal está en el nivel máximo, la captura es limpia (pasó la Verificación de abate) y aun así recibe Oro. Esto corrige animales que quedaban fuera, como el Oso negro, cuyo peso estaba un poco por debajo del rango usado antes. Las capturas ya registradas no se recuentan; vale para las nuevas.",
+    "Estadísticas más estables al desplazarse: la ventana ya no oscila ni se deforma al arrastrar la barra de desplazamiento o bajar muy rápido con la rueda del ratón, y el reloj del juego no redibuja la pantalla mientras arrastras la barra.",
+    "Información actualizada: la regla del Troll y los cinco cuadros nuevos de las Estadísticas están explicados en portugués, inglés y español. Se quitaron las menciones a \"nombres oficiales\", porque el panel solo muestra lo que viene del propio juego.",
+    "Ranking — nueva columna Troll en la tabla, entre Súper raro y Puntos: muestra cuántos Troll ha hecho cada cazador, como las otras columnas de conteo. Los +20 o −20 puntos de cada Troll siguen dentro de los Puntos. La leyenda del Ranking explica la columna.",
+    "Sitio web: la simulación interactiva de Estadísticas incluye ahora los cinco cuadros nuevos, con datos de ejemplo, en los tres idiomas."
+   ]
+  ],
+  [
+   "v34",
+   [
+    "Ranking — Troll con puntos sorteados: cada Troll automático nuevo sortea al azar +20 o −20 puntos en el Ranking. El sorteo se repite con cada Troll, sin ningún patrón. Solo valen los Trolls nuevos (los que ya tenías no cambian) y tu puntuación total puede quedar en negativo. La leyenda \"Cómo se calculan los puntos\" y las Reglas del Ranking (ahora en la versión 2) muestran el Troll, con el +20 en verde y el −20 en rojo.",
+    "Estadísticas > Registro de capturas: al pasar el ratón sobre una captura, ahora aparecen el arma y la munición usadas, con los nombres oficiales del juego (en el idioma del panel), y la Verificación de abate: pasó o NO pasó. Es la comprobación del propio juego de que el disparo se hizo con el arma y la munición correctas y alcanzó un órgano vital. El panel solo muestra lo que el juego realmente informa: si no se conoce el nombre oficial de un arma o una munición, la línea simplemente no aparece.",
+    "Pelajes raros y variantes Great One en ventanas separadas: en la pantalla principal quedó solo un botón destacado para cada una, y la interfaz del panel quedó más pequeña. En la ventana, el nombre de cada pelaje aparece en dorado y en negrita, el contador es más grande, y la cierras con el botón Cerrar, la tecla Esc o la X. La ventana sigue al animal activo y se actualiza sola. El conteo y el menú del clic derecho (+1, −1 y Reiniciar contador) funcionan exactamente como antes.",
+    "HUD y Overlay por animal: cada animal guarda su propio HUD (el aspecto de Personalizar HUD), el lado y el tamaño del Overlay. Al cambiar de contador, el panel muestra el HUD de ese animal, y ya no el del contador anterior. Un animal nuevo se abre con el HUD predeterminado, con la imagen predeterminada del propio animal; un animal que ya personalizaste vuelve siempre como lo dejaste y solo cambia cuando tú lo cambies. La personalización que ya tenías pasa a valer para el primer animal que abras después de esta actualización. Los perfiles guardados siguen siendo comunes a todos los animales.",
+    "Feedback > Bandeja de entrada: la Bandeja de entrada ahora está dentro de la ventana del Feedback, y el botón Feedback de la barra lateral muestra cuántos mensajes sin leer tienes. Las respuestas del desarrollador aparecen como en un correo, con día, mes, año y hora (en tu hora local) en cada conversación y en cada mensaje. Puedes marcar una o más conversaciones (o usar Marcar todas) y hacer clic en Eliminar seleccionadas, eliminarlas una a una con la ✕ o usar Eliminar todas, siempre con confirmación. La conversación desaparece solo del panel y vuelve a aparecer si el desarrollador responde de nuevo.",
+    "Copia en la nube: el correo de tu cuenta de Google ahora está oculto por defecto. Usa el ojito 👁, junto a Cerrar sesión, para mostrar u ocultar el correo.",
+    "Ranking > Desafíos: nueva pestaña ℹ Cómo funciona, con el paso a paso de los desafíos (quién los crea, dónde verlos, cómo participar, qué cuenta, la puntuación y cómo salir).",
+    "Barra lateral: el botón Configuración ahora tiene el mismo destaque que los demás botones.",
+    "Información e idiomas: el botón Información se actualizó con todas las novedades de esta versión y se revisó (los elementos repetidos se unieron), y todo el panel se comprobó de nuevo en portugués, inglés y español, incluidas las ventanas de confirmación, los avisos y los mensajes de error."
+   ]
+  ],
+  [
+   "v33",
+   [
+    "Estadísticas: nuevo Registro de capturas, con una línea de tiempo y una lista de cada captura (fecha y hora, hora del juego, animal, medalla, pelaje y si fue Great One, Súper raro, Pelaje raro o Troll), y la estimación por hora jugada (capturas, diamantes, Great One, pelaje raro, súper raro y troll por hora, cada cuántas capturas debería salir el próximo y el nivel de confianza de cada número).",
+    "Estadísticas: el panel ahora lee la hora de dentro del juego. La ventana muestra el reloj del juego en vivo, el Mapa de horarios se abre en Hora del juego (con un botón para cambiar a Hora real y una línea que marca la hora actual), y hay un nuevo cuadro Mejores horas del juego (para capturas, Great One y raros). La hora del juego solo se guarda con el juego abierto y desde esta versión.",
+    "Resumen de la sesión: al cerrar el panel, una ventana muestra lo que hiciste en la sesión (capturas, raros y tiempo jugado).",
+    "Avisos opcionales (Configuración > Avisos): aviso de adelantamiento en el Ranking, diciendo exactamente quién te superó y a qué posición, y aviso cuando la meta del mes esté cerca de cumplirse.",
+    "Licencia: nuevo aviso 7 días antes de vencer, con el botón Renovar ahora. Al renovar, el tiempo se suma a la misma licencia y a la misma clave (pago automático). Si la licencia ya venció, la pantalla de acceso también trae el botón Renovar licencia actual.",
+    "Prueba gratuita: un aviso muestra lo que ofrecen el Ranking y las Estadísticas, con un acceso directo para ver los planes de licencia.",
+    "Ranking: nueva pestaña 🏁 Desafíos. Son desafíos creados por el desarrollador, con fechas, una métrica y a veces una especie; te unes a los que quieras y apareces en una tabla solo con la puntuación del desafío. También hay una caja que invita a tus amigos, con un botón a la página de licencias del sitio.",
+    "Feedback: ahora puedes incluir un informe técnico de errores (sin datos personales) y ver exactamente qué se enviará antes de enviarlo.",
+    "Información e idiomas: el botón Información fue revisado y actualizado, y todo el panel fue verificado en Portugués, Inglés y Español."
+   ]
+  ],
+  [
+   "v32",
+   [
+    "Licencia: corregida la información del plan. Los planes disponibles son 3 meses, 6 meses y permanente; el plan mensual (30 días) ya no existe y la pantalla de información ahora menciona los planes correctos.",
+    "Ranking: corregido el perfil duplicado. Cada licencia ahora mantiene un único perfil con apodo, foto y capturas reunidos.",
+    "Compra en el sitio: tras el pago, la clave de licencia ahora aparece en una ventana grande y destacada, con botones Copiar clave y Descargar .txt y los pasos para activarla.",
+    "Comprar licencia desde el panel: el botón Comprar licencia (aviso de licencia, menú Licencia y ventana de acceso) abre la página de compra del sitio web. Elige 3 meses, 6 meses o permanente, paga con Pix, tarjeta, boleto o saldo de Mercado Pago, y la clave aparece en pantalla en cuanto se confirma el pago.",
+    "Ranking: el contador de días restantes de la temporada ahora se muestra completo, en una línea justo debajo de los botones de la pantalla de inicio, en lugar de verse cortado junto al botón Ranking.",
+    "Salón de la Fama: cada temporada terminada tiene ahora un podio con los 3 primeros, foto del Ranking, historial al pasar el ratón, confeti y sonido de fuegos artificiales.",
+    "Ranking: nuevo indicador En línea/Desconectado entre Pos. y Cazador; nuevos botones ⚖ Criterios de Desempate y ★ Logros (pasa el ratón sobre los iconos de logro para ver qué son).",
+    "Feedback: ahora puedes adjuntar hasta 3 imágenes (📎) para mostrar el problema; quedan en un almacenamiento privado y solo el desarrollador las ve.",
+    "Estadísticas: el Historial de ciclos ahora es un gráfico de puntos (pasa el ratón para ver detalles), la ventana ya no parpadea y hay un botón ⟳ Actualizar estadísticas.",
+    "Ranking: tus cacerías ahora se envían y actualizan cada 30 segundos (antes, 5 minutos).",
+    "Corrección: después de un Great One, el contador de Capturas continúa desde el número que se veía en pantalla (antes podía saltar a la cuenta automática si había un ajuste manual)."
+   ]
+  ],
+  [
+   "v31",
+   [
+    "Comprar licencia desde el panel: el botón Comprar licencia (aviso de licencia, menú Licencia y ventana de acceso) abre la página de compra del sitio web. Elige 3 meses, 6 meses o permanente, paga con Pix, tarjeta, boleto o saldo de Mercado Pago, y la clave aparece en pantalla en cuanto se confirma el pago.",
+    "Ranking: el contador de días restantes de la temporada ahora se muestra completo, en una línea justo debajo de los botones de la pantalla de inicio, en lugar de verse cortado junto al botón Ranking.",
+    "Salón de la Fama: cada temporada terminada tiene ahora un podio con los 3 primeros, foto del Ranking, historial al pasar el ratón, confeti y sonido de fuegos artificiales.",
+    "Ranking: nuevo indicador En línea/Desconectado entre Pos. y Cazador; nuevos botones ⚖ Criterios de Desempate y ★ Logros (pasa el ratón sobre los iconos de logro para ver qué son).",
+    "Feedback: ahora puedes adjuntar hasta 3 imágenes (📎) para mostrar el problema; quedan en un almacenamiento privado y solo el desarrollador las ve.",
+    "Estadísticas: el Historial de ciclos ahora es un gráfico de puntos (pasa el ratón para ver detalles), la ventana ya no parpadea y hay un botón ⟳ Actualizar estadísticas.",
+    "Ranking: tus cacerías ahora se envían y actualizan cada 30 segundos (antes, 5 minutos).",
+    "Corrección: después de un Great One, el contador de Capturas continúa desde el número que se veía en pantalla (antes podía saltar a la cuenta automática si había un ajuste manual)."
+   ]
+  ],
+  [
+   "v30",
+   [
+    "Nuevo Ranking de cazadores con licencia (botón Ranking): Cacerías, Great One, Diamante, Pelaje raro, Súper raro y Puntos por temporada, contando solo las cacerías automáticas. También hay Semana, Por especie, búsqueda, Salón de la Fama, ★ Récords, ⚖ Reglas y ⛔ Baneos.",
+    "En el Ranking: foto y apodo, logros en el perfil del cazador, Seguir amigos (el perfil muestra cuántos seguidores tiene el cazador) y reacciones de celebración ⭐ 🚀 🎉 🔥 en los perfiles.",
+    "Reiniciar contador y Great One: elige entre reiniciar solo Abates o todos los contadores. Si el Great One se encuentra con el panel cerrado, la elección aparece al abrirlo (después de los créditos) y se conservan los abates hechos después.",
+    "Estadísticas: nuevo Historial de ciclos, con los datos reales de cada Great One encontrado, y los promedios de abates, Diamantes, pelajes raros y Súper raros hasta encontrar un Great One.",
+    "Nuevo botón Feedback, debajo de Copia en la nube: envía al desarrollador un bug, una opinión o una sugerencia.",
+    "Personalizar HUD: las imágenes PNG con fondo transparente se cargan tal cual, sin quitar el fondo, en el Overlay y en el HUD de OBS/Streamlabs.",
+    "Eliminación automática del fondo mejorada para JPG, WEBP, BMP y GIF: las astas, cuernos y otras partes finas de los animales ya no se cortan.",
+    "Textos y ventana Información actualizados en portugués, inglés y español."
+   ]
+  ],
+  [
+   "v29",
+   [
+    "Estadísticas alineadas con los contadores: la ventana ahora tiene el cuadro Contadores con Abates, Total general, Diamante, Great One, Pelaje raro, Super raro y Troll exactamente como en el panel. Para cada uno muestra cuánto viene del historial por día y cuánto se añadió manualmente (introducido o ajustado a mano, o traído de otros contadores usados anteriormente). Troll también entra ahora en el historial, y Great One ya no se cuenta como Pelaje raro en las Estadísticas.",
+    "Contadores de Pelaje raro y Super raro revisados: el número de cada icono es la suma de las casillas de su grupo (Pelaje raro = pelajes raros de animales que no son Diamante; Super raro = Diamantes con pelaje raro) más los ajustes manuales libres. Un Diamante con pelaje raro cuenta solo en Super raro, y las variantes Great One tienen contadores propios y no entran en Pelaje raro. Las casillas de pelaje siguen sumando los dos grupos. Esto corrige los pelajes raros automáticos (como el eritrístico del gamo) que podían no aparecer en el número del icono en contadores largos. Los 433 pelajes raros del catálogo se probaron en el recuento.",
+    "Introducir manualmente y Quitar manualmente en los contadores: al hacer clic derecho en Diamante, Great One, Pelaje raro, Super raro o Troll, además de +1 y −1 ahora puedes sumar o restar una cantidad escrita. Introducir manualmente suma a lo que ya hay (con 100 en el contador, introducir 200 da 300) y Quitar manualmente resta. En Pelaje raro y Super raro, +1 y −1 siguen pidiendo el pelaje, pero Introducir manualmente y Quitar manualmente no: solo cambian el número del icono, sin tocar las casillas de pelaje, Abates ni el Total general; en Troll el panel pregunta el pelaje una vez y vale para todos; en Great One pide una única confirmación. Si no se puede quitar todo lo pedido, el panel avisa cuántos se quitaron. En Diamante, sumar o restar también suma o resta en Abates y en el Total general, como ocurre con el Troll.",
+    "El HUD ahora también es compatible con Streamlabs. El HUD transparente funciona igual en OBS Studio y en Streamlabs (Streamlabs Desktop): los pasos son los mismos y el panel genera los mismos PNG horizontal y vertical. Ventanas, menús, sugerencias, mensajes y la sección Información ahora mencionan ambos programas.",
+    "Copia en la nube: la ventana ya no se queda atascada en \"Enviando a la nube…\". Cuando termina un envío, una comprobación o una actualización, el resultado aparece al instante (hora de la copia y cuántos archivos se enviaron).",
+    "Copia en la nube: la ventana \"Guardado distinto en la nube\" vuelve a abrirse correctamente cuando tu guardado y el de la nube son diferentes. Ahí eliges entre actualizar este equipo con la nube, enviar este equipo a la nube o decidir después.",
+    "Copia en la nube: si algo falla al mostrar el resultado, el panel avisa y libera los botones en lugar de quedarse parado. Usa Comprobar ahora para confirmar que la copia terminó.",
+    "Revisión en 3 idiomas (portugués, inglés y español) de los mensajes nuevos de la Copia en la nube."
+   ]
+  ],
+  [
+   "v28",
+   [
+    "Nuevo botón Overlay: muestra el HUD sobre el juego, en modo ventana o pantalla completa sin bordes, sin necesitar OBS. Es opcional y no cambia el HUD de la transmisión. No funciona en pantalla completa exclusiva (limitación de Windows): usa ventana o ventana sin bordes.",
+    "El Overlay es igual al HUD que va a OBS: usa exactamente lo que definiste en Personalizar HUD (iconos, tamaños, colores, textos y qué contadores aparecen), tanto en horizontal como en vertical.",
+    "Posición del Overlay: izquierda, derecha, horizontal arriba u horizontal abajo (clic derecho en el botón Overlay). El cambio es instantáneo, sin apagar y encender, y mantiene tu personalización en todas las posiciones.",
+    "Arrastra el Overlay a cualquier lugar de la pantalla: pasa el ratón sobre el icono del animal y, cuando aparezca la indicación de arrastre, mantén y mueve. La posición se guarda; elegir una posición predefinida devuelve el Overlay al borde.",
+    "Tamaño del Overlay: barra de ajuste libre del 10% al 100% (clic derecho en Overlay, luego Tamaño del Overlay). Horizontal y vertical usan siempre la misma escala.",
+    "Los clics pasan directamente al juego; solo el icono del animal captura el ratón (para arrastrar). Si transmites toda la pantalla en OBS, el HUD aparecerá dos veces; captura solo la ventana del juego.",
+    "Los botones HUD y Overlay activos ahora se ponen en verde, distinto de los demás botones, para saber qué está encendido. Ambos tienen sugerencias que explican cómo funcionan y sus límites.",
+    "Personalizar HUD: al hacer clic en Aplicar, un mensaje confirma que la personalización se guardó. Se quitó la sección repetida Iconos de las etiquetas; los iconos se siguen eligiendo en las tarjetas de cada contador.",
+    "Personalizar HUD: el HUD horizontal y el vertical ahora siguen exactamente la misma personalización. Al cambiar uno, el otro lo acompaña.",
+    "Los iconos e imágenes cargados en Personalizar HUD quedan mucho más limpios: se rehízo la eliminación de fondo para quitar manchas y residuos alrededor del dibujo.",
+    "Corrección del contador Troll: animales que no estaban en el nivel máximo (por ejemplo, un gamo y un alce de clase 4) se contaban como Troll por error. Ahora, además del nivel máximo, el panel también comprueba el peso del animal y solo cuenta un Troll cuando realmente está dentro del rango de peso del nivel máximo de la especie. Si un Troll ya se contó mal, ajústalo con clic derecho en el número del Troll.",
+    "Revisión completa de los 3 idiomas (portugués, inglés y español): mensajes del actualizador, de la copia en la nube y del inicio de sesión de Google, errores de GitHub, menús, sugerencias y la ventana Información, incluido el Overlay."
+   ]
+  ],
+  [
+   "v27",
+   [
+    "El contador Abates (desde el último Great One), con −1, +1 y Reiniciar contador, ahora solo aparece para animales que tienen Great One; en los demás solo se muestra el Total general.",
+    "En el HUD de la retransmisión, el contador de Abates posterior al último Great One, su etiqueta y el icono Great One solo aparecen cuando el animal activo tiene Great One.",
+    "Modo Compacto: la ventana ahora termina justo debajo del bloque USUARIOS, sin el pie Personalizar HUD/HUD, y la altura se recalcula cuando cargan los números.",
+    "Personalizar HUD: la etiqueta de Abates y la etiqueta del Total general ahora son opciones separadas, en texto de dos líneas, y cada etiqueta pertenece solo a su icono.",
+    "Cuando el Total general queda solo (animal sin Great One), adopta el aspecto del contador Abates: mismo color, tamaño y posición.",
+    "Nuevas Estadísticas por contador: botón en el cuadro del animal con vista previa, ventana por mes con tiempo jugado (solo con el juego abierto), capturas por día y por sesión, evolución diaria con picos, trofeos (con pelaje raro y super raro), metas, mejores marcas, racha de días, mapa de horarios, reservas, resumen mensual, ranking de todos los contadores, exportación a imagen/CSV y respaldo solo de las estadísticas.",
+    "Textos y ventana de Información actualizados."
+   ]
+  ],
+  [
+   "v26",
+   [
+    "Nuevo mapa de Zonas de necesidad: elige reserva, animal y tipo de zona (Comida, Bebida, Descanso o Todas) y ve las zonas en el mapa, con los horarios de cada tipo debajo de los botones de zoom.",
+    "Zoom con la rueda del ratón y arrastre del mapa, válidos solo dentro de la ventana del mapa; Restablecer zoom vuelve a la vista completa.",
+    "Las zonas ahora provienen de una referencia fija, sin leer la partida para mostrar los puntos; los horarios siguen viniendo de tu partida.",
+    "Botón Zonas de necesidad reubicado en la barra lateral, entre Modo Compacto y Limpiar historial.",
+    "Modo Compacto renombrado y la ventana ajusta su altura para mostrar toda la barra lateral sin cortes.",
+    "Copia en la nube muestra el intervalo configurado de la copia automática.",
+    "Textos revisados en los tres idiomas y ventana de Información actualizada con las novedades, sin repeticiones."
+   ]
+  ],
+  [
+   "v25",
+   [
+    "Nueva Copia en la nube (Google Drive): envía la partida a una carpeta privada del panel en tu cuenta de Google, con copia manual o automática, conserva 2 versiones y descarga de vuelta sustituyendo solo lo que cambió.",
+    "Mis contadores ahora muestra primero la lista de reservas; haz clic en una reserva para expandir sus contadores dentro de la misma ventana, sin abrir una ventana nueva por reserva.",
+    "La ventana de Información del animal ahora indica cuándo la especie tiene una variante Great One reconocida.",
+    "El panel ahora se adapta mejor a distintas resoluciones y escalas de pantalla de Windows."
+   ]
+  ],
+  [
+   "v24",
+   [
+    "Las ventanas del panel tienen títulos propios y mejores controles para capturarlas en OBS.",
+    "Catálogo de las 127 especies, alerta sonora para especies desconocidas y selección del origen local de la partida.",
+    "Editor HUD con perfiles, iconos y tamaños personalizables; modo compacto, alineación y herramientas de copia/restablecimiento.",
+    "Detalles de animales y galería de pelajes/probabilidades en una sola ventana capturable en OBS.",
+    "Totales históricos de Trial y Licenciados, actualizados cada 20 minutos, y contador de usuarios simultáneos.",
+    "La detección automática de Troll compara la población antes/después y solo marca una eliminación única con potencial Diamante, nivel máximo, Oro e integridad aprobada. No adivina si hay ambigüedad. El icono Troll ya no tiene halo exterior."
+   ]
+  ]
+ ]
 }
