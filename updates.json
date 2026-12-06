@@ -1,6 +1,20 @@
 {
  "pt": [
   [
+   "v42",
+   [
+    "Novo botão Trocar p/ Epic Games / Trocar p/ Steam, acima de Backup Local: o painel alterna automaticamente o save lido entre Steam e Epic Games.",
+    "Contadores separados por plataforma: a Steam e a Epic Games têm cada uma os seus contadores, e ao trocar o painel carrega os da plataforma escolhida. O ranking continua único.",
+    "Aviso quando você joga na outra plataforma: o painel avisa e pergunta se quer trocar para os abates serem contados.",
+    "Backup Drive separado por plataforma: o save da Steam e o da Epic Games têm backups próprios e nunca se misturam. O backup automático cuida das duas plataformas.",
+    "Na primeira abertura, o painel procura o save da Steam e o da Epic Games; se achar os dois, pergunta qual usar.",
+    "Um selo verde ao lado de Dados atualizados mostra qual save está em uso: Steam ou Epic Games.",
+    "O backup automático agora pode ser feito a cada 1 minuto (o mínimo era 5).",
+    "Botão Restaurar Backup no Backup Drive, com dica ao passar o mouse, e caixas de seleção mais legíveis nas janelas de backup.",
+    "Informações, site e traduções revisados e atualizados."
+   ]
+  ],
+  [
    "v41",
    [
     "Desafios do Ranking agora podem exigir acertar um órgão vital específico: coração, pulmão, pescoço, cérebro e outros.",
@@ -259,6 +273,20 @@
  ],
  "en": [
   [
+   "v42",
+   [
+    "New Switch to Epic Games / Switch to Steam button, above Local Backup: the panel automatically switches the save it reads between Steam and Epic Games.",
+    "Counters are now separate per platform: Steam and Epic Games each have their own counters, and when you switch the panel loads the chosen platform's. The ranking stays single.",
+    "Warning when you play on the other platform: the panel alerts you and asks whether to switch so your kills are counted.",
+    "Drive Backup is now separate per platform: the Steam save and the Epic Games save have their own backups and never mix. Automatic backup takes care of both platforms.",
+    "On first launch, the panel looks for the Steam save and the Epic Games save; if it finds both, it asks which one to use.",
+    "A green tag next to Data updated shows which save is in use: Steam or Epic Games.",
+    "Automatic backup can now run every 1 minute (the minimum was 5).",
+    "Restore Backup button in Drive Backup, with a tooltip on hover, and more readable selection boxes in the backup windows.",
+    "Information, website and translations reviewed and updated."
+   ]
+  ],
+  [
    "v41",
    [
     "Ranking Challenges can now require hitting a specific vital organ: heart, lung, neck, brain and more.",
@@ -516,6 +544,20 @@
   ]
  ],
  "es": [
+  [
+   "v42",
+   [
+    "Nuevo botón Cambiar a Epic Games / Cambiar a Steam, encima de Copia local: el panel cambia automáticamente la partida que lee entre Steam y Epic Games.",
+    "Contadores separados por plataforma: Steam y Epic Games tienen cada una los suyos, y al cambiar el panel carga los de la plataforma elegida. El ranking sigue siendo único.",
+    "Aviso cuando juegas en la otra plataforma: el panel te avisa y pregunta si quieres cambiar para que se cuenten tus capturas.",
+    "La copia Drive ahora está separada por plataforma: la partida de Steam y la de Epic Games tienen copias propias y nunca se mezclan. La copia automática cubre ambas plataformas.",
+    "En la primera apertura, el panel busca la partida de Steam y la de Epic Games; si encuentra las dos, pregunta cuál usar.",
+    "Una etiqueta verde junto a Datos actualizados muestra qué partida está en uso: Steam o Epic Games.",
+    "La copia automática ahora puede hacerse cada 1 minuto (el mínimo era 5).",
+    "Botón Restaurar copia en Copia Drive, con ayuda al pasar el ratón, y cuadros de selección más legibles en las ventanas de copia.",
+    "Información, sitio web y traducciones revisados y actualizados."
+   ]
+  ],
   [
    "v41",
    [
