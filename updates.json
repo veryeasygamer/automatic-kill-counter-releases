@@ -1,6 +1,19 @@
 {
  "pt": [
   [
+   "v45",
+   [
+    "NOVIDADE — Chaves nos contadores: no contador Abates, escolha Abate e recolha ou Só abate (conta assim que o animal morre e não conta de novo quando você recolhe); no contador Diamante, escolha Diamante Verificado ou Diamante pela pontuação (conta Diamante mesmo quando o jogo rebaixa o troféu na verificação do abate). Cada contador tem as suas chaves, e o Ranking continua com a regra oficial.",
+    "NOVIDADE — Zonas de Necessidade renovadas: o mapa oficial de cada reserva mostra as zonas que você já descobriu e também as que os animais usam mesmo sem você ter descoberto, quantos animais vão a cada zona em cada horário, machos e fêmeas por nível, solos e rebanhos, e as zonas com animais mais perto de você. Marque as suas zonas com cor e nome.",
+    "NOVIDADE — GPS no mapa: com o jogo aberto, veja onde você está e para onde está olhando, em tempo real. Seguir minha posição faz o mapa acompanhar você.",
+    "NOVIDADE — Meus equipamentos e Estruturas do mapa: veja no mapa as barracas, plataformas, guaritas, alimentadores e engodos que você colocou no jogo, e todos os postos avançados, mirantes, pontos de interesse e estruturas de caça da reserva, com os ícones oficiais.",
+    "NOVIDADE — Guia de uso das Zonas de Necessidade, com imagens que explicam cada parte do mapa.",
+    "Loja: clique na figura de uma carta para vê-la grande e animada.",
+    "Presentear e trocar no chat: a lista das suas cartas repetidas abre na hora e mostra ao lado a carta escolhida.",
+    "Correção no reconhecimento do Troll em duas espécies."
+   ]
+  ],
+  [
    "v44",
    [
     "NOVIDADE — Rancho Goodnight: a nova reserva entra no painel, com os animais novos no álbum dos Colecionáveis (Órix-de-cimitarra, Ankole-Watusi, Cervo-do-padre-David e Porco-bravo) em todas as raridades, e o mapa de Zonas de Necessidade com as zonas e os horários da reserva.",
@@ -313,6 +326,19 @@
  ],
  "en": [
   [
+   "v45",
+   [
+    "NEW — Counter switches: on the Harvests counter, choose Kill and harvest or Kill only (counts as soon as the animal dies and does not count again when you harvest it); on the Diamond counter, choose Verified Diamond or Diamond by score (counts a Diamond even when the game downgrades the trophy in the kill check). Each counter has its own switches, and the Ranking keeps the official rule.",
+    "NEW — Need Zones renewed: the official map of each reserve shows the zones you have discovered and also the ones the animals use even if you have not discovered them, how many animals go to each zone at each time, males and females by level, solos and herds, and the zones with animals closest to you. Mark your zones with a color and a name.",
+    "NEW — GPS on the map: with the game open, see where you are and where you are looking, in real time. Follow my position makes the map follow you.",
+    "NEW — My equipment and Map structures: see on the map the tents, stands, blinds, feeders and decoys you placed in the game, and every outpost, lookout, point of interest and hunting structure of the reserve, with the official icons.",
+    "NEW — Need Zones user guide, with images explaining each part of the map.",
+    "Shop: click a card's picture to see it big and animated.",
+    "Gifts and trades in the chat: the list of your duplicate cards opens right away and shows the chosen card beside it.",
+    "Fix in the Troll recognition for two species."
+   ]
+  ],
+  [
    "v44",
    [
     "NEW — Goodnight Ranch: the new reserve arrives in the panel, with the new animals in the Collectibles album (Scimitar-Horned Oryx, Ankole-Watusi, Père David's Deer and Wild Hog) in every rarity, and the Need Zones map with the reserve's zones and hours.",
@@ -624,6 +650,19 @@
   ]
  ],
  "es": [
+  [
+   "v45",
+   [
+    "NOVEDAD — Interruptores en los contadores: en el contador Abates, elige Abate y recogida o Solo abate (cuenta en cuanto el animal muere y no cuenta de nuevo cuando lo recoges); en el contador Diamante, elige Diamante Verificado o Diamante por puntuación (cuenta Diamante aunque el juego rebaje el trofeo en la verificación del abate). Cada contador tiene sus interruptores, y el Ranking sigue con la regla oficial.",
+    "NOVEDAD — Zonas de necesidad renovadas: el mapa oficial de cada reserva muestra las zonas que ya descubriste y también las que usan los animales aunque no las hayas descubierto, cuántos animales van a cada zona en cada horario, machos y hembras por nivel, solitarios y manadas, y las zonas con animales más cerca de ti. Marca tus zonas con color y nombre.",
+    "NOVEDAD — GPS en el mapa: con el juego abierto, mira dónde estás y hacia dónde miras, en tiempo real. Seguir mi posición hace que el mapa te acompañe.",
+    "NOVEDAD — Mi equipo y Estructuras del mapa: mira en el mapa las tiendas, puestos, escondites, comederos y señuelos que colocaste en el juego, y todos los puestos avanzados, miradores, puntos de interés y estructuras de caza de la reserva, con los iconos oficiales.",
+    "NOVEDAD — Guía de uso de las Zonas de necesidad, con imágenes que explican cada parte del mapa.",
+    "Tienda: haz clic en la imagen de una carta para verla grande y animada.",
+    "Regalar e intercambiar en el chat: la lista de tus cartas repetidas se abre al instante y muestra al lado la carta elegida.",
+    "Corrección en el reconocimiento del Troll en dos especies."
+   ]
+  ],
   [
    "v44",
    [
