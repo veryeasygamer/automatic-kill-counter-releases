@@ -1,6 +1,20 @@
 {
   "pt": [
     [
+      "v48",
+      [
+        "CORREÇÃO IMPORTANTE — Criar contador: o botão Novo Contador voltou a abrir normalmente e você já pode criar novos contadores.",
+        "Correção: a janela Informações voltou a abrir normalmente.",
+        "Licença: depois de formatar o Windows ou apagar a pasta do painel, a licença volta sozinha no mesmo computador, sem digitar a chave.",
+        "NOVIDADE — Trocou de computador? Transfira a sua licença para o computador novo com a chave e o e-mail da compra (1 vez a cada 30 dias). Ela deixa de funcionar no computador anterior.",
+        "Backup do Painel: se o painel abrir sem contadores, ele procura o seu backup no computador e oferece restaurar.",
+        "Zonas de Necessidade: ao escolher o tipo de zona, a barra do dia vai direto para o horário desse tipo.",
+        "Chat: as mensagens novas descem sozinhas; se você estiver lendo mensagens antigas, nada atrapalha e o botão leva de volta às recentes.",
+        "Correção: a janela do PowerShell não aparece mais ao abrir o painel.",
+        "As pastas antigas que as atualizações deixavam ao lado do painel agora são apagadas sozinhas."
+      ]
+    ],
+    [
       "v47",
       [
         "NOVIDADE — Denunciar no chat: clique com o botão direito numa mensagem (de texto ou de áudio) e escolha Denunciar esta mensagem.",
@@ -352,6 +366,20 @@
   ],
   "en": [
     [
+      "v48",
+      [
+        "IMPORTANT FIX — Creating counters: the New Counter button opens normally again and you can create new counters.",
+        "Fix: the Information window opens normally again.",
+        "License: after formatting Windows or deleting the panel folder, the license comes back by itself on the same computer, with no need to type the key.",
+        "NEW — Changed computers? Transfer your license to the new computer with the key and the purchase email (once every 30 days). It stops working on the previous computer.",
+        "Panel Backup: if the panel opens with no counters, it looks for your backup on the computer and offers to restore it.",
+        "Need Zones: when you choose the zone type, the day bar jumps straight to that type's time.",
+        "Chat: new messages scroll down by themselves; if you are reading older messages, nothing gets in the way and the button takes you back to the recent ones.",
+        "Fix: the PowerShell window no longer appears when the panel opens.",
+        "Old folders that updates left next to the panel are now deleted automatically."
+      ]
+    ],
+    [
       "v47",
       [
         "NEW — Report in the chat: right-click a message (text or voice) and choose Report this message.",
@@ -702,6 +730,20 @@
     ]
   ],
   "es": [
+    [
+      "v48",
+      [
+        "CORRECCIÓN IMPORTANTE — Crear contador: el botón Nuevo Contador vuelve a abrirse normalmente y ya puedes crear nuevos contadores.",
+        "Corrección: la ventana Información vuelve a abrirse normalmente.",
+        "Licencia: después de formatear Windows o borrar la carpeta del panel, la licencia vuelve sola en el mismo equipo, sin escribir la clave.",
+        "NOVEDAD — ¿Cambiaste de equipo? Transfiere tu licencia al equipo nuevo con la clave y el correo de la compra (1 vez cada 30 días). Deja de funcionar en el equipo anterior.",
+        "Copia de seguridad del panel: si el panel se abre sin contadores, busca tu copia en el equipo y ofrece restaurarla.",
+        "Zonas de Necesidad: al elegir el tipo de zona, la barra del día va directo al horario de ese tipo.",
+        "Chat: los mensajes nuevos bajan solos; si estás leyendo mensajes antiguos, nada te molesta y el botón te lleva de vuelta a los recientes.",
+        "Corrección: la ventana de PowerShell ya no aparece al abrir el panel.",
+        "Las carpetas antiguas que las actualizaciones dejaban junto al panel ahora se borran solas."
+      ]
+    ],
     [
       "v47",
       [
