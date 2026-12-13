@@ -1,6 +1,18 @@
 {
   "pt": [
     [
+      "v49",
+      [
+        "NOVIDADE — Missões: o novo ícone na borda direita do painel abre todas as missões das 20 reservas, com os textos oficiais do jogo, os objetivos e o mapa de cada missão.",
+        "NOVIDADE — Armas e itens: o novo ícone na borda direita do painel abre todas as armas e itens do jogo, com dados oficiais, imagens e modelos em 3D.",
+        "Armas: personalize a arma em 3D (paint, camo, wrap, retículo e miras compatíveis) e salve para exibir a sua versão personalizada.",
+        "Mensagem do desenvolvedor: com o jogo fechado, ela aparece numa faixa no alto do painel.",
+        "Desafios: um desafio encerrado sai da lista 3 dias depois de terminar (os pontos ganhos continuam).",
+        "Licenças: a partir de 01/01/2027, a licença de 1 ano (R$ 120,00) entra no lugar da vitalícia; até 31/12/2026 o site vende o Combo 3 Permanentes com 30% de desconto.",
+        "Se o Windows bloquear a pasta do painel, ele oferece se mudar para uma pasta segura, para as atualizações continuarem funcionando."
+      ]
+    ],
+    [
       "v48",
       [
         "CORREÇÃO IMPORTANTE — Criar contador: o botão Novo Contador voltou a abrir normalmente e você já pode criar novos contadores.",
@@ -366,6 +378,18 @@
   ],
   "en": [
     [
+      "v49",
+      [
+        "NEW — Missions: the new icon on the right edge of the panel opens every mission of the 20 reserves, with the game's official texts, the objectives and the map of each mission.",
+        "NEW — Weapons and items: the new icon on the right edge of the panel opens every weapon and item in the game, with official data, images and 3D models.",
+        "Weapons: customize the weapon in 3D (paint, camo, wrap, reticle and compatible sights) and save it to show your customized version.",
+        "Developer message: with the game closed, it appears in a bar at the top of the panel.",
+        "Challenges: an ended challenge leaves the list 3 days after it ends (the points earned remain).",
+        "Licenses: from 01/01/2027, the 1-year license (R$ 120.00) replaces the lifetime one; until 12/31/2026 the site sells the 3 Permanent Combo with 30% off.",
+        "If Windows blocks the panel folder, the panel offers to move to a safe folder so updates keep working."
+      ]
+    ],
+    [
       "v48",
       [
         "IMPORTANT FIX — Creating counters: the New Counter button opens normally again and you can create new counters.",
@@ -730,6 +754,18 @@
     ]
   ],
   "es": [
+    [
+      "v49",
+      [
+        "NOVEDAD — Misiones: el nuevo icono en el borde derecho del panel abre todas las misiones de las 20 reservas, con los textos oficiales del juego, los objetivos y el mapa de cada misión.",
+        "NOVEDAD — Armas y objetos: el nuevo icono en el borde derecho del panel abre todas las armas y objetos del juego, con datos oficiales, imágenes y modelos en 3D.",
+        "Armas: personaliza el arma en 3D (paint, camo, wrap, retícula y miras compatibles) y guárdala para mostrar tu versión personalizada.",
+        "Mensaje del desarrollador: con el juego cerrado, aparece en una franja en la parte superior del panel.",
+        "Desafíos: un desafío terminado sale de la lista 3 días después de terminar (los puntos ganados se mantienen).",
+        "Licencias: desde el 01/01/2027, la licencia de 1 año (R$ 120,00) reemplaza a la vitalicia; hasta el 31/12/2026 el sitio vende el Combo 3 Permanentes con un 30 % de descuento.",
+        "Si Windows bloquea la carpeta del panel, el panel ofrece moverse a una carpeta segura para que las actualizaciones sigan funcionando."
+      ]
+    ],
     [
       "v48",
       [
