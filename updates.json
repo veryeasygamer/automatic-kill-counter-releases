@@ -1,6 +1,14 @@
 {
   "pt": [
     [
+      "v50",
+      [
+        "Correção: a janela Armas e itens volta a abrir sempre.",
+        "Os botões laterais (Missões, Banco, Caixa de Correios, Amigos e Armas e itens) aparecem logo depois dos créditos.",
+        "Amigos: a janela abre sem textos piscando."
+      ]
+    ],
+    [
       "v49",
       [
         "NOVIDADE — Missões: o novo ícone na borda direita do painel abre todas as missões das 20 reservas, com os textos oficiais do jogo, os objetivos e o mapa de cada missão.",
@@ -378,6 +386,14 @@
   ],
   "en": [
     [
+      "v50",
+      [
+        "Fix: the Weapons and items window always opens again.",
+        "The side buttons (Missions, Bank, Mailbox, Friends and Weapons and items) appear right after the credits.",
+        "Friends: the window opens with no flickering text."
+      ]
+    ],
+    [
       "v49",
       [
         "NEW — Missions: the new icon on the right edge of the panel opens every mission of the 20 reserves, with the game's official texts, the objectives and the map of each mission.",
@@ -754,6 +770,14 @@
     ]
   ],
   "es": [
+    [
+      "v50",
+      [
+        "Corrección: la ventana Armas y objetos vuelve a abrirse siempre.",
+        "Los botones laterales (Misiones, Banco, Buzón, Amigos y Armas y objetos) aparecen justo después de los créditos.",
+        "Amigos: la ventana se abre sin textos parpadeando."
+      ]
+    ],
     [
       "v49",
       [
