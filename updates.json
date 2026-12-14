@@ -1,6 +1,18 @@
 {
   "pt": [
     [
+      "v51",
+      [
+        "NOVIDADE — Ficha do animal: clique com o botão direito no animal para ver tudo dele numa janela só, com o animal em 3D igual ao do jogo, as galhadas dos Great Ones e a anatomia.",
+        "NOVIDADE — Missões: o painel mostra as missões que você já concluiu e as em andamento, com a porcentagem de cada reserva.",
+        "NOVIDADE — Zonas de Necessidade: o alcance dos alimentadores que você colocou no jogo e as espécies que cada ração atrai.",
+        "Zonas de Necessidade: Territórios, Regiões e a aba Trocas (animais que mudaram de zona ou foram repostos), ao vivo com o jogo aberto.",
+        "Zonas de Necessidade: guia de uso com imagens, mapa mais leve ao arrastar e no zoom e marcador do GPS menor.",
+        "Painel e janelas mais rápidos para abrir, sem travadas.",
+        "Chat: o áudio em gravação pode ser enviado com a tecla Enter."
+      ]
+    ],
+    [
       "v50",
       [
         "Correção: a janela Armas e itens volta a abrir sempre.",
@@ -386,6 +398,18 @@
   ],
   "en": [
     [
+      "v51",
+      [
+        "NEW — Animal sheet: right-click the animal to see everything about it in one window, with the animal in 3D just like in the game, Great One antlers and its anatomy.",
+        "NEW — Missions: the panel shows the missions you have completed and the ones in progress, with the percentage for each reserve.",
+        "NEW — Need Zones: the range of the feeders you placed in the game and the species each feed attracts.",
+        "Need Zones: Territories, Regions and the Moves tab (animals that changed zones or were replaced), live with the game open.",
+        "Need Zones: illustrated user guide, smoother map when dragging and zooming, and a smaller GPS marker.",
+        "Panel and windows open faster, with no freezes.",
+        "Chat: a voice message being recorded can be sent with the Enter key."
+      ]
+    ],
+    [
       "v50",
       [
         "Fix: the Weapons and items window always opens again.",
@@ -770,6 +794,18 @@
     ]
   ],
   "es": [
+    [
+      "v51",
+      [
+        "NOVEDAD — Ficha del animal: haz clic derecho en el animal para ver todo sobre él en una sola ventana, con el animal en 3D igual que en el juego, las cornamentas de los Great One y su anatomía.",
+        "NOVEDAD — Misiones: el panel muestra las misiones que ya completaste y las que están en curso, con el porcentaje de cada reserva.",
+        "NOVEDAD — Zonas de Necesidad: el alcance de los comederos que colocaste en el juego y las especies que atrae cada alimento.",
+        "Zonas de Necesidad: Territorios, Regiones y la pestaña Cambios (animales que cambiaron de zona o fueron repuestos), en vivo con el juego abierto.",
+        "Zonas de Necesidad: guía de uso con imágenes, mapa más fluido al arrastrar y con zoom y marcador del GPS más pequeño.",
+        "Panel y ventanas más rápidos al abrir, sin bloqueos.",
+        "Chat: el audio en grabación se puede enviar con la tecla Enter."
+      ]
+    ],
     [
       "v50",
       [
