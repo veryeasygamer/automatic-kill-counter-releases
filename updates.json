@@ -1,6 +1,12 @@
 {
  "pt": [
   [
+   "v54",
+   [
+    "Ajuste nos níveis mostrados nas Zonas de Necessidade, para refletir corretamente o nível do animal como no jogo."
+   ]
+  ],
+  [
    "v53",
    [
     "IMPORTANTE — Agora você pode apagar com segurança as pastas de backup que o painel criou ao lado dele em atualizações antigas (as pastas \"Automatic Kill Counter.backup-…\"): o problema foi resolvido e elas não são mais necessárias.",
@@ -415,6 +421,12 @@
  ],
  "en": [
   [
+   "v54",
+   [
+    "Adjustment to the levels shown in Need Zones, to correctly reflect the animal's level as in the game."
+   ]
+  ],
+  [
    "v53",
    [
     "IMPORTANT — You can now safely delete the backup folders the panel created next to it in older updates (the \"Automatic Kill Counter.backup-…\" folders): the issue has been fixed and they are no longer needed.",
@@ -828,6 +840,12 @@
   ]
  ],
  "es": [
+  [
+   "v54",
+   [
+    "Ajuste en los niveles mostrados en las Zonas de Necesidad, para reflejar correctamente el nivel del animal como en el juego."
+   ]
+  ],
   [
    "v53",
    [
