@@ -1,6 +1,17 @@
 {
  "pt": [
   [
+   "v53",
+   [
+    "IMPORTANTE — Agora você pode apagar com segurança as pastas de backup que o painel criou ao lado dele em atualizações antigas (as pastas \"Automatic Kill Counter.backup-…\"): o problema foi resolvido e elas não são mais necessárias.",
+    "NOVIDADE — Ficha do animal: novas medalhas (Bronze, Prata, Ouro, Diamante e Great One) com as faixas oficiais de pontuação e de peso.",
+    "NOVIDADE — Ficha do animal: peso por nível do macho e armas recomendadas para cada animal, com modelo 3D.",
+    "Ficha do animal: seletor de reserva e animal para abrir qualquer ficha sem criar contador; as setas ← → do teclado passam as pelagens.",
+    "Ficha do animal: horários de atividade com os ícones oficiais de cada zona.",
+    "Correção no nível dos animais mostrado nas Zonas de Necessidade."
+   ]
+  ],
+  [
    "v52",
    [
     "As atualizações não criam mais pastas extras, e as pastas antigas que sobraram são apagadas automaticamente."
@@ -404,6 +415,17 @@
  ],
  "en": [
   [
+   "v53",
+   [
+    "IMPORTANT — You can now safely delete the backup folders the panel created next to it in older updates (the \"Automatic Kill Counter.backup-…\" folders): the issue has been fixed and they are no longer needed.",
+    "NEW — Animal sheet: new medals (Bronze, Silver, Gold, Diamond and Great One) with the official score and weight ranges.",
+    "NEW — Animal sheet: weight by level for the male and recommended weapons for each animal, with a 3D model.",
+    "Animal sheet: a reserve and animal selector to open any sheet without creating a counter; the ← → keyboard arrows switch furs.",
+    "Animal sheet: activity times with each zone's official icon.",
+    "Fix to the animal level shown in Need Zones."
+   ]
+  ],
+  [
    "v52",
    [
     "Updates no longer create extra folders, and old leftover folders are deleted automatically."
@@ -806,6 +828,17 @@
   ]
  ],
  "es": [
+  [
+   "v53",
+   [
+    "IMPORTANTE — Ahora puedes borrar con seguridad las carpetas de backup que el panel creó junto a él en actualizaciones antiguas (las carpetas \"Automatic Kill Counter.backup-…\"): el problema se solucionó y ya no son necesarias.",
+    "NOVEDAD — Ficha del animal: nuevas medallas (Bronce, Plata, Oro, Diamante y Great One) con los rangos oficiales de puntuación y de peso.",
+    "NOVEDAD — Ficha del animal: peso por nivel del macho y armas recomendadas para cada animal, con modelo 3D.",
+    "Ficha del animal: un selector de reserva y animal para abrir cualquier ficha sin crear un contador; las flechas ← → del teclado cambian los pelajes.",
+    "Ficha del animal: horarios de actividad con el icono oficial de cada zona.",
+    "Corrección en el nivel de los animales mostrado en las Zonas de Necesidad."
+   ]
+  ],
   [
    "v52",
    [
