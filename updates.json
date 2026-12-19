@@ -1,6 +1,25 @@
 {
  "pt": [
   [
+   "v55",
+   [
+    "NOVIDADE — Ranking: o Troll voltou a valer! Cada Troll novo sorteia +20 ou −20 pontos, uma única vez; o resultado fica guardado no abate e nunca muda. O aviso de \"Troll pausado\" que aparecia embaixo da tabela foi removido, e a coluna Troll continua mostrando quantos Trolls cada caçador fez (▲ verde para os que somaram, ▼ vermelho para os que subtraíram). Os Trolls feitos durante a pausa não foram recalculados: nenhum ponto de ninguém foi tirado ou alterado.",
+    "NOVIDADE — Regras do Ranking (versão 5): o texto das regras, a legenda dos pontos e o guia Informações foram atualizados para explicar que o Troll voltou a contar, e o site mostra exatamente o mesmo texto.",
+    "Troll: o nível máximo do animal agora é reconhecido com a fórmula oficial do jogo, também em animais como o Ankole-Watusi; antes, alguns desses animais no nível máximo podiam deixar de ser contados como Troll. Se você tinha um Troll que não apareceu, ele passa a ser reconhecido nos próximos abates.",
+    "Great One: quando o jogo não gravava os dados do troféu de uma recolha (por exemplo, no urso Great One), o painel agora completa com os dados informados no momento da morte do animal. Assim, nenhum Great One deixa de ser contado, com a pelagem e a classificação corretas.",
+    "NOVIDADE — Zonas de Necessidade: tecla de atalho própria para abrir e fechar a janela, mesmo com o jogo na frente. Configure em Configurações > Atalhos globais (a mesma tecla abre e fecha; começa sem tecla e não pode repetir a tecla do HUD).",
+    "NOVIDADE — Zonas de Necessidade: uma linha no alto da janela mostra quantas barracas, plataformas tripés, alimentadores e engodos você colocou na reserva aberta, com os ícones e os nomes oficiais do jogo, lidos do seu save.",
+    "Zonas de Necessidade: o nível dos animais agora é calculado com a fórmula exata do jogo, usando o peso e a pontuação de cada animal gravados no save. O painel só mostra uma faixa (por exemplo, 8–9) quando o animal está exatamente na divisa entre dois níveis ou quando os dados de pontuação do jogo para aquela espécie não batem com o save, para nunca mostrar um nível errado.",
+    "Janela \"Novo abate fora do contador atual\": agora ENTER confirma (Incluir ou Criar contador) e ESC ignora, sem precisar usar o mouse. O ENTER do teclado numérico também funciona.",
+    "NOVIDADE — Chat geral: um robô de dúvidas frequentes responde, na Sala geral, as perguntas mais comuns sobre o painel.",
+    "Chat: o filtro de palavras foi aprimorado, em português, inglês e espanhol, sem bloquear palavras normais.",
+    "Registro de abates: melhorias na identificação e no registro de cada abate, deixando a linha do tempo e a lista mais completas e confiáveis.",
+    "NOVIDADE — Loja de licenças: agora é possível usar cupons de desconto na compra da licença, direto no site.",
+    "Guia Informações e site atualizados com todas as novidades desta versão, nos 3 idiomas (PT, EN e ES), com os textos conferidos em todas as janelas, botões, avisos e mensagens.",
+    "Seus contadores continuam intactos: esta atualização não apaga, zera nem altera nenhum dado dos seus contadores, do Ranking nem dos seus backups."
+   ]
+  ],
+  [
    "v54",
    [
     "Ajuste nos níveis mostrados nas Zonas de Necessidade, para refletir corretamente o nível do animal como no jogo."
@@ -421,6 +440,25 @@
  ],
  "en": [
   [
+   "v55",
+   [
+    "NEW — Ranking: Troll counts again! Each new Troll draws +20 or −20 points, only once; the result is kept with the kill and never changes. The \"Troll paused\" notice under the table was removed, and the Troll column still shows how many Trolls each hunter made (green ▲ for those that added points, red ▼ for those that subtracted). Trolls made during the pause were not recalculated: nobody's points were removed or changed.",
+    "NEW — Ranking rules (version 5): the rules text, the points legend and the Information guide were updated to explain that Troll counts again, and the site shows exactly the same text.",
+    "Troll: the animal's maximum level is now recognized with the game's official formula, including animals like the Ankole-Watusi; before, some of these animals at the maximum level could fail to be counted as a Troll. If you had a Troll that did not show up, it will be recognized in your next kills.",
+    "Great One: when the game did not save the trophy data of a harvest (for example, on the Great One bear), the panel now completes it with the data reported when the animal died. This way no Great One fails to be counted, with the correct fur and grade.",
+    "NEW — Need Zones: its own hotkey to open and close the window, even with the game in front. Set it in Settings > Global shortcuts (the same key opens and closes; it starts with no key and cannot repeat the HUD key).",
+    "NEW — Need Zones: a row at the top of the window shows how many tents, tripod stands, feeders and baits you placed in the open reserve, with the game's official icons and names, read from your save.",
+    "Need Zones: the animals' level is now calculated with the game's exact formula, using each animal's weight and score stored in the save. The panel only shows a range (for example, 8–9) when the animal is exactly on the border between two levels or when the game's score data for that species does not match the save, so it never shows a wrong level.",
+    "\"New kill outside the current counter\" window: now ENTER confirms (Add or Create Counter) and ESC ignores, no mouse needed. The numeric keypad ENTER works too.",
+    "NEW — General chat: a frequently asked questions bot answers the most common questions about the panel in the General room.",
+    "Chat: the word filter was improved, in Portuguese, English and Spanish, without blocking normal words.",
+    "Harvest log: improvements to how each harvest is identified and recorded, making the timeline and the list more complete and reliable.",
+    "NEW — License shop: discount coupons can now be used when buying a license, right on the site.",
+    "Information guide and site updated with everything new in this version, in the 3 languages (PT, EN and ES), with the texts checked in every window, button, notice and message.",
+    "Your counters stay intact: this update does not delete, reset or change any of your counters, your Ranking data or your backups."
+   ]
+  ],
+  [
    "v54",
    [
     "Adjustment to the levels shown in Need Zones, to correctly reflect the animal's level as in the game."
@@ -840,6 +878,25 @@
   ]
  ],
  "es": [
+  [
+   "v55",
+   [
+    "NOVEDAD — Ranking: ¡el Troll vuelve a valer! Cada Troll nuevo sortea +20 o −20 puntos, una sola vez; el resultado queda guardado en la cacería y nunca cambia. El aviso de \"Troll en pausa\" que aparecía debajo de la tabla se eliminó, y la columna Troll sigue mostrando cuántos Troll hizo cada cazador (▲ verde los que sumaron, ▼ rojo los que restaron). Los Troll hechos durante la pausa no se recalcularon: a nadie se le quitaron ni cambiaron puntos.",
+    "NOVEDAD — Reglas del Ranking (versión 5): el texto de las reglas, la leyenda de los puntos y la guía Información se actualizaron para explicar que el Troll vuelve a contar, y el sitio muestra exactamente el mismo texto.",
+    "Troll: el nivel máximo del animal ahora se reconoce con la fórmula oficial del juego, también en animales como el Ankole-Watusi; antes, algunos de estos animales en el nivel máximo podían no contarse como Troll. Si tenías un Troll que no apareció, se reconocerá en tus próximas cacerías.",
+    "Great One: cuando el juego no guardaba los datos del trofeo de una recogida (por ejemplo, en el oso Great One), el panel ahora los completa con los datos informados al morir el animal. Así ningún Great One deja de contarse, con el pelaje y la clasificación correctos.",
+    "NOVEDAD — Zonas de Necesidad: atajo de teclado propio para abrir y cerrar la ventana, incluso con el juego delante. Configúralo en Configuración > Atajos globales (la misma tecla abre y cierra; empieza sin tecla y no puede repetir la del HUD).",
+    "NOVEDAD — Zonas de Necesidad: una fila en la parte superior de la ventana muestra cuántas tiendas, plataformas trípode, comederos y cebos colocaste en la reserva abierta, con los iconos y los nombres oficiales del juego, leídos de tu save.",
+    "Zonas de Necesidad: el nivel de los animales ahora se calcula con la fórmula exacta del juego, usando el peso y la puntuación de cada animal guardados en el save. El panel solo muestra un rango (por ejemplo, 8–9) cuando el animal está justo en el límite entre dos niveles o cuando los datos de puntuación del juego para esa especie no coinciden con el save, para no mostrar nunca un nivel incorrecto.",
+    "Ventana \"Nueva baja fuera del contador actual\": ahora ENTER confirma (Incluir o Crear contador) y ESC ignora, sin usar el ratón. El ENTER del teclado numérico también funciona.",
+    "NOVEDAD — Chat general: un robot de preguntas frecuentes responde, en la Sala general, las dudas más comunes sobre el panel.",
+    "Chat: el filtro de palabras se mejoró, en portugués, inglés y español, sin bloquear palabras normales.",
+    "Registro de bajas: mejoras en la identificación y el registro de cada baja, con una línea de tiempo y una lista más completas y fiables.",
+    "NOVEDAD — Tienda de licencias: ahora se pueden usar cupones de descuento al comprar la licencia, directamente en el sitio.",
+    "Guía Información y sitio actualizados con todas las novedades de esta versión, en los 3 idiomas (PT, EN y ES), con los textos revisados en cada ventana, botón, aviso y mensaje.",
+    "Tus contadores siguen intactos: esta actualización no borra, reinicia ni cambia ningún dato de tus contadores, del Ranking ni de tus copias de seguridad."
+   ]
+  ],
   [
    "v54",
    [
