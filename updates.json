@@ -1,6 +1,18 @@
 {
  "pt": [
   [
+   "v56",
+   [
+    "NOVIDADE — Barra da borda direita: Missões, Banco de Gold, Caixa de Correios, Amigos e Armas e itens agora ficam numa barra escondida na borda direita do painel. Leve o mouse até a borda direita, na altura dos botões, e a barra se abre; ao tirar o mouse, ela se recolhe na hora. Como faz parte da janela do painel, ela também aparece na Captura de Janela do OBS enquanto estiver aberta.",
+    "NOVIDADE — Zonas de Necessidade: nova aba Trocas mostra, ao vivo com o jogo aberto, os animais que trocaram de zona e os animais repostos depois de um abate.",
+    "NOVIDADE — Uso offline da licença: licenças autorizadas pelo desenvolvedor podem abrir o painel sem internet por até 3 dias desde a última validação online. Um aviso discreto mostra até quando vale.",
+    "Pelagens raras: as chances de cada pelagem, por sexo, agora são calculadas direto dos arquivos oficiais do jogo.",
+    "Melhorias na verificação de atualizações: o painel só instala atualizações assinadas digitalmente pelo desenvolvedor.",
+    "Guia Informações e site atualizados com todas as novidades desta versão, nos 3 idiomas (PT, EN e ES), com os textos conferidos em todas as janelas, botões, avisos e mensagens.",
+    "Seus contadores continuam intactos: esta atualização não apaga, zera nem altera nenhum dado dos seus contadores, do Ranking nem dos seus backups."
+   ]
+  ],
+  [
    "v55",
    [
     "NOVIDADE — Ranking: o Troll voltou a valer! Cada Troll novo sorteia +20 ou −20 pontos, uma única vez; o resultado fica guardado no abate e nunca muda. O aviso de \"Troll pausado\" que aparecia embaixo da tabela foi removido, e a coluna Troll continua mostrando quantos Trolls cada caçador fez (▲ verde para os que somaram, ▼ vermelho para os que subtraíram). Os Trolls feitos durante a pausa não foram recalculados: nenhum ponto de ninguém foi tirado ou alterado.",
@@ -440,6 +452,18 @@
  ],
  "en": [
   [
+   "v56",
+   [
+    "NEW — Right-edge bar: Missions, Gold Bank, Mailbox, Friends and Weapons and items now live in a hidden bar on the right edge of the panel. Move the mouse to the right edge, at the height of the buttons, and the bar opens; when you move the mouse away, it collapses at once. Since it is part of the panel window, it also shows in OBS Window Capture while it is open.",
+    "NEW — Need Zones: a new Moves tab shows, live with the game open, the animals that changed zone and the animals respawned after a kill.",
+    "NEW — Offline license use: licenses allowed by the developer can open the panel without internet for up to 3 days after the last online validation. A discreet notice shows until when it is valid.",
+    "Rare furs: the chance of each fur, by sex, is now calculated straight from the game's official files.",
+    "Improvements in update checking: the panel only installs updates digitally signed by the developer.",
+    "Information guide and website updated with every news item of this version, in the 3 languages (PT, EN and ES), with the texts checked in every window, button, notice and message.",
+    "Your counters remain intact: this update does not delete, reset or change any data of your counters, the Ranking or your backups."
+   ]
+  ],
+  [
    "v55",
    [
     "NEW — Ranking: Troll counts again! Each new Troll draws +20 or −20 points, only once; the result is kept with the kill and never changes. The \"Troll paused\" notice under the table was removed, and the Troll column still shows how many Trolls each hunter made (green ▲ for those that added points, red ▼ for those that subtracted). Trolls made during the pause were not recalculated: nobody's points were removed or changed.",
@@ -878,6 +902,18 @@
   ]
  ],
  "es": [
+  [
+   "v56",
+   [
+    "NOVEDAD — Barra del borde derecho: Misiones, Banco de Gold, Buzón, Amigos y Armas y objetos ahora están en una barra escondida en el borde derecho del panel. Lleva el mouse al borde derecho, a la altura de los botones, y la barra se abre; al quitar el mouse, se recoge al instante. Como es parte de la ventana del panel, también aparece en la Captura de Ventana de OBS mientras esté abierta.",
+    "NOVEDAD — Zonas de Necesidad: una nueva pestaña Cambios muestra, en vivo con el juego abierto, los animales que cambiaron de zona y los animales repuestos después de un abatimiento.",
+    "NOVEDAD — Uso sin conexión de la licencia: las licencias autorizadas por el desarrollador pueden abrir el panel sin internet hasta 3 días desde la última validación en línea. Un aviso discreto muestra hasta cuándo vale.",
+    "Pelajes raros: la probabilidad de cada pelaje, por sexo, ahora se calcula directo de los archivos oficiales del juego.",
+    "Mejoras en la verificación de actualizaciones: el panel solo instala actualizaciones firmadas digitalmente por el desarrollador.",
+    "Guía Información y sitio web actualizados con todas las novedades de esta versión, en los 3 idiomas (PT, EN y ES), con los textos revisados en todas las ventanas, botones, avisos y mensajes.",
+    "Tus contadores siguen intactos: esta actualización no borra, reinicia ni cambia ningún dato de tus contadores, del Ranking ni de tus copias de seguridad."
+   ]
+  ],
   [
    "v55",
    [
