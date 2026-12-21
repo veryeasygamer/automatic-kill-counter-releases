@@ -1,6 +1,13 @@
 {
  "pt": [
   [
+   "v57",
+   [
+    "v57 — Correção: em casos raros, quando o jogo demorava para gravar os dados do troféu de um abate de Diamante, o painel podia contar esse abate 2 vezes. Agora cada abate é contado só 1 vez, mesmo quando o troféu demora para chegar.",
+    "v57 — Seus contadores continuam intactos: esta atualização não apaga, zera nem altera nenhum dado dos seus contadores, do Ranking nem dos seus backups."
+   ]
+  ],
+  [
    "v56",
    [
     "NOVIDADE — Barra da borda direita: Missões, Banco de Gold, Caixa de Correios, Amigos e Armas e itens agora ficam numa barra escondida na borda direita do painel. Leve o mouse até a borda direita, na altura dos botões, e a barra se abre; ao tirar o mouse, ela se recolhe na hora. Como faz parte da janela do painel, ela também aparece na Captura de Janela do OBS enquanto estiver aberta.",
@@ -452,6 +459,13 @@
  ],
  "en": [
   [
+   "v57",
+   [
+    "v57 — Fix: in rare cases, when the game was slow to save the trophy data of a Diamond harvest, the panel could count that kill twice. Now every kill is counted only once, even when the trophy takes longer to arrive.",
+    "v57 — Your counters remain intact: this update does not delete, reset or change any data of your counters, the Ranking or your backups."
+   ]
+  ],
+  [
    "v56",
    [
     "NEW — Right-edge bar: Missions, Gold Bank, Mailbox, Friends and Weapons and items now live in a hidden bar on the right edge of the panel. Move the mouse to the right edge, at the height of the buttons, and the bar opens; when you move the mouse away, it collapses at once. Since it is part of the panel window, it also shows in OBS Window Capture while it is open.",
@@ -902,6 +916,13 @@
   ]
  ],
  "es": [
+  [
+   "v57",
+   [
+    "v57 — Corrección: en casos raros, cuando el juego tardaba en guardar los datos del trofeo de una cacería de Diamante, el panel podía contar esa cacería 2 veces. Ahora cada cacería se cuenta solo 1 vez, incluso cuando el trofeo tarda en llegar.",
+    "v57 — Tus contadores siguen intactos: esta actualización no borra, reinicia ni cambia ningún dato de tus contadores, del Ranking ni de tus copias de seguridad."
+   ]
+  ],
   [
    "v56",
    [
