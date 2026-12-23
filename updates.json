@@ -1,6 +1,15 @@
 {
  "pt": [
   [
+   "v58",
+   [
+    "v58 — Melhorias na contagem de abates e Trolls, incluindo recolhas em sequência.",
+    "v58 — Ranking: novo sorteio dos pontos de Troll, com 70% de chance de somar 20 pontos e 30% de tirar 20.",
+    "v58 — A tecla de atalho das Zonas de Necessidade abre e minimiza a janela, mesmo com o jogo na frente.",
+    "v58 — Na janela de novo abate fora do contador atual, Enter e Esc funcionam mesmo com o jogo na frente."
+   ]
+  ],
+  [
    "v57",
    [
     "v57 — Correção: em casos raros, quando o jogo demorava para gravar os dados do troféu de um abate de Diamante, o painel podia contar esse abate 2 vezes. Agora cada abate é contado só 1 vez, mesmo quando o troféu demora para chegar.",
@@ -459,6 +468,15 @@
  ],
  "en": [
   [
+   "v58",
+   [
+    "v58 — Improvements to kill and Troll counting, including harvests made in quick succession.",
+    "v58 — Ranking: new Troll points draw, with a 70% chance of adding 20 points and 30% of subtracting 20.",
+    "v58 — The Need Zones shortcut key opens and minimizes the window, even with the game in front.",
+    "v58 — In the window for a new kill outside the current counter, Enter and Esc work even with the game in front."
+   ]
+  ],
+  [
    "v57",
    [
     "v57 — Fix: in rare cases, when the game was slow to save the trophy data of a Diamond harvest, the panel could count that kill twice. Now every kill is counted only once, even when the trophy takes longer to arrive.",
@@ -916,6 +934,15 @@
   ]
  ],
  "es": [
+  [
+   "v58",
+   [
+    "v58 — Mejoras en el recuento de cacerías y Trolls, incluidas las recogidas seguidas.",
+    "v58 — Ranking: nuevo sorteo de los puntos de Troll, con 70% de probabilidad de sumar 20 puntos y 30% de restar 20.",
+    "v58 — El atajo de las Zonas de necesidad abre y minimiza la ventana, incluso con el juego delante.",
+    "v58 — En la ventana de nueva cacería fuera del contador actual, Enter y Esc funcionan incluso con el juego delante."
+   ]
+  ],
   [
    "v57",
    [
