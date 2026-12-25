@@ -1,6 +1,15 @@
 {
  "pt": [
   [
+   "v59",
+   [
+    "v59 — As teclas de atalho (Zonas de Necessidade e HUD) funcionam durante o jogo, sem precisar de Alt+Tab.",
+    "v59 — Ao minimizar ou fechar as Zonas de Necessidade, você volta direto para o jogo.",
+    "v59 — A janela de novo abate fora do contador atual responde a Enter e Esc durante o jogo e devolve você a ele.",
+    "v59 — O teste gratuito dura 3 dias e pode durar mais em períodos especiais."
+   ]
+  ],
+  [
    "v58",
    [
     "v58 — Melhorias na contagem de abates e Trolls, incluindo recolhas em sequência.",
@@ -468,6 +477,15 @@
  ],
  "en": [
   [
+   "v59",
+   [
+    "v59 — Shortcut keys (Need Zones and HUD) work while you play, with no need for Alt+Tab.",
+    "v59 — Minimizing or closing the Need Zones takes you straight back to the game.",
+    "v59 — The window for a new kill outside the current counter responds to Enter and Esc while you play and takes you back to the game.",
+    "v59 — The free trial lasts 3 days and may last longer during special periods."
+   ]
+  ],
+  [
    "v58",
    [
     "v58 — Improvements to kill and Troll counting, including harvests made in quick succession.",
@@ -934,6 +952,15 @@
   ]
  ],
  "es": [
+  [
+   "v59",
+   [
+    "v59 — Los atajos de teclado (Zonas de necesidad y HUD) funcionan mientras juegas, sin necesidad de Alt+Tab.",
+    "v59 — Al minimizar o cerrar las Zonas de necesidad, vuelves directamente al juego.",
+    "v59 — La ventana de nueva cacería fuera del contador actual responde a Enter y Esc mientras juegas y te devuelve al juego.",
+    "v59 — La prueba gratuita dura 3 días y puede durar más en períodos especiales."
+   ]
+  ],
   [
    "v58",
    [
