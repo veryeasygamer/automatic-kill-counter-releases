@@ -1,6 +1,14 @@
 {
   "pt": [
     [
+      "v61",
+      [
+        "v61 — O painel agora se ajusta sozinho à resolução e à escala da tela.",
+        "v61 — Correção de botões e informações cortados em algumas telas.",
+        "v61 — Correção na galeria de pelagens raras."
+      ]
+    ],
+    [
       "v60",
       [
         "v60 — O painel agora encontra sozinho o save da versão Game Pass (Microsoft Store) no PC.",
@@ -487,6 +495,14 @@
   ],
   "en": [
     [
+      "v61",
+      [
+        "v61 — The panel now adjusts itself to your screen resolution and scale.",
+        "v61 — Fixed buttons and information being cut off on some screens.",
+        "v61 — Rare fur gallery fix."
+      ]
+    ],
+    [
       "v60",
       [
         "v60 — The panel now finds the Game Pass (Microsoft Store) PC save by itself.",
@@ -972,6 +988,14 @@
     ]
   ],
   "es": [
+    [
+      "v61",
+      [
+        "v61 — El panel ahora se ajusta solo a la resolución y la escala de la pantalla.",
+        "v61 — Corrección de botones e información cortados en algunas pantallas.",
+        "v61 — Corrección en la galería de pelajes raros."
+      ]
+    ],
     [
       "v60",
       [
