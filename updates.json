@@ -1,6 +1,14 @@
 {
   "pt": [
     [
+      "v62",
+      [
+        "v62 — Correção na contagem de Diamantes e Super raros.",
+        "v62 — Correção na identificação de pelagens raras.",
+        "v62 — Mapas das Zonas de Necessidade em alta resolução."
+      ]
+    ],
+    [
       "v61",
       [
         "v61 — O painel agora se ajusta sozinho à resolução e à escala da tela.",
@@ -495,6 +503,14 @@
   ],
   "en": [
     [
+      "v62",
+      [
+        "v62 — Diamond and Super rare counting fix.",
+        "v62 — Rare fur identification fix.",
+        "v62 — High-resolution Need Zone maps."
+      ]
+    ],
+    [
       "v61",
       [
         "v61 — The panel now adjusts itself to your screen resolution and scale.",
@@ -988,6 +1004,14 @@
     ]
   ],
   "es": [
+    [
+      "v62",
+      [
+        "v62 — Corrección en el conteo de Diamantes y Súper raros.",
+        "v62 — Corrección en la identificación de pelajes raros.",
+        "v62 — Mapas de las Zonas de Necesidad en alta resolución."
+      ]
+    ],
     [
       "v61",
       [
